@@ -1,0 +1,233 @@
+{
+  "day": 46,
+  "task": "Fusion Attention Framework",
+  "n_samples": 1000,
+  "feature_groups_evaluated": [
+    "entropy",
+    "quantum_graph",
+    "quantum_state",
+    "quantum_attention",
+    "quantum_similarity",
+    "propagation",
+    "learned"
+  ],
+  "study1_feature_attention": {
+    "entropy": {
+      "auc": 0.9999,
+      "n_features": 5,
+      "features": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score"
+      ],
+      "top_feature": "interaction_entropy"
+    },
+    "quantum_graph": {
+      "auc": 0.9855,
+      "n_features": 5,
+      "features": [
+        "quantum_density",
+        "quantum_connectivity",
+        "quantum_entropy",
+        "quantum_centrality",
+        "quantum_spectral_gap"
+      ],
+      "top_feature": "quantum_density"
+    },
+    "quantum_state": {
+      "auc": 0.9852,
+      "n_features": 19,
+      "features": [
+        "amplitude_0",
+        "amplitude_1",
+        "amplitude_2",
+        "amplitude_3",
+        "amplitude_4",
+        "amplitude_5",
+        "amplitude_6",
+        "amplitude_7",
+        "phase_0",
+        "phase_1",
+        "phase_2",
+        "phase_3",
+        "phase_4",
+        "phase_5",
+        "phase_6",
+        "phase_7",
+        "amplitude_entropy",
+        "phase_entropy",
+        "amplitude_std"
+      ],
+      "top_feature": "phase_entropy"
+    },
+    "quantum_attention": {
+      "auc": 0.9593,
+      "n_features": 3,
+      "features": [
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps"
+      ],
+      "top_feature": "State-Aware Attention"
+    },
+    "quantum_similarity": {
+      "auc": 0.952,
+      "n_features": 4,
+      "features": [
+        "Fidelity",
+        "Trace Similarity",
+        "Quantum Overlap",
+        "State Correlation"
+      ],
+      "top_feature": "State Correlation"
+    },
+    "propagation": {
+      "auc": 0.8354,
+      "n_features": 3,
+      "features": [
+        "State Diffusion",
+        "Coherence Flow",
+        "Information Transport"
+      ],
+      "top_feature": "State Diffusion"
+    },
+    "learned": {
+      "auc": 0.9987,
+      "n_features": 5,
+      "features": [
+        "interaction_strength_score",
+        "entanglement_separation_score",
+        "quantum_entropy_alignment",
+        "entanglement_coherence_ratio",
+        "spectral_entanglement_index"
+      ],
+      "top_feature": "quantum_entropy_alignment"
+    }
+  },
+  "study2_entropy_attention": {
+    "von_neumann_entropy": {
+      "auc": 0.9288,
+      "cohens_d": -1.8008,
+      "attention_weight": 0.2121
+    },
+    "interaction_entropy": {
+      "auc": 0.9968,
+      "cohens_d": 2.4156,
+      "attention_weight": 0.2276
+    },
+    "structural_entropy": {
+      "auc": 0.9906,
+      "cohens_d": 2.0073,
+      "attention_weight": 0.2262
+    },
+    "normalized_entropy": {
+      "auc": 0.7315,
+      "cohens_d": -0.8179,
+      "attention_weight": 0.167
+    },
+    "entropy_coherence_score": {
+      "auc": 0.7315,
+      "cohens_d": 0.8179,
+      "attention_weight": 0.167
+    }
+  },
+  "study3_graph_attention": {
+    "Quantum Graph": {
+      "auc": 0.9855,
+      "features": [
+        "quantum_density",
+        "quantum_connectivity",
+        "quantum_entropy",
+        "quantum_centrality",
+        "quantum_spectral_gap"
+      ],
+      "best_feature": "quantum_density",
+      "best_cohens_d": 3.0765
+    },
+    "Quantum Attention": {
+      "auc": 0.9593,
+      "features": [
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps"
+      ],
+      "best_feature": "State-Aware Attention",
+      "best_cohens_d": 2.405
+    },
+    "Propagation": {
+      "auc": 0.8354,
+      "features": [
+        "State Diffusion",
+        "Coherence Flow",
+        "Information Transport"
+      ],
+      "best_feature": "State Diffusion",
+      "best_cohens_d": 0.8594
+    },
+    "Quantum Similarity": {
+      "auc": 0.952,
+      "features": [
+        "Fidelity",
+        "Trace Similarity",
+        "Quantum Overlap",
+        "State Correlation"
+      ],
+      "best_feature": "State Correlation",
+      "best_cohens_d": 0.217
+    }
+  },
+  "study4_aggregation": {
+    "Entropy only": {
+      "auc": 0.9999,
+      "f1": 0.996,
+      "n_features": 5
+    },
+    "Quantum Graph only": {
+      "auc": 0.9855,
+      "f1": 0.955,
+      "n_features": 5
+    },
+    "Quantum State only": {
+      "auc": 0.9852,
+      "f1": 0.9263,
+      "n_features": 19
+    },
+    "Quantum Attention only": {
+      "auc": 0.9593,
+      "f1": 0.8937,
+      "n_features": 3
+    },
+    "All Quantum signals": {
+      "auc": 0.9893,
+      "f1": 0.9541,
+      "n_features": 34
+    },
+    "Entropy + Quantum Graph": {
+      "auc": 0.9999,
+      "f1": 0.996,
+      "n_features": 10
+    },
+    "Full Architecture": {
+      "auc": 0.9999,
+      "f1": 0.994,
+      "n_features": 44
+    }
+  },
+  "best_group": {
+    "name": "entropy",
+    "auc": 0.9999
+  },
+  "best_aggregation": {
+    "name": "Entropy only",
+    "auc": 0.9999
+  },
+  "key_findings": [
+    "Best performing group: entropy (AUC=0.9999)",
+    "State-Aware Attention (Bhaskar) is strongest quantum signal (d=+2.40)",
+    "interaction_entropy remains top entropy signal",
+    "Best aggregation strategy: Entropy only (AUC=0.9999)",
+    "Quantum similarity features (Fidelity, Trace) have near-zero discrimination"
+  ]
+}

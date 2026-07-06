@@ -1,0 +1,1870 @@
+{
+  "SBERT Cosine": {
+    "num_examples": 50,
+    "num_variants_per_example": 5,
+    "mrr": 0.561,
+    "top1_accuracy": 0.36,
+    "mean_rank": 1.66,
+    "median_rank": 1.5,
+    "ndcg_mean": 0.6610313266095608,
+    "spearman_mean": 0.21996363335788033,
+    "num_ties": 0,
+    "tie_fraction": 0.0,
+    "ranks": [
+      5,
+      2,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      3,
+      4,
+      0,
+      4,
+      0,
+      3,
+      0,
+      0,
+      2,
+      1,
+      2,
+      3,
+      4,
+      0,
+      2,
+      4,
+      1,
+      2,
+      2,
+      3,
+      0,
+      1,
+      0,
+      2,
+      4,
+      1,
+      0,
+      3,
+      0,
+      4,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      2,
+      4,
+      4
+    ],
+    "per_example": [
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5317094981670379,
+        "original_score": 0.4131552934646606
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.335368350148201,
+        "original_score": 0.2671912893652916
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.30842363089323044,
+        "original_score": 0.30842363089323044
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.34468757808208467,
+        "original_score": 0.3333515256643295
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.31672056317329406,
+        "original_score": 0.31672056317329406
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.3850189447402954,
+        "original_score": 0.3741175353527069
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.2603959858417511,
+        "original_score": 0.23818846344947814
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.4941716969013214,
+        "original_score": 0.4941716969013214
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.4164352429099381,
+        "original_score": 0.4164352429099381
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.29640804007649424,
+        "original_score": 0.23169452250003814
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.3127951219677925,
+        "original_score": 0.22748221307992936
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.3870553493499756,
+        "original_score": 0.3870553493499756
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.41906373500823973,
+        "original_score": 0.3076451063156128
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.4003839880228043,
+        "original_score": 0.4003839880228043
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.31458509266376494,
+        "original_score": 0.2591528445482254
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.22662438154220582,
+        "original_score": 0.22662438154220582
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.4987645626068115,
+        "original_score": 0.4987645626068115
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.22748561650514604,
+        "original_score": 0.1993035852909088
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.3603252410888672,
+        "original_score": 0.3510723650455475
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.4378952205181122,
+        "original_score": 0.39637691974639894
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.31503848135471346,
+        "original_score": 0.2913490623235703
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.31278168261051176,
+        "original_score": 0.2520070105791092
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.7155993342399597,
+        "original_score": 0.7155993342399597
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.3943613082170486,
+        "original_score": 0.3452093809843063
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.4759096622467041,
+        "original_score": 0.2790351778268814
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.44621989130973816,
+        "original_score": 0.38757584393024447
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.40969822108745574,
+        "original_score": 0.404223170876503
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.39203883409500123,
+        "original_score": 0.36345790326595306
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.49523296356201174,
+        "original_score": 0.3506893187761307
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.37932107150554656,
+        "original_score": 0.37932107150554656
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.3238621324300766,
+        "original_score": 0.3220609173178673
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.32381641715764997,
+        "original_score": 0.32381641715764997
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.3577142469584942,
+        "original_score": 0.3122725419700146
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.27536091543734076,
+        "original_score": 0.17811838239431382
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.24166062362492086,
+        "original_score": 0.2033018633723259
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.36033750474452975,
+        "original_score": 0.36033750474452975
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.31371200713329017,
+        "original_score": 0.2408538911025971
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.2581283095758408,
+        "original_score": 0.2581283095758408
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.29103534552268684,
+        "original_score": 0.24263396295718848
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.3368945002555847,
+        "original_score": 0.3278899133205414
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.4008948147296906,
+        "original_score": 0.34748741388320925
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.42378648519515993,
+        "original_score": 0.42378648519515993
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.32061053812503815,
+        "original_score": 0.32061053812503815
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.28518551737070086,
+        "original_score": 0.28518551737070086
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.230135915055871,
+        "original_score": 0.230135915055871
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.20858637429773808,
+        "original_score": 0.20858637429773808
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.44387117624282835,
+        "original_score": 0.31290984377264974
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.33447449207305907,
+        "original_score": 0.2639246925711632
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.3623440206050873,
+        "original_score": 0.26223781555891035
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.3345505118370056,
+        "original_score": 0.28151560574769974
+      }
+    ],
+    "baseline": "SBERT Cosine"
+  },
+  "Entity Continuity": {
+    "num_examples": 50,
+    "num_variants_per_example": 5,
+    "mrr": 0.44799999999999995,
+    "top1_accuracy": 0.22,
+    "mean_rank": 2.22,
+    "median_rank": 2.0,
+    "ndcg_mean": 0.5673101508509726,
+    "spearman_mean": -0.005085535241869541,
+    "num_ties": 0,
+    "tie_fraction": 0.0,
+    "ranks": [
+      3,
+      5,
+      2,
+      0,
+      4,
+      1,
+      0,
+      0,
+      0,
+      4,
+      3,
+      1,
+      4,
+      2,
+      2,
+      2,
+      0,
+      0,
+      1,
+      3,
+      1,
+      4,
+      3,
+      4,
+      4,
+      0,
+      0,
+      2,
+      3,
+      0,
+      1,
+      0,
+      3,
+      2,
+      2,
+      3,
+      4,
+      4,
+      0,
+      3,
+      3,
+      2,
+      3,
+      1,
+      4,
+      1,
+      5,
+      4,
+      4,
+      4
+    ],
+    "per_example": [
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.05428571428571429,
+        "original_score": 0.03484848484848485
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.04171122994652406,
+        "original_score": 0.010526315789473684
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.019523809523809523,
+        "original_score": 0.010526315789473684
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.05219298245614035,
+        "original_score": 0.05219298245614035
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.047058823529411764,
+        "original_score": 0.02085561497326203
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.058241758241758236,
+        "original_score": 0.057802197802197794
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.06984126984126984,
+        "original_score": 0.06984126984126984
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.025384615384615384,
+        "original_score": 0.025384615384615384
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.08333333333333333,
+        "original_score": 0.08333333333333333
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.011764705882352941,
+        "original_score": 0.004
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.02,
+        "original_score": 0.0
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.015384615384615385,
+        "original_score": 0.01111111111111111
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.06895604395604396,
+        "original_score": 0.024211570593149538
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.10714285714285714,
+        "original_score": 0.10303030303030303
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.027862318840579707,
+        "original_score": 0.015362318840579708
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.011140583554376658,
+        "original_score": 0.007692307692307693
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.045497076023391814,
+        "original_score": 0.045497076023391814
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.02,
+        "original_score": 0.02
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.025,
+        "original_score": 0.01818181818181818
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.05555555555555556,
+        "original_score": 0.01818181818181818
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.029258976317799845,
+        "original_score": 0.025
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.0829040404040404,
+        "original_score": 0.06401515151515151
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.06398268398268399,
+        "original_score": 0.04033613445378151
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.05416666666666666,
+        "original_score": 0.029166666666666664
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.04038461538461539,
+        "original_score": 0.015384615384615385
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.09166666666666666,
+        "original_score": 0.09166666666666666
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.09166666666666666,
+        "original_score": 0.09166666666666666
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.1,
+        "original_score": 0.09166666666666666
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.13333333333333333,
+        "original_score": 0.06666666666666667
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.06666666666666667,
+        "original_score": 0.06666666666666667
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.05645604395604396,
+        "original_score": 0.03538461538461539
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.03538461538461539,
+        "original_score": 0.03538461538461539
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.06455128205128205,
+        "original_score": 0.03538461538461539
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.19833333333333333,
+        "original_score": 0.1472222222222222
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.12222222222222223,
+        "original_score": 0.08055555555555556
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.0875,
+        "original_score": 0.057499999999999996
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.12333333333333334,
+        "original_score": 0.035263157894736843
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.11333333333333333,
+        "original_score": 0.04
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.04,
+        "original_score": 0.04
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.09999999999999999,
+        "original_score": 0.04523809523809523
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.09523809523809523,
+        "original_score": 0.06190476190476189
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.07579365079365079,
+        "original_score": 0.06190476190476191
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.05,
+        "original_score": 0.02857142857142857
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.06103896103896104,
+        "original_score": 0.04285714285714286
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.07142857142857142,
+        "original_score": 0.04285714285714286
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.04557312252964427,
+        "original_score": 0.04285714285714286
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.2530576441102757,
+        "original_score": 0.09271708683473388
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.11538461538461538,
+        "original_score": 0.015384615384615385
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.05833333333333333,
+        "original_score": 0.015384615384615385
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.07857142857142857,
+        "original_score": 0.04038461538461539
+      }
+    ],
+    "baseline": "Entity Continuity"
+  },
+  "Global Coherence": {
+    "num_examples": 50,
+    "num_variants_per_example": 5,
+    "mrr": 0.36033333333333334,
+    "top1_accuracy": 0.12,
+    "mean_rank": 2.98,
+    "median_rank": 3.5,
+    "ndcg_mean": 0.3913043982847925,
+    "spearman_mean": -0.12569350477593166,
+    "num_ties": 0,
+    "tie_fraction": 0.0,
+    "ranks": [
+      4,
+      0,
+      3,
+      1,
+      1,
+      5,
+      5,
+      2,
+      5,
+      5,
+      1,
+      1,
+      2,
+      5,
+      0,
+      5,
+      2,
+      4,
+      5,
+      2,
+      5,
+      1,
+      4,
+      0,
+      5,
+      5,
+      3,
+      2,
+      1,
+      1,
+      4,
+      5,
+      3,
+      2,
+      5,
+      5,
+      5,
+      4,
+      0,
+      5,
+      4,
+      1,
+      5,
+      4,
+      1,
+      2,
+      0,
+      5,
+      0,
+      4
+    ],
+    "per_example": [
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.6402091028291108,
+        "original_score": 0.6026861156124099
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.47608239056858837,
+        "original_score": 0.47608239056858837
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.47077343249797976,
+        "original_score": 0.4059317619778087
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5822749655923801,
+        "original_score": 0.5578609392824406
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.4650941988483885,
+        "original_score": 0.4547237137041104
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5320344630348122,
+        "original_score": 0.45877088256703447
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4927885827181713,
+        "original_score": 0.42940778399427026
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.6023616797525844,
+        "original_score": 0.5437067536671716
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5595181728402561,
+        "original_score": 0.4506011145918696
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4857851485963868,
+        "original_score": 0.4349294405223217
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.4613931769120845,
+        "original_score": 0.4440853068549872
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5232466898308917,
+        "original_score": 0.4913883984155584
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5335090072988684,
+        "original_score": 0.5186150586540355
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.584856606874522,
+        "original_score": 0.5270046415704364
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5617445720720472,
+        "original_score": 0.5617445720720472
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.46410907017407094,
+        "original_score": 0.3601142755604325
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5868498019956723,
+        "original_score": 0.5505201477447196
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.39455885751167696,
+        "original_score": 0.38387777355594904
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5523315354584372,
+        "original_score": 0.5067575862589538
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.594785643743857,
+        "original_score": 0.579443093519982
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.48353523593059394,
+        "original_score": 0.4476281992860896
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5305144629744087,
+        "original_score": 0.5216173651401493
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.799745727900869,
+        "original_score": 0.7804090157405007
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5088710468418486,
+        "original_score": 0.5088710468418486
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.6310390827779384,
+        "original_score": 0.5436823734249274
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5793050818540036,
+        "original_score": 0.46042313385867956
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.5629091784573322,
+        "original_score": 0.5260033579432037
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5578554549779016,
+        "original_score": 0.5355306189019516
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5615507684303739,
+        "original_score": 0.5512462225493991
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.6038667746174584,
+        "original_score": 0.6015886259096741
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5225391236950802,
+        "original_score": 0.4814041379667737
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5549090991046888,
+        "original_score": 0.4097021170575798
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.5092673017245611,
+        "original_score": 0.445313369314622
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.4768712118129132,
+        "original_score": 0.46109348578879306
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.46007878819366343,
+        "original_score": 0.3865527194001172
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5532096964132605,
+        "original_score": 0.4771641056183312
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4494641698939996,
+        "original_score": 0.4190260418086581
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.4695892357018389,
+        "original_score": 0.403565296551208
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5011259241893847,
+        "original_score": 0.5011259241893847
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4982278206310295,
+        "original_score": 0.45487441610237395
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5325752718278172,
+        "original_score": 0.4561494128522734
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.594912474811971,
+        "original_score": 0.5447767794129065
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4613967683733327,
+        "original_score": 0.39628998426856454
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.4242224654945876,
+        "original_score": 0.3678555209126847
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.4402431650903949,
+        "original_score": 0.43106030311737187
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.48397404297477364,
+        "original_score": 0.42190052910984616
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5130500270183568,
+        "original_score": 0.5130500270183568
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4938444703423325,
+        "original_score": 0.4492077909608074
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5395565629526575,
+        "original_score": 0.5395565629526575
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.48638638989315053,
+        "original_score": 0.46219186258613576
+      }
+    ],
+    "baseline": "Global Coherence"
+  },
+  "BGE-M3 Cosine": {
+    "num_examples": 50,
+    "num_variants_per_example": 5,
+    "mrr": 0.4653333333333333,
+    "top1_accuracy": 0.24,
+    "mean_rank": 2.18,
+    "median_rank": 2.0,
+    "ndcg_mean": 0.5519078016263379,
+    "spearman_mean": 0.08379566985062109,
+    "num_ties": 0,
+    "tie_fraction": 0.0,
+    "ranks": [
+      5,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      3,
+      0,
+      4,
+      0,
+      5,
+      0,
+      1,
+      1,
+      2,
+      1,
+      4,
+      3,
+      0,
+      2,
+      4,
+      2,
+      4,
+      3,
+      4,
+      5,
+      1,
+      4,
+      1,
+      5,
+      4,
+      0,
+      3,
+      3,
+      5,
+      2,
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      4,
+      2,
+      2,
+      1
+    ],
+    "per_example": [
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.6199302911758423,
+        "original_score": 0.49085302352905275
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4736582636833191,
+        "original_score": 0.43135549426078795
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.4942020237445831,
+        "original_score": 0.4942020237445831
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.541764211654663,
+        "original_score": 0.541764211654663
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.516742604970932,
+        "original_score": 0.516742604970932
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5640626072883606,
+        "original_score": 0.5640626072883606
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5207016706466675,
+        "original_score": 0.5207016706466675
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.6139482736587525,
+        "original_score": 0.6139482736587525
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.554966402053833,
+        "original_score": 0.554966402053833
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.4979681372642517,
+        "original_score": 0.4667567491531372
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.4905995190143585,
+        "original_score": 0.45743330717086794
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5433765590190888,
+        "original_score": 0.5433765590190888
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5787088096141815,
+        "original_score": 0.4528221130371094
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.49697695970535277,
+        "original_score": 0.49697695970535277
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.4712522983551025,
+        "original_score": 0.3907564401626587
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.4614822745323181,
+        "original_score": 0.4614822745323181
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.6265081465244293,
+        "original_score": 0.6236329793930053
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5009595334529877,
+        "original_score": 0.48976187109947206
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5529016494750977,
+        "original_score": 0.5245477795600891
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5024671018123626,
+        "original_score": 0.49004213213920594
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5782858610153199,
+        "original_score": 0.5238844215869903
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.4906344413757324,
+        "original_score": 0.4481483042240143
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.6923234105110169,
+        "original_score": 0.6923234105110169
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5138316631317139,
+        "original_score": 0.48048317432403564
+      },
+      {
+        "task": "DCwiki",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5789607048034668,
+        "original_score": 0.46076194047927854
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5591340303421021,
+        "original_score": 0.5324358820915223
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5496341824531555,
+        "original_score": 0.5115388095378876
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.5465708196163177,
+        "original_score": 0.48053936958312987
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.6274857521057129,
+        "original_score": 0.49229635000228883
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5466106593608856,
+        "original_score": 0.5032812595367432
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5842015743255615,
+        "original_score": 0.5559389650821686
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5978246033191681,
+        "original_score": 0.5576484143733978
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.582058560848236,
+        "original_score": 0.5673914849758148
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.529975539445877,
+        "original_score": 0.4250584006309509
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.4704379677772522,
+        "original_score": 0.4297651588916779
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 0,
+        "all_scores_identical": false,
+        "top_score": 0.5566569805145264,
+        "original_score": 0.5566569805145264
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.5406622588634491,
+        "original_score": 0.47610815763473513
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.5099913477897644,
+        "original_score": 0.4703569054603577
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 5,
+        "all_scores_identical": false,
+        "top_score": 0.5336481809616089,
+        "original_score": 0.4835254669189453
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5468971192836761,
+        "original_score": 0.5230802476406098
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5652184844017029,
+        "original_score": 0.5424620449543
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 3,
+        "all_scores_identical": false,
+        "top_score": 0.5419108748435975,
+        "original_score": 0.5298650443553925
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.529350197315216,
+        "original_score": 0.5036540567874909
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5085299551486969,
+        "original_score": 0.4851663887500763
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.47668667435646056,
+        "original_score": 0.4706933081150055
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5041735112667084,
+        "original_score": 0.4797817587852478
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 4,
+        "all_scores_identical": false,
+        "top_score": 0.5937248766422272,
+        "original_score": 0.5628897905349731
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5081956446170807,
+        "original_score": 0.4973847448825836
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 2,
+        "all_scores_identical": false,
+        "top_score": 0.5446941554546356,
+        "original_score": 0.513470995426178
+      },
+      {
+        "task": "DCchat",
+        "num_variants": 6,
+        "predicted_rank_of_original": 1,
+        "all_scores_identical": false,
+        "top_score": 0.5572704136371612,
+        "original_score": 0.5478238761425018
+      }
+    ],
+    "baseline": "BGE-M3 Cosine"
+  }
+}

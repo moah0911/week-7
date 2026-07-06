@@ -1,0 +1,28 @@
+{
+  "n_samples": 1000,
+  "n_coherent": 500,
+  "n_incoherent": 500,
+  "n_graph_features": 10,
+  "feature_sets": {
+    "Baseline": [
+      "coherence_score",
+      "neighbor_score",
+      "von_neumann_entropy",
+      "interaction_entropy"
+    ],
+    "Graph-Advanced": [
+      "graph_coherence_score",
+      "spectral_entropy",
+      "fiedler_value",
+      "contradiction_score",
+      "local_coherence_score",
+      "final_agscf_score",
+      "topic_velocity"
+    ],
+    "Graph-Structural": [
+      "graph_density",
+      "pagerank_max",
+      "degree_centrality_max"
+    ]
+  }
+}

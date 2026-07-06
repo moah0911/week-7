@@ -1,0 +1,1103 @@
+{
+  "results": {
+    "BSOwiki": {
+      "dataset": "BSOwiki",
+      "domain": "Factual",
+      "split": "test",
+      "n_samples": 8000,
+      "n_features": 7,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 8000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.48525,
+            "f1": 0.49024262570550353,
+            "auc": 0.47992390625,
+            "precision": 0.4854431366410796,
+            "recall": 0.4955,
+            "std_accuracy": 0.005370637764735202,
+            "std_f1": 0.012935628333301818,
+            "std_auc": 0.0074308856256600185,
+            "brier": 0.25020330958311954,
+            "log_loss": 0.693553867869188
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.4669651863202359,
+            "auc_ci_upper": 0.4940564273312421,
+            "auc_ci_mean": 0.4806892220428872
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.48875,
+              "f1": 0.5078219013237064,
+              "auc": 0.48334296875,
+              "precision": 0.4895591647331787,
+              "recall": 0.5275
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.475625,
+              "f1": 0.47985120892746436,
+              "auc": 0.46721328124999995,
+              "precision": 0.47601476014760147,
+              "recall": 0.48375
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.48875,
+              "f1": 0.49443757725587145,
+              "auc": 0.48994843749999994,
+              "precision": 0.4889975550122249,
+              "recall": 0.5
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.49,
+              "f1": 0.4975369458128079,
+              "auc": 0.48057734375000005,
+              "precision": 0.49029126213592233,
+              "recall": 0.505
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.483125,
+              "f1": 0.4715654952076677,
+              "auc": 0.4785375,
+              "precision": 0.4823529411764706,
+              "recall": 0.46125
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 8000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.099625,
+            "f1": 0.09791279982189907,
+            "auc": 0.023791874999999987,
+            "precision": 0.09808539524749045,
+            "recall": 0.09774999999999999,
+            "std_accuracy": 0.004687083314813168,
+            "std_f1": 0.004645931566990524,
+            "std_auc": 0.0017316143287677357,
+            "brier": 0.5864777603984911,
+            "log_loss": 1.5370920640794734
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.021073644337803524,
+            "auc_ci_upper": 0.02650191173900755,
+            "auc_ci_mean": 0.023734912072618682
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.096875,
+              "f1": 0.1019266625233064,
+              "auc": 0.02340859374999999,
+              "precision": 0.10135970333745364,
+              "recall": 0.1025
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.098125,
+              "f1": 0.10205351586807716,
+              "auc": 0.021462499999999992,
+              "precision": 0.10161090458488228,
+              "recall": 0.1025
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.10875,
+              "f1": 0.09974747474747475,
+              "auc": 0.02678671874999998,
+              "precision": 0.10076530612244898,
+              "recall": 0.09875
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.095625,
+              "f1": 0.09618988132417239,
+              "auc": 0.02410390624999998,
+              "precision": 0.09612983770287141,
+              "recall": 0.09625
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.09875,
+              "f1": 0.08964646464646464,
+              "auc": 0.023197656249999987,
+              "precision": 0.09056122448979592,
+              "recall": 0.08875
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 193.71
+    },
+    "BSOrocstory": {
+      "dataset": "BSOrocstory",
+      "domain": "Narrative",
+      "split": "test",
+      "n_samples": 8000,
+      "n_features": 7,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 8000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.492125,
+            "f1": 0.4963604255064603,
+            "auc": 0.48739109375,
+            "precision": 0.49214973495484404,
+            "recall": 0.501,
+            "std_accuracy": 0.005514186250028184,
+            "std_f1": 0.013188789610387192,
+            "std_auc": 0.00682857547498586,
+            "brier": 0.25012109630289553,
+            "log_loss": 0.6933893988911307
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.4743389276806953,
+            "auc_ci_upper": 0.499254199904526,
+            "auc_ci_mean": 0.48630286052696453
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.495625,
+              "f1": 0.5039950829748002,
+              "auc": 0.49444140625,
+              "precision": 0.4957678355501814,
+              "recall": 0.5125
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.48125,
+              "f1": 0.478643216080402,
+              "auc": 0.47537109375,
+              "precision": 0.4810606060606061,
+              "recall": 0.47625
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.493125,
+              "f1": 0.4824505424377792,
+              "auc": 0.49287812500000006,
+              "precision": 0.49282920469361147,
+              "recall": 0.4725
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.495625,
+              "f1": 0.5112053301029679,
+              "auc": 0.48504453125,
+              "precision": 0.49588719153936545,
+              "recall": 0.5275
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.495,
+              "f1": 0.5055079559363526,
+              "auc": 0.48922031250000003,
+              "precision": 0.4952038369304556,
+              "recall": 0.51625
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 8000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.099625,
+            "f1": 0.09873902882643767,
+            "auc": 0.025281249999999995,
+            "precision": 0.09874389195994554,
+            "recall": 0.09875,
+            "std_accuracy": 0.004687083314813168,
+            "std_f1": 0.011309995699606324,
+            "std_auc": 0.001963647343254869,
+            "brier": 0.588859594247102,
+            "log_loss": 1.5446627683869638
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.02258377335152378,
+            "auc_ci_upper": 0.028144342971808928,
+            "auc_ci_mean": 0.025256772224610938
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.096875,
+              "f1": 0.10080896079651525,
+              "auc": 0.02313437499999998,
+              "precision": 0.10037174721189591,
+              "recall": 0.10125
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.098125,
+              "f1": 0.08264462809917356,
+              "auc": 0.0264125,
+              "precision": 0.08408796895213454,
+              "recall": 0.08125
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.10875,
+              "f1": 0.11538461538461539,
+              "auc": 0.028132031250000005,
+              "precision": 0.1145320197044335,
+              "recall": 0.11625
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.095625,
+              "f1": 0.09050911376492772,
+              "auc": 0.023025781249999988,
+              "precision": 0.09102402022756005,
+              "recall": 0.09
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.09875,
+              "f1": 0.10434782608695652,
+              "auc": 0.025701562499999997,
+              "precision": 0.1037037037037037,
+              "recall": 0.105
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 110.33
+    },
+    "DCchat": {
+      "dataset": "DCchat",
+      "domain": "Conversational",
+      "split": "test",
+      "n_samples": 2418,
+      "n_features": 7,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 2418,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.622417569255514,
+            "f1": 0.6067751441949,
+            "auc": 0.6616598048848783,
+            "precision": 0.6321300148177335,
+            "recall": 0.5839477384177497,
+            "std_accuracy": 0.028162958323908957,
+            "std_f1": 0.034840930933851225,
+            "std_auc": 0.03211429049933663,
+            "brier": 0.22986309049845735,
+            "log_loss": 0.6511174903503467
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.6376332528442195,
+            "auc_ci_upper": 0.679899487537608,
+            "auc_ci_mean": 0.6594038857927863
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.6301652892561983,
+              "f1": 0.6263048016701461,
+              "auc": 0.6891947271361246,
+              "precision": 0.6329113924050633,
+              "recall": 0.6198347107438017
+            },
+            {
+              "fold": 1,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.6590909090909091,
+              "f1": 0.6526315789473685,
+              "auc": 0.683730619493204,
+              "precision": 0.6652360515021459,
+              "recall": 0.640495867768595
+            },
+            {
+              "fold": 2,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.5723140495867769,
+              "f1": 0.5470459518599562,
+              "auc": 0.5997370398196845,
+              "precision": 0.5813953488372093,
+              "recall": 0.5165289256198347
+            },
+            {
+              "fold": 3,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.6211180124223602,
+              "f1": 0.6030368763557483,
+              "auc": 0.6670896059805905,
+              "precision": 0.6318181818181818,
+              "recall": 0.5767634854771784
+            },
+            {
+              "fold": 4,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.629399585921325,
+              "f1": 0.6048565121412803,
+              "auc": 0.6685470319947876,
+              "precision": 0.6492890995260664,
+              "recall": 0.5661157024793388
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 2418,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.5909809558030903,
+            "f1": 0.5746458474408109,
+            "auc": 0.6120866741240778,
+            "precision": 0.5982567337557076,
+            "recall": 0.5533315044065705,
+            "std_accuracy": 0.010364221832501694,
+            "std_f1": 0.017776893728493514,
+            "std_auc": 0.0226972192574652,
+            "brier": 0.24609925558312654,
+            "log_loss": 0.6888669771553485
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.5893312697058739,
+            "auc_ci_upper": 0.6338309878121138,
+            "auc_ci_mean": 0.6123755516574884
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.609504132231405,
+              "f1": 0.6037735849056604,
+              "auc": 0.6412130318967284,
+              "precision": 0.6127659574468085,
+              "recall": 0.5950413223140496
+            },
+            {
+              "fold": 1,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.5929752066115702,
+              "f1": 0.5870020964360587,
+              "auc": 0.6277747421624207,
+              "precision": 0.5957446808510638,
+              "recall": 0.5785123966942148
+            },
+            {
+              "fold": 2,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.5785123966942148,
+              "f1": 0.5603448275862069,
+              "auc": 0.5756608155180658,
+              "precision": 0.5855855855855856,
+              "recall": 0.5371900826446281
+            },
+            {
+              "fold": 3,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.587991718426501,
+              "f1": 0.5626373626373626,
+              "auc": 0.6156167483968313,
+              "precision": 0.5981308411214953,
+              "recall": 0.5311203319502075
+            },
+            {
+              "fold": 4,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.5859213250517599,
+              "f1": 0.5594713656387665,
+              "auc": 0.6001680326463426,
+              "precision": 0.5990566037735849,
+              "recall": 0.5247933884297521
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 120.24
+    },
+    "GCDC": {
+      "dataset": "GCDC",
+      "domain": "Multi-domain (Clinton, Enron, Yelp, Yahoo)",
+      "split": "all",
+      "n_samples": 792,
+      "n_features": 4,
+      "class_balance": 0.5,
+      "feature_names": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "topic_velocity",
+        "neighbor_score"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 792,
+          "n_features": 4,
+          "feature_names": [
+            "von_neumann_entropy",
+            "interaction_entropy",
+            "topic_velocity",
+            "neighbor_score"
+          ],
+          "metrics": {
+            "accuracy": 0.5758,
+            "f1": 0.5849,
+            "auc": 0.5912,
+            "precision": 0.5849,
+            "recall": 0.585,
+            "std_accuracy": 0.0,
+            "std_f1": 0.0,
+            "std_auc": 0.0,
+            "brier": 0.0,
+            "log_loss": 0.0
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.5912,
+            "auc_ci_upper": 0.5912,
+            "auc_ci_mean": 0.5912
+          },
+          "fold_results": []
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 792,
+          "n_features": 4,
+          "feature_names": [
+            "von_neumann_entropy",
+            "interaction_entropy",
+            "topic_velocity",
+            "neighbor_score"
+          ],
+          "metrics": {
+            "accuracy": 0.5379,
+            "f1": 0.5088,
+            "auc": 0.5487,
+            "precision": 0.5088,
+            "recall": 0.5088,
+            "std_accuracy": 0.0,
+            "std_f1": 0.0,
+            "std_auc": 0.0,
+            "brier": 0.0,
+            "log_loss": 0.0
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.5487,
+            "auc_ci_upper": 0.5487,
+            "auc_ci_mean": 0.5487
+          },
+          "fold_results": []
+        }
+      },
+      "elapsed_seconds": 5.74,
+      "data_type": "precomputed",
+      "note": "GCDC dataset with pre-computed features (no raw sentences available)"
+    },
+    "DCwiki": {
+      "dataset": "DCwiki",
+      "domain": "Factual",
+      "split": "test",
+      "n_samples": 4000,
+      "n_features": 7,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 4000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.8242499999999999,
+            "f1": 0.8218337645405454,
+            "auc": 0.9021012500000001,
+            "precision": 0.8339519321090998,
+            "recall": 0.8105,
+            "std_accuracy": 0.01321930406640227,
+            "std_f1": 0.012567577966305013,
+            "std_auc": 0.016846356430991204,
+            "brier": 0.12570970837399292,
+            "log_loss": 0.39815122251666374
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.8925751516301864,
+            "auc_ci_upper": 0.9114402964456378,
+            "auc_ci_mean": 0.9019338944237455
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.8425,
+              "f1": 0.8417085427135679,
+              "auc": 0.9312125,
+              "precision": 0.8459595959595959,
+              "recall": 0.8375
+            },
+            {
+              "fold": 1,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.82125,
+              "f1": 0.820125786163522,
+              "auc": 0.9002187500000001,
+              "precision": 0.8253164556962025,
+              "recall": 0.815
+            },
+            {
+              "fold": 2,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.8175,
+              "f1": 0.8165829145728644,
+              "auc": 0.8947750000000001,
+              "precision": 0.8207070707070707,
+              "recall": 0.8125
+            },
+            {
+              "fold": 3,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.805,
+              "f1": 0.8035264483627204,
+              "auc": 0.8795750000000001,
+              "precision": 0.8096446700507615,
+              "recall": 0.7975
+            },
+            {
+              "fold": 4,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.835,
+              "f1": 0.8272251308900523,
+              "auc": 0.904725,
+              "precision": 0.8681318681318682,
+              "recall": 0.79
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 4000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.8182499999999999,
+            "f1": 0.8175413824738662,
+            "auc": 0.886205,
+            "precision": 0.820623458704637,
+            "recall": 0.8145,
+            "std_accuracy": 0.014243419533244091,
+            "std_f1": 0.014583001566833289,
+            "std_auc": 0.014166834150357984,
+            "brier": 0.134971325,
+            "log_loss": 0.4672900084926656
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.8754545324272541,
+            "auc_ci_upper": 0.8960461971415125,
+            "auc_ci_mean": 0.8861082909066658
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.835,
+              "f1": 0.8354114713216958,
+              "auc": 0.911846875,
+              "precision": 0.8333333333333334,
+              "recall": 0.8375
+            },
+            {
+              "fold": 1,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.825,
+              "f1": 0.8241206030150754,
+              "auc": 0.887709375,
+              "precision": 0.8282828282828283,
+              "recall": 0.82
+            },
+            {
+              "fold": 2,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.80125,
+              "f1": 0.8005018820577164,
+              "auc": 0.8752375,
+              "precision": 0.8035264483627204,
+              "recall": 0.7975
+            },
+            {
+              "fold": 3,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.80125,
+              "f1": 0.8,
+              "auc": 0.8713125,
+              "precision": 0.8050632911392405,
+              "recall": 0.795
+            },
+            {
+              "fold": 4,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.82875,
+              "f1": 0.8276729559748428,
+              "auc": 0.88491875,
+              "precision": 0.8329113924050633,
+              "recall": 0.8225
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 144.32
+    },
+    "BSOarxiv": {
+      "dataset": "BSOarxiv",
+      "domain": "Academic",
+      "split": "test",
+      "n_samples": 8000,
+      "n_features": 7,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 8000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.483375,
+            "f1": 0.48462563302199985,
+            "auc": 0.47789671875,
+            "precision": 0.4834638657025142,
+            "recall": 0.4912500000000001,
+            "std_accuracy": 0.007911621199223328,
+            "std_f1": 0.03792030885026707,
+            "std_auc": 0.006742572074055128,
+            "brier": 0.25024823667997864,
+            "log_loss": 0.6936437118528904
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.4647367225714482,
+            "auc_ci_upper": 0.48947883411459153,
+            "auc_ci_mean": 0.4769159457015221
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.47875,
+              "f1": 0.42323651452282157,
+              "auc": 0.47541953125,
+              "precision": 0.47368421052631576,
+              "recall": 0.3825
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.47125,
+              "f1": 0.5346534653465347,
+              "auc": 0.46899140624999996,
+              "precision": 0.4774066797642436,
+              "recall": 0.6075
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.494375,
+              "f1": 0.5039852851011649,
+              "auc": 0.48489375,
+              "precision": 0.49458483754512633,
+              "recall": 0.51375
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.484375,
+              "f1": 0.4646333549643089,
+              "auc": 0.48654296874999997,
+              "precision": 0.48313090418353577,
+              "recall": 0.4475
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.488125,
+              "f1": 0.49661954517516904,
+              "auc": 0.47363593750000005,
+              "precision": 0.48851269649334944,
+              "recall": 0.505
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 8000,
+          "n_features": 7,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression"
+          ],
+          "metrics": {
+            "accuracy": 0.099625,
+            "f1": 0.1003080493922256,
+            "auc": 0.022882187499999995,
+            "precision": 0.10013914213805912,
+            "recall": 0.10049999999999999,
+            "std_accuracy": 0.004687083314813168,
+            "std_f1": 0.010822147660538971,
+            "std_auc": 0.002849915723123442,
+            "brier": 0.58773086122928,
+            "log_loss": 1.5361257992479944
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.020434960982577,
+            "auc_ci_upper": 0.025434370946349903,
+            "auc_ci_mean": 0.022870318289568318
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.096875,
+              "f1": 0.09968847352024922,
+              "auc": 0.021324218749999995,
+              "precision": 0.09937888198757763,
+              "recall": 0.1
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.098125,
+              "f1": 0.0872865275142315,
+              "auc": 0.022222656249999997,
+              "precision": 0.088348271446863,
+              "recall": 0.08625
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.10875,
+              "f1": 0.11428571428571428,
+              "auc": 0.02816640624999998,
+              "precision": 0.11358024691358025,
+              "recall": 0.115
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.095625,
+              "f1": 0.11063306699446834,
+              "auc": 0.0197484375,
+              "precision": 0.10882708585247884,
+              "recall": 0.1125
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.09875,
+              "f1": 0.08964646464646464,
+              "auc": 0.022949218749999993,
+              "precision": 0.09056122448979592,
+              "recall": 0.08875
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 145.23
+    }
+  },
+  "summary": {
+    "datasets": {
+      "BSOwiki": {
+        "n_samples": 8000,
+        "domain": "Factual",
+        "LR": {
+          "auc": 0.47992390625,
+          "f1": 0.49024262570550353,
+          "accuracy": 0.48525
+        },
+        "RF": {
+          "auc": 0.023791874999999987,
+          "f1": 0.09791279982189907,
+          "accuracy": 0.099625
+        }
+      },
+      "BSOrocstory": {
+        "n_samples": 8000,
+        "domain": "Narrative",
+        "LR": {
+          "auc": 0.48739109375,
+          "f1": 0.4963604255064603,
+          "accuracy": 0.492125
+        },
+        "RF": {
+          "auc": 0.025281249999999995,
+          "f1": 0.09873902882643767,
+          "accuracy": 0.099625
+        }
+      },
+      "DCchat": {
+        "n_samples": 2418,
+        "domain": "Conversational",
+        "LR": {
+          "auc": 0.6616598048848783,
+          "f1": 0.6067751441949,
+          "accuracy": 0.622417569255514
+        },
+        "RF": {
+          "auc": 0.6120866741240778,
+          "f1": 0.5746458474408109,
+          "accuracy": 0.5909809558030903
+        }
+      },
+      "GCDC": {
+        "n_samples": 792,
+        "domain": "Multi-domain (Clinton, Enron, Yelp, Yahoo)",
+        "LR": {
+          "auc": 0.5912,
+          "f1": 0.5849,
+          "accuracy": 0.5758
+        },
+        "RF": {
+          "auc": 0.5487,
+          "f1": 0.5088,
+          "accuracy": 0.5379
+        }
+      },
+      "DCwiki": {
+        "n_samples": 4000,
+        "domain": "Factual",
+        "LR": {
+          "auc": 0.9021012500000001,
+          "f1": 0.8218337645405454,
+          "accuracy": 0.8242499999999999
+        },
+        "RF": {
+          "auc": 0.886205,
+          "f1": 0.8175413824738662,
+          "accuracy": 0.8182499999999999
+        }
+      },
+      "BSOarxiv": {
+        "n_samples": 8000,
+        "domain": "Academic",
+        "LR": {
+          "auc": 0.47789671875,
+          "f1": 0.48462563302199985,
+          "accuracy": 0.483375
+        },
+        "RF": {
+          "auc": 0.022882187499999995,
+          "f1": 0.1003080493922256,
+          "accuracy": 0.099625
+        }
+      }
+    },
+    "overall": {
+      "LR_mean_auc": 0.6000287956058131,
+      "RF_mean_auc": 0.35315783110401294
+    }
+  }
+}

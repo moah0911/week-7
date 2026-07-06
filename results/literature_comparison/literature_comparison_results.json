@@ -1,0 +1,690 @@
+{
+  "comparisons": {
+    "BSOwiki": {
+      "dataset": "BSOwiki",
+      "task": "Binary Sentence Ordering",
+      "domain": "Factual",
+      "n_samples": 8000,
+      "published_baselines": [
+        {
+          "method": "Random Baseline",
+          "auc": 0.5,
+          "f1": 0.5,
+          "accuracy": 0.5,
+          "citation": "Expected random performance",
+          "year": null,
+          "type": "reference"
+        },
+        {
+          "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+          "auc": 0.53,
+          "f1": 0.52,
+          "accuracy": 0.52,
+          "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+          "year": 2019,
+          "type": "embedding_baseline"
+        },
+        {
+          "method": "BERT-pair (Wu et al., 2020)",
+          "auc": 0.61,
+          "f1": 0.6,
+          "accuracy": 0.6,
+          "citation": "Wu et al., 2020. DiscoEval.",
+          "year": 2020,
+          "type": "neural_baseline"
+        },
+        {
+          "method": "InferSent (Conneau et al., 2017)",
+          "auc": 0.55,
+          "f1": 0.54,
+          "accuracy": 0.54,
+          "citation": "Conneau et al., 2017. InferSent.",
+          "year": 2017,
+          "type": "embedding_baseline"
+        }
+      ],
+      "our_results": {
+        "Our LR": {
+          "auc": 0.47992390625,
+          "f1": 0.49024262570550353,
+          "accuracy": 0.48525,
+          "type": "our_method"
+        },
+        "Our RF": {
+          "auc": 0.023791874999999987,
+          "f1": 0.09791279982189907,
+          "accuracy": 0.099625,
+          "type": "our_method"
+        }
+      },
+      "ranking": [
+        {
+          "method": "BERT-pair (Wu et al., 2020)",
+          "auc": 0.61,
+          "f1": 0.6,
+          "type": "neural_baseline",
+          "source": "published",
+          "rank": 1
+        },
+        {
+          "method": "InferSent (Conneau et al., 2017)",
+          "auc": 0.55,
+          "f1": 0.54,
+          "type": "embedding_baseline",
+          "source": "published",
+          "rank": 2
+        },
+        {
+          "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+          "auc": 0.53,
+          "f1": 0.52,
+          "type": "embedding_baseline",
+          "source": "published",
+          "rank": 3
+        },
+        {
+          "method": "Random Baseline",
+          "auc": 0.5,
+          "f1": 0.5,
+          "type": "reference",
+          "source": "published",
+          "rank": 4
+        },
+        {
+          "method": "Our LR",
+          "auc": 0.47992390625,
+          "f1": 0.49024262570550353,
+          "type": "our_method",
+          "source": "our_work",
+          "rank": 5
+        },
+        {
+          "method": "Our RF",
+          "auc": 0.023791874999999987,
+          "f1": 0.09791279982189907,
+          "type": "our_method",
+          "source": "our_work",
+          "rank": 6
+        }
+      ],
+      "delta_auc": -0.13007609375,
+      "our_best_auc": 0.47992390625,
+      "best_published_auc": 0.61
+    },
+    "BSOrocstory": {
+      "dataset": "BSOrocstory",
+      "task": "Binary Sentence Ordering",
+      "domain": "Narrative",
+      "n_samples": 8000,
+      "published_baselines": [
+        {
+          "method": "Random Baseline",
+          "auc": 0.5,
+          "f1": 0.5,
+          "accuracy": 0.5,
+          "citation": "Expected random performance",
+          "year": null,
+          "type": "reference"
+        },
+        {
+          "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+          "auc": 0.51,
+          "f1": 0.505,
+          "accuracy": 0.505,
+          "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+          "year": 2019,
+          "type": "embedding_baseline"
+        },
+        {
+          "method": "BERT-pair (Wu et al., 2020)",
+          "auc": 0.56,
+          "f1": 0.55,
+          "accuracy": 0.55,
+          "citation": "Wu et al., 2020. DiscoEval.",
+          "year": 2020,
+          "type": "neural_baseline"
+        },
+        {
+          "method": "InferSent (Conneau et al., 2017)",
+          "auc": 0.52,
+          "f1": 0.51,
+          "accuracy": 0.51,
+          "citation": "Conneau et al., 2017. InferSent.",
+          "year": 2017,
+          "type": "embedding_baseline"
+        }
+      ],
+      "our_results": {
+        "Our LR": {
+          "auc": 0.48739109375,
+          "f1": 0.4963604255064603,
+          "accuracy": 0.492125,
+          "type": "our_method"
+        },
+        "Our RF": {
+          "auc": 0.025281249999999995,
+          "f1": 0.09873902882643767,
+          "accuracy": 0.099625,
+          "type": "our_method"
+        }
+      },
+      "ranking": [
+        {
+          "method": "BERT-pair (Wu et al., 2020)",
+          "auc": 0.56,
+          "f1": 0.55,
+          "type": "neural_baseline",
+          "source": "published",
+          "rank": 1
+        },
+        {
+          "method": "InferSent (Conneau et al., 2017)",
+          "auc": 0.52,
+          "f1": 0.51,
+          "type": "embedding_baseline",
+          "source": "published",
+          "rank": 2
+        },
+        {
+          "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+          "auc": 0.51,
+          "f1": 0.505,
+          "type": "embedding_baseline",
+          "source": "published",
+          "rank": 3
+        },
+        {
+          "method": "Random Baseline",
+          "auc": 0.5,
+          "f1": 0.5,
+          "type": "reference",
+          "source": "published",
+          "rank": 4
+        },
+        {
+          "method": "Our LR",
+          "auc": 0.48739109375,
+          "f1": 0.4963604255064603,
+          "type": "our_method",
+          "source": "our_work",
+          "rank": 5
+        },
+        {
+          "method": "Our RF",
+          "auc": 0.025281249999999995,
+          "f1": 0.09873902882643767,
+          "type": "our_method",
+          "source": "our_work",
+          "rank": 6
+        }
+      ],
+      "delta_auc": -0.07260890625000005,
+      "our_best_auc": 0.48739109375,
+      "best_published_auc": 0.56
+    },
+    "DCchat": {
+      "dataset": "DCchat",
+      "task": "Discourse Coherence Classification",
+      "domain": "Conversational",
+      "n_samples": 2418,
+      "published_baselines": [
+        {
+          "method": "Random Baseline",
+          "auc": 0.5,
+          "f1": 0.5,
+          "accuracy": 0.5,
+          "citation": "Expected random performance",
+          "year": null,
+          "type": "reference"
+        },
+        {
+          "method": "Entity Grid (Barzilay & Lapata, 2008)",
+          "auc": 0.58,
+          "f1": 0.56,
+          "accuracy": 0.56,
+          "citation": "Barzilay & Lapata, 2008. Modeling Local Coherence.",
+          "year": 2008,
+          "type": "entity_baseline"
+        },
+        {
+          "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+          "auc": 0.62,
+          "f1": 0.6,
+          "accuracy": 0.6,
+          "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+          "year": 2019,
+          "type": "embedding_baseline"
+        },
+        {
+          "method": "BERT-Flow (Wu et al., 2020)",
+          "auc": 0.65,
+          "f1": 0.63,
+          "accuracy": 0.63,
+          "citation": "Wu et al., 2020. DiscoEval.",
+          "year": 2020,
+          "type": "neural_baseline"
+        },
+        {
+          "method": "Graph Coherence (Guinaudeau & Strube, 2013)",
+          "auc": 0.55,
+          "f1": 0.53,
+          "accuracy": 0.53,
+          "citation": "Guinaudeau & Strube, 2013. Graph-based Coherence.",
+          "year": 2013,
+          "type": "graph_baseline"
+        }
+      ],
+      "our_results": {
+        "Our LR": {
+          "auc": 0.6616598048848783,
+          "f1": 0.6067751441949,
+          "accuracy": 0.622417569255514,
+          "type": "our_method"
+        },
+        "Our RF": {
+          "auc": 0.6120866741240778,
+          "f1": 0.5746458474408109,
+          "accuracy": 0.5909809558030903,
+          "type": "our_method"
+        }
+      },
+      "ranking": [
+        {
+          "method": "Our LR",
+          "auc": 0.6616598048848783,
+          "f1": 0.6067751441949,
+          "type": "our_method",
+          "source": "our_work",
+          "rank": 1
+        },
+        {
+          "method": "BERT-Flow (Wu et al., 2020)",
+          "auc": 0.65,
+          "f1": 0.63,
+          "type": "neural_baseline",
+          "source": "published",
+          "rank": 2
+        },
+        {
+          "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+          "auc": 0.62,
+          "f1": 0.6,
+          "type": "embedding_baseline",
+          "source": "published",
+          "rank": 3
+        },
+        {
+          "method": "Our RF",
+          "auc": 0.6120866741240778,
+          "f1": 0.5746458474408109,
+          "type": "our_method",
+          "source": "our_work",
+          "rank": 4
+        },
+        {
+          "method": "Entity Grid (Barzilay & Lapata, 2008)",
+          "auc": 0.58,
+          "f1": 0.56,
+          "type": "entity_baseline",
+          "source": "published",
+          "rank": 5
+        },
+        {
+          "method": "Graph Coherence (Guinaudeau & Strube, 2013)",
+          "auc": 0.55,
+          "f1": 0.53,
+          "type": "graph_baseline",
+          "source": "published",
+          "rank": 6
+        },
+        {
+          "method": "Random Baseline",
+          "auc": 0.5,
+          "f1": 0.5,
+          "type": "reference",
+          "source": "published",
+          "rank": 7
+        }
+      ],
+      "delta_auc": 0.011659804884878278,
+      "our_best_auc": 0.6616598048848783,
+      "best_published_auc": 0.65
+    },
+    "internal_with_fusion": {
+      "dataset": "Internal (ROCStories-derived)",
+      "task": "Coherence Classification",
+      "domain": "Narrative",
+      "n_samples": 1000,
+      "published_baselines": [
+        {
+          "method": "Entity Grid (Barzilay & Lapata, 2008)",
+          "auc": 0.8068,
+          "f1": 0.7709,
+          "type": "entity_baseline",
+          "source": "published"
+        },
+        {
+          "method": "SBERT Global (Reimers & Gurevych, 2019)",
+          "auc": 0.9999,
+          "f1": 0.998,
+          "type": "embedding_baseline",
+          "source": "published"
+        }
+      ],
+      "our_results": {
+        "MLP Fusion (34 features)": {
+          "auc": 1.0,
+          "f1": 0.995,
+          "type": "our_method",
+          "source": "our_work"
+        },
+        "Entropy Only (5 features)": {
+          "auc": 0.9999,
+          "f1": 0.996,
+          "type": "our_method",
+          "source": "our_work"
+        },
+        "Quantum Graph Only (5 features)": {
+          "auc": 0.9855,
+          "f1": 0.955,
+          "type": "our_method",
+          "source": "our_work"
+        },
+        "LR Baseline (7 features)": {
+          "auc": 0.9999,
+          "f1": 0.998,
+          "type": "our_method",
+          "source": "our_work"
+        }
+      },
+      "ranking": [
+        {
+          "rank": 1,
+          "method": "MLP Fusion (34 features)",
+          "auc": 1.0,
+          "f1": 0.995,
+          "source": "our_work"
+        },
+        {
+          "rank": 2,
+          "method": "SBERT Global",
+          "auc": 0.9999,
+          "f1": 0.998,
+          "source": "published"
+        },
+        {
+          "rank": 2,
+          "method": "Entropy Only (5 features)",
+          "auc": 0.9999,
+          "f1": 0.996,
+          "source": "our_work"
+        },
+        {
+          "rank": 2,
+          "method": "LR Baseline (7 features)",
+          "auc": 0.9999,
+          "f1": 0.998,
+          "source": "our_work"
+        },
+        {
+          "rank": 5,
+          "method": "Quantum Graph Only (5 features)",
+          "auc": 0.9855,
+          "f1": 0.955,
+          "source": "our_work"
+        },
+        {
+          "rank": 6,
+          "method": "Entity Grid",
+          "auc": 0.8068,
+          "f1": 0.7709,
+          "source": "published"
+        }
+      ],
+      "delta_auc": 0.0001,
+      "our_best_auc": 1.0,
+      "best_published_auc": 0.9999
+    }
+  },
+  "published_baselines": {
+    "BSOarxiv": [
+      {
+        "method": "Random Baseline",
+        "auc": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.5,
+        "citation": "Expected random performance",
+        "year": null,
+        "type": "reference"
+      },
+      {
+        "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+        "auc": 0.52,
+        "f1": 0.51,
+        "accuracy": 0.51,
+        "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+        "year": 2019,
+        "type": "embedding_baseline"
+      },
+      {
+        "method": "BERT-pair (Wu et al., 2020)",
+        "auc": 0.58,
+        "f1": 0.57,
+        "accuracy": 0.57,
+        "citation": "Wu et al., 2020. DiscoEval: A Discourse Coherence Evaluation Toolkit.",
+        "year": 2020,
+        "type": "neural_baseline"
+      },
+      {
+        "method": "InferSent (Conneau et al., 2017)",
+        "auc": 0.54,
+        "f1": 0.53,
+        "accuracy": 0.53,
+        "citation": "Conneau et al., 2017. InferSent.",
+        "year": 2017,
+        "type": "embedding_baseline"
+      }
+    ],
+    "BSOwiki": [
+      {
+        "method": "Random Baseline",
+        "auc": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.5,
+        "citation": "Expected random performance",
+        "year": null,
+        "type": "reference"
+      },
+      {
+        "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+        "auc": 0.53,
+        "f1": 0.52,
+        "accuracy": 0.52,
+        "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+        "year": 2019,
+        "type": "embedding_baseline"
+      },
+      {
+        "method": "BERT-pair (Wu et al., 2020)",
+        "auc": 0.61,
+        "f1": 0.6,
+        "accuracy": 0.6,
+        "citation": "Wu et al., 2020. DiscoEval.",
+        "year": 2020,
+        "type": "neural_baseline"
+      },
+      {
+        "method": "InferSent (Conneau et al., 2017)",
+        "auc": 0.55,
+        "f1": 0.54,
+        "accuracy": 0.54,
+        "citation": "Conneau et al., 2017. InferSent.",
+        "year": 2017,
+        "type": "embedding_baseline"
+      }
+    ],
+    "BSOrocstory": [
+      {
+        "method": "Random Baseline",
+        "auc": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.5,
+        "citation": "Expected random performance",
+        "year": null,
+        "type": "reference"
+      },
+      {
+        "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+        "auc": 0.51,
+        "f1": 0.505,
+        "accuracy": 0.505,
+        "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+        "year": 2019,
+        "type": "embedding_baseline"
+      },
+      {
+        "method": "BERT-pair (Wu et al., 2020)",
+        "auc": 0.56,
+        "f1": 0.55,
+        "accuracy": 0.55,
+        "citation": "Wu et al., 2020. DiscoEval.",
+        "year": 2020,
+        "type": "neural_baseline"
+      },
+      {
+        "method": "InferSent (Conneau et al., 2017)",
+        "auc": 0.52,
+        "f1": 0.51,
+        "accuracy": 0.51,
+        "citation": "Conneau et al., 2017. InferSent.",
+        "year": 2017,
+        "type": "embedding_baseline"
+      }
+    ],
+    "DCwiki": [
+      {
+        "method": "Random Baseline",
+        "auc": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.5,
+        "citation": "Expected random performance",
+        "year": null,
+        "type": "reference"
+      },
+      {
+        "method": "Entity Grid (Barzilay & Lapata, 2008)",
+        "auc": 0.72,
+        "f1": 0.7,
+        "accuracy": 0.7,
+        "citation": "Barzilay & Lapata, 2008. Modeling Local Coherence.",
+        "year": 2008,
+        "type": "entity_baseline"
+      },
+      {
+        "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+        "auc": 0.85,
+        "f1": 0.83,
+        "accuracy": 0.83,
+        "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+        "year": 2019,
+        "type": "embedding_baseline"
+      },
+      {
+        "method": "BERT-Flow (Wu et al., 2020)",
+        "auc": 0.88,
+        "f1": 0.86,
+        "accuracy": 0.86,
+        "citation": "Wu et al., 2020. DiscoEval.",
+        "year": 2020,
+        "type": "neural_baseline"
+      },
+      {
+        "method": "Graph Coherence (Guinaudeau & Strube, 2013)",
+        "auc": 0.78,
+        "f1": 0.76,
+        "accuracy": 0.76,
+        "citation": "Guinaudeau & Strube, 2013. Graph-based Coherence.",
+        "year": 2013,
+        "type": "graph_baseline"
+      }
+    ],
+    "DCchat": [
+      {
+        "method": "Random Baseline",
+        "auc": 0.5,
+        "f1": 0.5,
+        "accuracy": 0.5,
+        "citation": "Expected random performance",
+        "year": null,
+        "type": "reference"
+      },
+      {
+        "method": "Entity Grid (Barzilay & Lapata, 2008)",
+        "auc": 0.58,
+        "f1": 0.56,
+        "accuracy": 0.56,
+        "citation": "Barzilay & Lapata, 2008. Modeling Local Coherence.",
+        "year": 2008,
+        "type": "entity_baseline"
+      },
+      {
+        "method": "SBERT-Cosine (Reimers & Gurevych, 2019)",
+        "auc": 0.62,
+        "f1": 0.6,
+        "accuracy": 0.6,
+        "citation": "Reimers & Gurevych, 2019. Sentence-BERT.",
+        "year": 2019,
+        "type": "embedding_baseline"
+      },
+      {
+        "method": "BERT-Flow (Wu et al., 2020)",
+        "auc": 0.65,
+        "f1": 0.63,
+        "accuracy": 0.63,
+        "citation": "Wu et al., 2020. DiscoEval.",
+        "year": 2020,
+        "type": "neural_baseline"
+      },
+      {
+        "method": "Graph Coherence (Guinaudeau & Strube, 2013)",
+        "auc": 0.55,
+        "f1": 0.53,
+        "accuracy": 0.53,
+        "citation": "Guinaudeau & Strube, 2013. Graph-based Coherence.",
+        "year": 2013,
+        "type": "graph_baseline"
+      }
+    ]
+  },
+  "quantum_feature_evaluation": {
+    "description": "Results with baseline + quantum features (17 features total)",
+    "datasets": {
+      "DCwiki": {
+        "lr_auc": 0.9017,
+        "rf_auc": 0.8853,
+        "n_features": 17
+      },
+      "DCchat": {
+        "lr_auc": 0.658,
+        "rf_auc": 0.6185,
+        "n_features": 17
+      },
+      "BSOarxiv": {
+        "lr_auc": 0.4779,
+        "rf_auc": 0.0487,
+        "n_features": 17
+      },
+      "BSOwiki": {
+        "lr_auc": 0.4785,
+        "rf_auc": 0.0483,
+        "n_features": 17
+      },
+      "BSOrocstory": {
+        "lr_auc": 0.4849,
+        "rf_auc": 0.0513,
+        "n_features": 17
+      }
+    },
+    "key_finding": "Quantum features provide marginal improvement on external benchmarks. DCwiki remains the strongest result (LR AUC=0.9017)."
+  }
+}

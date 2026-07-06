@@ -1,0 +1,63 @@
+{
+  "density": {
+    "features": [
+      "density_graph",
+      "graph_density"
+    ],
+    "n_features": 2,
+    "mean_auc": 0.958382,
+    "best_feature": "graph_density",
+    "best_auc": 0.9855959999999999
+  },
+  "centrality": {
+    "features": [
+      "degree_centrality_max",
+      "avg_degree"
+    ],
+    "n_features": 2,
+    "mean_auc": 0.9480770000000001,
+    "best_feature": "degree_centrality_max",
+    "best_auc": 0.964986
+  },
+  "pagerank": {
+    "features": [
+      "pagerank_max"
+    ],
+    "n_features": 1,
+    "mean_auc": 0.433468,
+    "best_feature": "pagerank_max",
+    "best_auc": 0.433468
+  },
+  "modularity": {
+    "features": [
+      "modularity"
+    ],
+    "n_features": 1,
+    "mean_auc": 0.395686,
+    "best_feature": "modularity",
+    "best_auc": 0.395686
+  },
+  "fragmentation": {
+    "features": [
+      "component_count",
+      "disconnected_nodes",
+      "bridge_node_count",
+      "component_ratio",
+      "fragmentation_score"
+    ],
+    "n_features": 5,
+    "mean_auc": 0.8915596000000001,
+    "best_feature": "component_count",
+    "best_auc": 0.9636180000000001
+  },
+  "community": {
+    "features": [
+      "communities",
+      "largest_community"
+    ],
+    "n_features": 2,
+    "mean_auc": 0.912731,
+    "best_feature": "communities",
+    "best_auc": 0.9457579999999999
+  }
+}

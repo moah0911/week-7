@@ -1,0 +1,119 @@
+{
+  "feature_files": {
+    "entropy_quantum_fusion": {
+      "path": "publications/evidence_package/results/entropy_quantum_fusion_features.csv",
+      "exists": true,
+      "status": "OK"
+    },
+    "fusion_attention": {
+      "path": "data/features/fusion_attention_features.csv",
+      "exists": true,
+      "status": "OK"
+    },
+    "reliability": {
+      "path": "data/features/reliability_predictions.csv",
+      "exists": true,
+      "status": "OK"
+    },
+    "bhaskar": {
+      "path": "data/features/bhaskar_graph_features_v2.csv",
+      "exists": true,
+      "status": "OK"
+    },
+    "graph": {
+      "path": "data/features/graph_features.csv",
+      "exists": true,
+      "status": "OK"
+    }
+  },
+  "modules": {
+    "baseline": {
+      "expected_columns": 3,
+      "present_columns": 3,
+      "status": "PASS"
+    },
+    "entropy": {
+      "expected_columns": 5,
+      "present_columns": 5,
+      "status": "PASS"
+    },
+    "quantum_graph": {
+      "expected_columns": 5,
+      "present_columns": 5,
+      "status": "PASS"
+    },
+    "quantum_state": {
+      "expected_columns": 19,
+      "present_columns": 19,
+      "status": "PASS"
+    },
+    "quantum_attention": {
+      "expected_columns": 7,
+      "present_columns": 7,
+      "status": "PASS"
+    },
+    "propagation": {
+      "expected_columns": 3,
+      "present_columns": 3,
+      "status": "PASS"
+    },
+    "graph_structural": {
+      "expected_columns": 16,
+      "present_columns": 16,
+      "status": "PASS"
+    },
+    "graph_embeddings": {
+      "expected_columns": 16,
+      "present_columns": 16,
+      "status": "PASS"
+    },
+    "interaction": {
+      "expected_columns": 5,
+      "present_columns": 5,
+      "status": "PASS"
+    },
+    "mlp_fusion": {
+      "expected_columns": 11,
+      "present_columns": 11,
+      "status": "PASS"
+    },
+    "attention_fusion": {
+      "expected_columns": 10,
+      "present_columns": 10,
+      "status": "PASS"
+    },
+    "reliability": {
+      "expected_columns": 3,
+      "present_columns": 3,
+      "status": "PASS"
+    },
+    "unified_output": {
+      "expected_columns": 4,
+      "present_columns": 4,
+      "status": "PASS"
+    }
+  },
+  "data_quality": {
+    "total_rows": 1000,
+    "total_columns": 115,
+    "nan_rate_overall": 0.0,
+    "label_column_present": true,
+    "id_column_present": true
+  },
+  "model_performance": {
+    "cv_folds": 5,
+    "mean_auc": 0.9999,
+    "std_auc": 0.0002,
+    "mean_f1": 0.999,
+    "std_f1": 0.002,
+    "mean_accuracy": 0.999,
+    "std_accuracy": 0.002,
+    "n_samples": 1000,
+    "n_features": 113,
+    "label_distribution": {
+      "coherent": 500,
+      "incoherent": 500
+    }
+  },
+  "overall_status": "PASS"
+}

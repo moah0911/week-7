@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "n_samples": 1000,
+    "n_coherent": 500,
+    "n_incoherent": 500,
+    "baseline_features": [
+      "coherence_score",
+      "neighbor_score",
+      "von_neumann_entropy",
+      "interaction_entropy"
+    ],
+    "graph_features": [
+      "graph_coherence_score",
+      "spectral_entropy",
+      "fiedler_value",
+      "contradiction_score",
+      "topic_velocity",
+      "graph_density",
+      "pagerank_max",
+      "communities",
+      "avg_shortest_path",
+      "modularity",
+      "fragmentation"
+    ],
+    "timestamp": "2026-06-12T16:09:26.405971"
+  },
+  "benchmark_results": [
+    {
+      "feature_set": "Baseline",
+      "n_features": 4,
+      "mean_auc": 0.99986,
+      "std_auc": 0.0002800000000000136,
+      "min_auc": 0.9993,
+      "max_auc": 1.0
+    },
+    {
+      "feature_set": "Graph",
+      "n_features": 11,
+      "mean_auc": 0.9999,
+      "std_auc": 0.00012649110640672125,
+      "min_auc": 0.9997,
+      "max_auc": 1.0
+    },
+    {
+      "feature_set": "Combined",
+      "n_features": 15,
+      "mean_auc": 1.0,
+      "std_auc": 0.0,
+      "min_auc": 1.0,
+      "max_auc": 1.0
+    }
+  ],
+  "synergy_results": {
+    "Baseline+Graph": {
+      "auc_set1": 0.99986,
+      "auc_set2": 0.9999,
+      "auc_combined": 1.0,
+      "synergy": 9.999999999998899e-05,
+      "synergy_pct": 0.0100010001000089
+    },
+    "Baseline+Combined": {
+      "auc_set1": 0.99986,
+      "auc_set2": 1.0,
+      "auc_combined": 1.0,
+      "synergy": 0.0,
+      "synergy_pct": 0.0
+    },
+    "Graph+Combined": {
+      "auc_set1": 0.9999,
+      "auc_set2": 1.0,
+      "auc_combined": 1.0,
+      "synergy": 0.0,
+      "synergy_pct": 0.0
+    }
+  },
+  "correlation_summaries": {
+    "Baseline": {
+      "mean_correlation": 0.054452160200377964,
+      "max_correlation": 0.9727789319614085,
+      "n_high_corr_pairs": 4
+    },
+    "Graph": {
+      "mean_correlation": -0.036660309498956684,
+      "max_correlation": 0.9509437540890477,
+      "n_high_corr_pairs": 14
+    },
+    "Combined": {
+      "mean_correlation": -0.038328516739136335,
+      "max_correlation": 0.9727789319614085,
+      "n_high_corr_pairs": 30
+    }
+  }
+}

@@ -1,0 +1,7 @@
+configuration,n_features,accuracy_mean,accuracy_std,roc_auc_mean,roc_auc_std,ranking_quality_mean,ranking_quality_std,stage
+classical_only,29,0.999,0.002,1.0,0.0,1.0,0.0,week8_hybrid_fusion
+quantum_only,15,0.994,0.0037416573867739,1.0,0.0,1.0,0.0,week8_hybrid_fusion
+hybrid_weighted_fusion,44,0.999,0.002,1.0,0.0,1.0,0.0,week8_hybrid_fusion
+hybrid_learned_fusion,7,0.999,0.002,1.0,0.0,1.0,0.0,week8_hybrid_fusion
+hybrid_adaptive_fusion,44,0.999,0.002,1.0,0.0,1.0,0.0,week8_hybrid_fusion
+full_fusion_unweighted,44,0.999,0.002,1.0,0.0,1.0,0.0,week8_hybrid_fusion

@@ -1,0 +1,116 @@
+======================================================================
+PREDICTION RELIABILITY REPORT
+Day 32: Prediction Reliability Analysis
+======================================================================
+
+Dataset: ROCStories
+  Samples: 500
+  Features: 7
+  Classifier: logistic_regression
+
+  Calibration Metrics:
+    ECE: 0.0521
+    MCE: 0.2342
+    Brier Score: 0.2537
+    Log Loss: 0.7007
+    Accuracy: 0.4880
+    ROC-AUC: 0.4843
+
+  Uncertainty Metrics:
+    Mean Entropy: 0.9925
+    Mean Margin: 0.0802
+    Mean Confidence: 0.5401
+    Uncertain Predictions: 349 (69.80%)
+
+  Error Analysis:
+    Error Rate: 0.5120
+    Errors: 256/500
+    False Positives: 123
+    False Negatives: 133
+    Mean Error Confidence: 0.4983
+    Mean Correct Confidence: 0.5003
+
+  Cross-Classifier Consistency:
+    Classifiers: 3
+    Mean Pairwise Agreement: 0.5080
+    Unanimous Agreement: 0.2620
+
+----------------------------------------------------------------------
+Dataset: DCwiki
+  Samples: 500
+  Features: 7
+  Classifier: logistic_regression
+
+  Calibration Metrics:
+    ECE: 0.0389
+    MCE: 0.0983
+    Brier Score: 0.1323
+    Log Loss: 0.4172
+    Accuracy: 0.8040
+    ROC-AUC: 0.8942
+
+  Uncertainty Metrics:
+    Mean Entropy: 0.6130
+    Mean Margin: 0.6060
+    Mean Confidence: 0.8030
+    Uncertain Predictions: 32 (6.40%)
+
+  Error Analysis:
+    Error Rate: 0.1960
+    Errors: 98/500
+    False Positives: 48
+    False Negatives: 50
+    Mean Error Confidence: 0.4793
+    Mean Correct Confidence: 0.4666
+
+  Cross-Classifier Consistency:
+    Classifiers: 3
+    Mean Pairwise Agreement: 0.9187
+    Unanimous Agreement: 0.8780
+
+----------------------------------------------------------------------
+Dataset: DCchat
+  Samples: 500
+  Features: 7
+  Classifier: logistic_regression
+
+  Calibration Metrics:
+    ECE: 0.0948
+    MCE: 0.1917
+    Brier Score: 0.2381
+    Log Loss: 0.6683
+    Accuracy: 0.6180
+    ROC-AUC: 0.6264
+
+  Uncertainty Metrics:
+    Mean Entropy: 0.9304
+    Mean Margin: 0.2440
+    Mean Confidence: 0.6220
+    Uncertain Predictions: 119 (23.80%)
+
+  Error Analysis:
+    Error Rate: 0.3820
+    Errors: 191/500
+    False Positives: 84
+    False Negatives: 107
+    Mean Error Confidence: 0.5143
+    Mean Correct Confidence: 0.5125
+
+  Cross-Classifier Consistency:
+    Classifiers: 3
+    Mean Pairwise Agreement: 0.7853
+    Unanimous Agreement: 0.6780
+
+----------------------------------------------------------------------
+
+======================================================================
+SUMMARY
+======================================================================
+Average ECE: 0.0620
+Average Brier Score: 0.2080
+Average Accuracy: 0.6367
+Average Error Rate: 0.3633
+
+======================================================================
+END OF REPORT
+======================================================================

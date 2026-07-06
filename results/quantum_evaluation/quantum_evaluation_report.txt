@@ -1,0 +1,49 @@
+============================================================
+QUANTUM MODEL EVALUATION REPORT - Day 39
+============================================================
+
+Model: learned_fusion_10 (10 features)
+------------------------------------------------------------
+  Dataset: pipeline_1000 (1000 samples)
+    AUC: 0.9999
+    F1: 0.9950
+    Accuracy: 0.9950
+    Brier Score: 0.0036
+
+Model: rf_fusion_29 (29 features)
+------------------------------------------------------------
+  Dataset: pipeline_1000 (1000 samples)
+    AUC: 1.0000
+    F1: 1.0000
+    Accuracy: 1.0000
+    Brier Score: 0.0003
+
+------------------------------------------------------------
+VALIDATION AGAINST OFFICIAL NUMBERS
+------------------------------------------------------------
+Status: PASS
+  [PASS] learned_fusion_10/pipeline_1000/auc: expected=1.0, actual=0.9999
+  [PASS] learned_fusion_10/pipeline_1000/f1: expected=1.0, actual=0.9950
+  [PASS] learned_fusion_10/pipeline_1000/accuracy: expected=0.998, actual=0.9950
+  [PASS] learned_fusion_10/pipeline_1000/brier_score: expected=0.0025, actual=0.0036
+  [PASS] rf_fusion_29/pipeline_1000/auc: expected=1.0, actual=1.0000
+  [PASS] rf_fusion_29/pipeline_1000/f1: expected=0.999, actual=1.0000
+  [PASS] rf_fusion_29/pipeline_1000/accuracy: expected=0.999, actual=1.0000
+
+------------------------------------------------------------
+BASELINE COMPARISONS
+------------------------------------------------------------
+
+learned_fusion_10 on pipeline_1000:
+  vs entity_grid: AUC=0.9999 vs 0.8068 (improvement: +0.1931)
+  vs sbert_classical: AUC=0.9999 vs 0.9929 (improvement: +0.0070)
+  vs handcrafted_formula: AUC=0.9999 vs 0.9890 (improvement: +0.0109)
+
+rf_fusion_29 on pipeline_1000:
+  vs entity_grid: AUC=1.0000 vs 0.8068 (improvement: +0.1932)
+  vs sbert_classical: AUC=1.0000 vs 0.9929 (improvement: +0.0071)
+  vs handcrafted_formula: AUC=1.0000 vs 0.9890 (improvement: +0.0110)
+
+============================================================
+END OF REPORT
+============================================================

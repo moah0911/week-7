@@ -1,0 +1,11 @@
+model_a,model_b,mean_auc_a,mean_auc_b,mean_diff,paired_t_pvalue,paired_t_statistic,wilcoxon_pvalue,cohens_d,effect_size,bootstrap_ci_lower,bootstrap_ci_upper,significant_paired_t,significant_wilcoxon,ci_excludes_zero
+Baseline,Entropy,0.9932,1.0,-0.0068,0.004971,-5.6066,0.0625,-3.5495,large,-0.0086,-0.0046,True,False,True
+Baseline,Graph,0.9932,0.9894,0.0038,0.374526,0.9985,0.4375,0.8014,large,-0.0012,0.0114,False,False,False
+Baseline,Quantum,0.9932,0.9901,0.0031,0.364473,1.0222,0.8125,0.8595,large,-0.0008,0.0092,False,False,False
+Baseline,Full Integrated,0.9932,0.9999,-0.0067,0.006684,-5.163,0.0625,-3.4962,large,-0.0086,-0.0043,True,False,True
+Entropy,Graph,1.0,0.9894,0.0106,0.018816,3.8177,0.0625,2.4166,large,0.0064,0.0157,True,False,True
+Entropy,Quantum,1.0,0.9901,0.0099,0.006977,5.1011,0.0625,3.2292,large,0.0074,0.0137,True,False,True
+Entropy,Full Integrated,1.0,0.9999,0.0001,0.495354,0.7493,1.0,0.4961,negligible,-0.0001,0.0003,False,False,False
+Graph,Quantum,0.9894,0.9901,-0.0007,0.730032,-0.3702,0.625,-0.1382,negligible,-0.0036,0.0028,False,False,False
+Graph,Full Integrated,0.9894,0.9999,-0.0105,0.017473,-3.9046,0.0625,-2.3969,large,-0.0154,-0.0065,True,False,True
+Quantum,Full Integrated,0.9901,0.9999,-0.0098,0.00596,-5.3313,0.0625,-3.199,large,-0.0135,-0.0074,True,False,True

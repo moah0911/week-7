@@ -1,0 +1,461 @@
+[
+  {
+    "dataset": "ROCStories",
+    "n_samples": 500,
+    "n_features": 7,
+    "main_classifier": "logistic_regression",
+    "metrics": {
+      "calibration": {
+        "ece": 0.05211328311858767,
+        "mce": 0.23416941969317878,
+        "brier_score": 0.2537134907311211,
+        "log_loss": 0.7006934374567163,
+        "accuracy": 0.488,
+        "roc_auc": 0.48433773509403766,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245
+      },
+      "reliability_diagram": {
+        "bin_centers": [
+          0.05,
+          0.15000000000000002,
+          0.25,
+          0.38605635869023364,
+          0.4654178954413439,
+          0.5355542594772951,
+          0.6230583085820677,
+          0.75,
+          0.8500000000000001,
+          0.95
+        ],
+        "bin_accuracies": [
+          0.0,
+          0.0,
+          0.0,
+          0.4166666666666667,
+          0.5267489711934157,
+          0.5066079295154186,
+          0.3888888888888889,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bin_confidences": [
+          0.0,
+          0.0,
+          0.0,
+          0.38605635869023364,
+          0.4654178954413439,
+          0.5355542594772951,
+          0.6230583085820677,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "bin_counts": [
+          0,
+          0,
+          0,
+          12,
+          243,
+          227,
+          18,
+          0,
+          0,
+          0
+        ],
+        "n_bins": 10,
+        "ece": 0.05211328311858767,
+        "mce": 0.23416941969317878
+      },
+      "confidence_distribution": {
+        "mean_confidence": 0.5010301827047051,
+        "std_confidence": 0.05067198706993686,
+        "median_confidence": 0.49959470423626245,
+        "n_high_confidence": 18,
+        "n_low_confidence": 482,
+        "n_near_decision_boundary": 470,
+        "high_confidence_accuracy": 0.3888888888888889,
+        "low_confidence_accuracy": 0.491701244813278,
+        "mean_confidence_coherent": 0.4998876505133382,
+        "mean_confidence_incoherent": 0.4977806511369333
+      },
+      "uncertainty": {
+        "entropy_mean": 0.9925464697939294,
+        "entropy_std": 0.011165856009650777,
+        "entropy_max": 0.99999999617947,
+        "margin_mean": 0.08022656623717536,
+        "margin_std": 0.061955986553970714,
+        "confidence_mean": 0.5401132831185876,
+        "confidence_std": 0.03097799327698536,
+        "n_uncertain": 349,
+        "fraction_uncertain": 0.698
+      },
+      "error_analysis": {
+        "n_errors": 256,
+        "n_total": 500,
+        "error_rate": 0.512,
+        "mean_error_confidence": 0.4982820097340215,
+        "mean_correct_confidence": 0.5003085485420576,
+        "false_positives": 123,
+        "false_negatives": 133,
+        "feature_patterns": {
+          "sbert_cosine": {
+            "error_mean": 0.39931825808662325,
+            "correct_mean": 0.395090594885825,
+            "difference": 0.0042276632007982595
+          },
+          "entity_continuity": {
+            "error_mean": 0.11872651951997656,
+            "correct_mean": 0.11625139716840537,
+            "difference": 0.002475122351571199
+          },
+          "global_coherence": {
+            "error_mean": 0.6696493137800881,
+            "correct_mean": 0.6651606367621727,
+            "difference": 0.004488677017915332
+          },
+          "all_pairs_similarity": {
+            "error_mean": 0.39385223306271655,
+            "correct_mean": 0.384558578872515,
+            "difference": 0.009293654190201561
+          },
+          "centroid_coherence": {
+            "error_mean": 1.0000000247964635,
+            "correct_mean": 1.0000000255518273,
+            "difference": -7.553637715318473e-10
+          },
+          "first_last_similarity": {
+            "error_mean": 0.44816626999818254,
+            "correct_mean": 0.4410813133467035,
+            "difference": 0.0070849566514790685
+          },
+          "topic_progression": {
+            "error_mean": 0.8093019121134876,
+            "correct_mean": 0.8078839638276468,
+            "difference": 0.0014179482858407422
+          }
+        }
+      }
+    },
+    "consistency": {
+      "n_classifiers": 3,
+      "pairwise_agreement": {
+        "logistic_regression_vs_random_forest": 0.546,
+        "logistic_regression_vs_svm": 0.492,
+        "random_forest_vs_svm": 0.486
+      },
+      "mean_pairwise_agreement": 0.508,
+      "unanimous_agreement": 0.262,
+      "mean_probability_std": 0.06172017798366713,
+      "max_probability_std": 0.19902184002097
+    }
+  },
+  {
+    "dataset": "DCwiki",
+    "n_samples": 500,
+    "n_features": 7,
+    "main_classifier": "logistic_regression",
+    "metrics": {
+      "calibration": {
+        "ece": 0.03894560808152881,
+        "mce": 0.09832792698897985,
+        "brier_score": 0.1322808719398286,
+        "log_loss": 0.4171896179454222,
+        "accuracy": 0.804,
+        "roc_auc": 0.8941928815967961,
+        "n_samples": 500,
+        "n_coherent": 226,
+        "n_incoherent": 274
+      },
+      "reliability_diagram": {
+        "bin_centers": [
+          0.05248979149030869,
+          0.14925972280532704,
+          0.24667616357799707,
+          0.34587894805490627,
+          0.44452921586816296,
+          0.5439130765473987,
+          0.6475006182119898,
+          0.7547170808461965,
+          0.8546529837892622,
+          0.9605176051397788
+        ],
+        "bin_accuracies": [
+          0.011111111111111112,
+          0.1016949152542373,
+          0.20454545454545456,
+          0.3125,
+          0.5428571428571428,
+          0.5357142857142857,
+          0.6153846153846154,
+          0.7317073170731707,
+          0.8478260869565217,
+          0.9156626506024096
+        ],
+        "bin_confidences": [
+          0.05248979149030869,
+          0.14925972280532704,
+          0.24667616357799707,
+          0.34587894805490627,
+          0.44452921586816296,
+          0.5439130765473987,
+          0.6475006182119898,
+          0.7547170808461965,
+          0.8546529837892622,
+          0.9605176051397788
+        ],
+        "bin_counts": [
+          90,
+          59,
+          44,
+          48,
+          35,
+          28,
+          26,
+          41,
+          46,
+          83
+        ],
+        "n_bins": 10,
+        "ece": 0.03894560808152881,
+        "mce": 0.09832792698897985
+      },
+      "confidence_distribution": {
+        "mean_confidence": 0.47717969830307166,
+        "std_confidence": 0.33511926716046997,
+        "median_confidence": 0.41714981343662505,
+        "n_high_confidence": 196,
+        "n_low_confidence": 304,
+        "n_near_decision_boundary": 63,
+        "high_confidence_accuracy": 0.8214285714285714,
+        "low_confidence_accuracy": 0.7927631578947368,
+        "mean_confidence_coherent": 0.7297837563660977,
+        "mean_confidence_incoherent": 0.7311725539678914
+      },
+      "uncertainty": {
+        "entropy_mean": 0.6129815616298138,
+        "entropy_std": 0.30024397208295134,
+        "entropy_max": 0.9999998580282192,
+        "margin_mean": 0.6060004514933821,
+        "margin_std": 0.2899417361413394,
+        "confidence_mean": 0.803000225746691,
+        "confidence_std": 0.1449708680706697,
+        "n_uncertain": 32,
+        "fraction_uncertain": 0.064
+      },
+      "error_analysis": {
+        "n_errors": 98,
+        "n_total": 500,
+        "error_rate": 0.196,
+        "mean_error_confidence": 0.4792983093645757,
+        "mean_correct_confidence": 0.4665698593762792,
+        "false_positives": 48,
+        "false_negatives": 50,
+        "feature_patterns": {
+          "sbert_cosine": {
+            "error_mean": 0.30124821111260514,
+            "correct_mean": 0.3064426150778193,
+            "difference": -0.005194403965214145
+          },
+          "entity_continuity": {
+            "error_mean": 0.03226692052752559,
+            "correct_mean": 0.03668363301210613,
+            "difference": -0.004416712484580539
+          },
+          "global_coherence": {
+            "error_mean": 0.6046819443475931,
+            "correct_mean": 0.5998194994218746,
+            "difference": 0.004862444925718523
+          },
+          "all_pairs_similarity": {
+            "error_mean": 0.28971272760279143,
+            "correct_mean": 0.28666463224685224,
+            "difference": 0.0030480953559391954
+          },
+          "centroid_coherence": {
+            "error_mean": 1.0000000250886896,
+            "correct_mean": 1.0000000307290116,
+            "difference": -5.640321987243624e-09
+          },
+          "first_last_similarity": {
+            "error_mean": 0.3135261014864153,
+            "correct_mean": 0.2978596273593637,
+            "difference": 0.015666474127051577
+          },
+          "topic_progression": {
+            "error_mean": 0.7753144912143283,
+            "correct_mean": 0.7712408752862142,
+            "difference": 0.0040736159281140605
+          }
+        }
+      }
+    },
+    "consistency": {
+      "n_classifiers": 3,
+      "pairwise_agreement": {
+        "logistic_regression_vs_random_forest": 0.904,
+        "logistic_regression_vs_svm": 0.948,
+        "random_forest_vs_svm": 0.904
+      },
+      "mean_pairwise_agreement": 0.9186666666666666,
+      "unanimous_agreement": 0.878,
+      "mean_probability_std": 0.05416160924053774,
+      "max_probability_std": 0.19042174821882282
+    }
+  },
+  {
+    "dataset": "DCchat",
+    "n_samples": 500,
+    "n_features": 7,
+    "main_classifier": "logistic_regression",
+    "metrics": {
+      "calibration": {
+        "ece": 0.09481052050915799,
+        "mce": 0.1916712613222532,
+        "brier_score": 0.23808686764177775,
+        "log_loss": 0.668329414396272,
+        "accuracy": 0.618,
+        "roc_auc": 0.6264494842718944,
+        "n_samples": 500,
+        "n_coherent": 258,
+        "n_incoherent": 242
+      },
+      "reliability_diagram": {
+        "bin_centers": [
+          0.05,
+          0.1818133728565263,
+          0.26295627164544283,
+          0.35737932524313004,
+          0.44652608350738254,
+          0.5496310817628304,
+          0.6512295833028146,
+          0.7416712613222533,
+          0.8494670685735128,
+          0.9218603769364444
+        ],
+        "bin_accuracies": [
+          0.0,
+          0.3333333333333333,
+          0.30303030303030304,
+          0.51,
+          0.3488372093023256,
+          0.6147540983606558,
+          0.6538461538461539,
+          0.55,
+          0.9473684210526315,
+          1.0
+        ],
+        "bin_confidences": [
+          0.0,
+          0.1818133728565263,
+          0.26295627164544283,
+          0.35737932524313004,
+          0.44652608350738254,
+          0.5496310817628304,
+          0.6512295833028146,
+          0.7416712613222533,
+          0.8494670685735128,
+          0.9218603769364444
+        ],
+        "bin_counts": [
+          0,
+          3,
+          33,
+          100,
+          129,
+          122,
+          52,
+          40,
+          19,
+          2
+        ],
+        "n_bins": 10,
+        "ece": 0.09481052050915799,
+        "mce": 0.1916712613222532
+      },
+      "confidence_distribution": {
+        "mean_confidence": 0.502264340392212,
+        "std_confidence": 0.15132791763491932,
+        "median_confidence": 0.48890074273215084,
+        "n_high_confidence": 113,
+        "n_low_confidence": 387,
+        "n_near_decision_boundary": 251,
+        "high_confidence_accuracy": 0.672566371681416,
+        "low_confidence_accuracy": 0.6020671834625323,
+        "mean_confidence_coherent": 0.5359328862825261,
+        "mean_confidence_incoherent": 0.5336302250610981
+      },
+      "uncertainty": {
+        "entropy_mean": 0.930447520718735,
+        "entropy_std": 0.09801357389560397,
+        "entropy_max": 0.9999981056402498,
+        "margin_mean": 0.2440263257473476,
+        "margin_std": 0.17908717406553806,
+        "confidence_mean": 0.6220131628736739,
+        "confidence_std": 0.08954358703276903,
+        "n_uncertain": 119,
+        "fraction_uncertain": 0.238
+      },
+      "error_analysis": {
+        "n_errors": 191,
+        "n_total": 500,
+        "error_rate": 0.382,
+        "mean_error_confidence": 0.5143055852853078,
+        "mean_correct_confidence": 0.512506592186407,
+        "false_positives": 84,
+        "false_negatives": 107,
+        "feature_patterns": {
+          "sbert_cosine": {
+            "error_mean": 0.270110128494711,
+            "correct_mean": 0.28298789844465816,
+            "difference": -0.01287776994994716
+          },
+          "entity_continuity": {
+            "error_mean": 0.06627437318032986,
+            "correct_mean": 0.06749484412568459,
+            "difference": -0.0012204709453547263
+          },
+          "global_coherence": {
+            "error_mean": 0.5881515607015214,
+            "correct_mean": 0.5919627984252261,
+            "difference": -0.00381123772370473
+          },
+          "all_pairs_similarity": {
+            "error_mean": 0.270608296610389,
+            "correct_mean": 0.27498995669722687,
+            "difference": -0.00438166008683788
+          },
+          "centroid_coherence": {
+            "error_mean": 1.0000000187759832,
+            "correct_mean": 1.0000000197235437,
+            "difference": -9.475604745290411e-10
+          },
+          "first_last_similarity": {
+            "error_mean": 0.2752596278167793,
+            "correct_mean": 0.2810415057450364,
+            "difference": -0.005781877928257073
+          },
+          "topic_progression": {
+            "error_mean": 0.75958570261127,
+            "correct_mean": 0.7662875217499387,
+            "difference": -0.006701819138668741
+          }
+        }
+      }
+    },
+    "consistency": {
+      "n_classifiers": 3,
+      "pairwise_agreement": {
+        "logistic_regression_vs_random_forest": 0.732,
+        "logistic_regression_vs_svm": 0.85,
+        "random_forest_vs_svm": 0.774
+      },
+      "mean_pairwise_agreement": 0.7853333333333333,
+      "unanimous_agreement": 0.678,
+      "mean_probability_std": 0.06075406158560181,
+      "max_probability_std": 0.21138827492835754
+    }
+  }
+]

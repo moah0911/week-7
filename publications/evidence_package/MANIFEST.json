@@ -1,0 +1,66 @@
+{
+  "package_name": "Quantum Coherence Modeling - Publication Evidence Package",
+  "version": "1.0",
+  "generated_at": "2026-07-02T22:38:41.498837",
+  "contents": {
+    "tables": [
+      "ablation_table.txt",
+      "architecture_validation_table.md",
+      "external_benchmark_table.md",
+      "final_ablation_summary.csv",
+      "final_benchmark_table.md",
+      "final_model_comparison.csv",
+      "generalization_table.txt",
+      "literature_comparison_table.md",
+      "module_ablation_table.md",
+      "robustness_table.md",
+      "significance_table.md",
+      "statistical_certification_table.md"
+    ],
+    "docs": [
+      "benchmark_protocol_v2.md",
+      "day52_explanation_report.pdf",
+      "project_checklist.md",
+      "reviewer_objections_report.md",
+      "verification_report.md",
+      "week6_final_summary.md"
+    ],
+    "results": [
+      "entropy_quantum_fusion_features.csv",
+      "fusion_features.csv",
+      "fusion_report.json",
+      "publication_summary.json",
+      "quantum_feature_results.json",
+      "reliability_report.json",
+      "unified_coherence_features.csv"
+    ],
+    "supplementary": [
+      "attention_analysis.csv",
+      "attention_features.csv",
+      "community_evolution.csv",
+      "day50_full_predictions.csv",
+      "day50_system_report.json",
+      "day51_optimization_report.json",
+      "day51_optimized_predictions.csv",
+      "day52_explainability_results.csv",
+      "explainability_results.csv",
+      "failure_case_report.md",
+      "final_feature_importance.csv",
+      "final_results_summary.csv",
+      "final_statistics.csv",
+      "fusion_attention_features.csv",
+      "graph_topology_features.csv",
+      "graph_validation_results.csv",
+      "hybrid_prediction_results.csv",
+      "hybrid_quantum_model.pkl",
+      "hybrid_scaler.pkl",
+      "prediction_summary.json",
+      "propagation_analysis.csv",
+      "propagation_features.csv",
+      "quantum_similarity_features.csv",
+      "reliability_predictions.csv",
+      "reliability_report.txt",
+      "shared_explainability_results.csv"
+    ]
+  }
+}

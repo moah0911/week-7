@@ -1,0 +1,92 @@
+{
+  "pair_cosine_discoeval_BSOrocstory": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.374888151884079,
+    "reversed_mean": 0.374888151884079,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "cosine",
+    "task": "BSOrocstory"
+  },
+  "pair_entity_discoeval_BSOrocstory": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.17333333333333334,
+    "reversed_mean": 0.17333333333333334,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "entity",
+    "task": "BSOrocstory"
+  },
+  "pair_bge_m3_discoeval_BSOrocstory": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.374888151884079,
+    "reversed_mean": 0.374888151884079,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "bge_m3",
+    "task": "BSOrocstory"
+  },
+  "pair_cosine_discoeval_BSOwiki": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.3214158102869987,
+    "reversed_mean": 0.3214158102869987,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "cosine",
+    "task": "BSOwiki"
+  },
+  "pair_entity_discoeval_BSOwiki": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.014285714285714285,
+    "reversed_mean": 0.014285714285714285,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "entity",
+    "task": "BSOwiki"
+  },
+  "pair_bge_m3_discoeval_BSOwiki": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.3214158102869987,
+    "reversed_mean": 0.3214158102869987,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "bge_m3",
+    "task": "BSOwiki"
+  },
+  "pair_cosine_discoeval_BSOarxiv": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.5021993458271027,
+    "reversed_mean": 0.5021993458271027,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "cosine",
+    "task": "BSOarxiv"
+  },
+  "pair_entity_discoeval_BSOarxiv": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.0,
+    "reversed_mean": 0.0,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "entity",
+    "task": "BSOarxiv"
+  },
+  "pair_bge_m3_discoeval_BSOarxiv": {
+    "num_examples": 10,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.5021993458271027,
+    "reversed_mean": 0.5021993458271027,
+    "score_separation": 0.0,
+    "ties": 10,
+    "baseline": "bge_m3",
+    "task": "BSOarxiv"
+  }
+}

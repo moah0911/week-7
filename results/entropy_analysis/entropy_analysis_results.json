@@ -1,0 +1,27 @@
+{
+  "with_entropy": {
+    "train_accuracy": 0.94875,
+    "test_accuracy": 0.95,
+    "test_f1": 0.9494949494949495,
+    "roc_auc": 0.994572,
+    "feature_importance": {
+      "coherence_score": 0.8454916451834713,
+      "neighbor_score": 5.202398744233745,
+      "n_shifts": 0.0,
+      "entropy_coherence_score": -0.5918642874994771
+    }
+  },
+  "without_entropy": {
+    "train_accuracy": 0.95,
+    "test_accuracy": 0.95,
+    "test_f1": 0.9494949494949495,
+    "roc_auc": 0.993244
+  },
+  "delta": {
+    "roc_auc": 0.0013279999999999959,
+    "f1": 0.0
+  },
+  "n_examples": 1000,
+  "n_coherent": 500,
+  "n_incoherent": 500
+}

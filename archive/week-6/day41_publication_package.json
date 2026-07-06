@@ -1,0 +1,517 @@
+{
+  "project": "Quantum Multi-Sentence Coherence Modeling using Entanglement-Based Semantic Representations",
+  "author": "Shubhanshu Singh",
+  "date": "2026-06-16",
+  "week": 6,
+  "day": 41,
+  "status": "Publication Ready",
+  "main_results": {
+    "dataset": {
+      "total_paragraphs": 1000,
+      "coherent": 500,
+      "incoherent": 500,
+      "incoherence_types": 3,
+      "sentences_per_paragraph": 5,
+      "source": "ROCStories + cross-story mixing across 5 source stories"
+    },
+    "features": {
+      "total": 29,
+      "classical": 3,
+      "entropy": 5,
+      "graph_j": 16,
+      "graph_b": 5,
+      "classical_features": [
+        "neighbor_score",
+        "coherence_score",
+        "n_shifts"
+      ],
+      "entropy_features": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score"
+      ],
+      "graph_b_features": [
+        "b_graph_coherence_score",
+        "spectral_entropy",
+        "fiedler_value",
+        "contradiction_score",
+        "topic_velocity"
+      ]
+    },
+    "main_classification": {
+      "model": "Logistic Regression",
+      "config": "Entropy + Graph-B (10 features)",
+      "evaluation": "5-fold stratified CV",
+      "auc": 1.0,
+      "f1": 1.0,
+      "accuracy": 0.998,
+      "brier_score": 0.0025,
+      "log_loss": 0.0131,
+      "bootstrap_auc_ci_95": [
+        1.0,
+        1.0
+      ]
+    },
+    "rf_full_fusion": {
+      "model": "Random Forest",
+      "config": "Full Fusion (29 features)",
+      "n_estimators": 300,
+      "evaluation": "5-fold stratified CV",
+      "auc": 1.0,
+      "f1": 0.999,
+      "accuracy": 0.999
+    },
+    "ablation": {
+      "full_fusion_auc": 1.0,
+      "no_entanglement_auc": 0.2333,
+      "auc_drop": 0.7667,
+      "finding": "Removing entanglement features causes catastrophic AUC collapse"
+    },
+    "baselines": {
+      "entity_grid": {
+        "method": "spaCy NER + noun-chunk Jaccard similarity",
+        "dataset": "Same 1,000 paragraphs (fair comparison)",
+        "auc": 0.8068,
+        "f1": 0.7709,
+        "accuracy": 0.789,
+        "cohens_d": 1.3032
+      },
+      "sbert_classical": {
+        "method": "SBERT neighbor similarity (3 classical features)",
+        "auc": 0.9929
+      },
+      "handcrafted_formula": {
+        "method": "Handcrafted coherence formula",
+        "auc": 0.989
+      }
+    },
+    "feature_importance": {
+      "method": "RF mean decrease impurity (29 features)",
+      "top_features": [
+        {
+          "rank": 1,
+          "feature": "topic_velocity",
+          "importance": 0.1723,
+          "group": "Graph-B"
+        },
+        {
+          "rank": 2,
+          "feature": "interaction_entropy",
+          "importance": 0.147,
+          "group": "Entropy"
+        },
+        {
+          "rank": 3,
+          "feature": "structural_entropy",
+          "importance": 0.1294,
+          "group": "Entropy"
+        },
+        {
+          "rank": 4,
+          "feature": "neighbor_score",
+          "importance": 0.1104,
+          "group": "Classical"
+        },
+        {
+          "rank": 5,
+          "feature": "graph_density",
+          "importance": 0.1035,
+          "group": "Graph-J"
+        }
+      ]
+    },
+    "effect_sizes": {
+      "von_neumann_entropy": {
+        "cohens_d": -1.8008,
+        "direction": "coherent < incoherent"
+      },
+      "interaction_entropy": {
+        "cohens_d": 2.4156,
+        "direction": "coherent > incoherent"
+      },
+      "structural_entropy": {
+        "cohens_d": 2.0073,
+        "direction": "coherent > incoherent"
+      },
+      "entropy_coherence_score": {
+        "cohens_d": 0.8179,
+        "direction": "coherent > incoherent"
+      }
+    }
+  },
+  "generalization_results": {
+    "cross_domain": {
+      "wikipedia": {
+        "mean_coherence": 0.1752,
+        "gap": 0.1277
+      },
+      "reuters_news": {
+        "mean_coherence": 0.1264,
+        "gap": 0.0789
+      },
+      "educational": {
+        "mean_coherence": 0.4338,
+        "cohens_d": 8.2995
+      },
+      "scientific_arxiv": {
+        "mean_coherence": 0.4686,
+        "gap": 0.4211
+      },
+      "incoherent_baseline": 0.0475
+    },
+    "gcdc": {
+      "clinton": {
+        "auc": 0.7058,
+        "spearman": 0.3349,
+        "p_value": 0.0
+      },
+      "yahoo": {
+        "auc": 0.626,
+        "spearman": 0.1838,
+        "p_value": 0.0107
+      },
+      "enron": {
+        "auc": 0.6052,
+        "spearman": 0.1502,
+        "p_value": 0.0337
+      },
+      "yelp": {
+        "auc": 0.5119,
+        "spearman": 0.0113,
+        "p_value": 0.8743
+      },
+      "overall_spearman": 0.1512,
+      "overall_p": 0.0,
+      "n_docs": 792
+    }
+  },
+  "reliability_results": {
+    "brier_score": 0.0025,
+    "ece_proxy": 0.1938,
+    "high_conf_pct": 96.7,
+    "uncertain_pct": 0.1,
+    "high_conf_errors": 0,
+    "total_errors": 2,
+    "error_rate": 0.002,
+    "perturbation_auc_20pct_noise": 1.0,
+    "perturbation_flip_rate_20pct": 0.0039
+  },
+  "explainability_results": {
+    "coherent_samples": 50,
+    "incoherent_samples": 25,
+    "total_explained": 75,
+    "overall_accuracy": "74/75 correct (98.7%)",
+    "coherent_top_driver": "topic_velocity (17/50 = 34%)",
+    "incoherent_top_driver": "topic_velocity (13/25 = 52%)",
+    "topic_velocity_direction_consistency": "100% correct direction across all 75 samples",
+    "contradiction_score_finding": "Emerges as primary driver in 20% of incoherent cases, specifically domain-incoherent text"
+  },
+  "scalability_results": {
+    "variable_length": {
+      "lengths_tested": [
+        3,
+        5,
+        7,
+        10,
+        15
+      ],
+      "finding": "topic_velocity stable across all lengths; VNE meaningful at 10+ sentences",
+      "limitation": "VNE near-zero for <10 sentences"
+    },
+    "long_doc_discrimination": {
+      "coherent_mean_ns": 0.4276,
+      "incoherent_mean_ns": 0.022,
+      "coherent_mean_tv": 1.0613,
+      "incoherent_mean_tv": 1.3975,
+      "finding": "Pipeline discriminates correctly at 10-15 sentence length"
+    },
+    "sliding_window": {
+      "window_size": 5,
+      "coherent_mean_ns": 0.4059,
+      "incoherent_mean_ns": 0.0071,
+      "finding": "Zero overlap between coherent/incoherent across all 11 windows"
+    }
+  },
+  "reproducibility": {
+    "random_seeds": {
+      "sklearn_models": 42,
+      "bootstrap": 42,
+      "perturbation": 42,
+      "train_test_split": "stratified 5-fold CV, no held-out test set"
+    },
+    "cv_protocol": {
+      "folds": 5,
+      "strategy": "StratifiedKFold",
+      "shuffle": true,
+      "random_state": 42
+    },
+    "library_versions": {
+      "python": "3.12",
+      "scikit-learn": "1.6.1",
+      "sentence-transformers": "latest",
+      "spacy": "3.8.0",
+      "numpy": ">=1.24",
+      "pandas": ">=2.0",
+      "networkx": ">=3.0",
+      "scipy": ">=1.10"
+    },
+    "dataset": {
+      "total": 1000,
+      "coherent": 500,
+      "incoherent": 500,
+      "balanced": true,
+      "class_weight": "balanced (in all models)"
+    },
+    "model_artifacts": [
+      "learned_fusion_model.pkl  (LR, 10 features, Entropy+Graph-B)",
+      "learned_fusion_scaler.pkl (StandardScaler, 10 features)",
+      "rf_fusion_model.pkl       (RF 300 trees, 29 features, Full Fusion)",
+      "rf_fusion_scaler.pkl      (StandardScaler, 29 features)",
+      "rf_fusion_feature_names.pkl (ordered list of 29 feature names)"
+    ]
+  },
+  "figures": [
+    {
+      "figure_id": "Fig1",
+      "title": "ROC Curves \u2014 Key Fusion Configurations",
+      "file": "day29_fusion_plot.png (panel: ROC Curves)",
+      "caption": "ROC curves for key fusion configurations. Full Fusion (LR/RF) and Entropy-only achieve AUC=1.0000. Handcrafted formula baseline: AUC=0.989. Classical baseline: AUC=0.9929.",
+      "status": "\u2713 Ready"
+    },
+    {
+      "figure_id": "Fig2",
+      "title": "Feature Importance \u2014 RF Full Fusion",
+      "file": "day29_fusion_plot.png (panel: Feature Importance)",
+      "caption": "RF feature importances across 29 features. topic_velocity (0.172) and interaction_entropy (0.147) are the dominant signals.",
+      "status": "\u2713 Ready"
+    },
+    {
+      "figure_id": "Fig3",
+      "title": "AUC Ranking \u2014 Top 15 Fusion Configurations",
+      "file": "day29_fusion_plot.png (panel: AUC Ranking)",
+      "caption": "Top 15 fusion configurations ranked by ROC-AUC (5-fold CV, 95% bootstrap CI). Red dashed line indicates classical baseline (0.9929).",
+      "status": "\u2713 Ready"
+    },
+    {
+      "figure_id": "Fig4",
+      "title": "Reliability Analysis \u2014 Confidence Calibration",
+      "file": "day40_reliability_plots.png",
+      "caption": "Reliability curve, confidence distribution, bootstrap CIs, and perturbation stability analysis. Brier=0.0025, ECE=0.194, Bootstrap AUC CI=[1.0000, 1.0000].",
+      "status": "\u2713 Ready"
+    },
+    {
+      "figure_id": "Fig5",
+      "title": "Gain Over Classical Baseline (LR AUC)",
+      "file": "day29_fusion_plot.png (panel: Gain Over Classical Baseline)",
+      "caption": "AUC gain of each fusion configuration over the SBERT classical baseline. Full Fusion and Entropy+Graph-B achieve maximum gain of +0.0071.",
+      "status": "\u2713 Ready"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "Table1",
+      "title": "Main Results \u2014 Coherence Classification",
+      "content": {
+        "Entity Grid (fair)": {
+          "AUC": 0.8068,
+          "F1": 0.7709,
+          "Acc": 0.789
+        },
+        "SBERT Classical": {
+          "AUC": 0.9929,
+          "F1": "\u2014",
+          "Acc": "\u2014"
+        },
+        "No Entanglement (ablation)": {
+          "AUC": 0.2333,
+          "F1": "\u2014",
+          "Acc": "\u2014"
+        },
+        "Full Fusion LR (10 feat)": {
+          "AUC": 1.0,
+          "F1": 1.0,
+          "Acc": 0.998
+        },
+        "Full Fusion RF (29 feat)": {
+          "AUC": 1.0,
+          "F1": 0.999,
+          "Acc": 0.999
+        }
+      }
+    },
+    {
+      "table_id": "Table2",
+      "title": "Effect Sizes \u2014 Entropy Features",
+      "content": {
+        "interaction_entropy": {
+          "Cohen_d": 2.4156,
+          "direction": "\u2191 coherent"
+        },
+        "structural_entropy": {
+          "Cohen_d": 2.0073,
+          "direction": "\u2191 coherent"
+        },
+        "entropy_coherence_score": {
+          "Cohen_d": 0.8179,
+          "direction": "\u2191 coherent"
+        },
+        "von_neumann_entropy": {
+          "Cohen_d": -1.8008,
+          "direction": "\u2193 coherent"
+        }
+      }
+    },
+    {
+      "table_id": "Table3",
+      "title": "GCDC Generalization Results",
+      "content": {
+        "Clinton": {
+          "AUC": 0.7058,
+          "Spearman_rho": 0.3349,
+          "p": "<0.001"
+        },
+        "Yahoo": {
+          "AUC": 0.626,
+          "Spearman_rho": 0.1838,
+          "p": "0.011"
+        },
+        "Enron": {
+          "AUC": 0.6052,
+          "Spearman_rho": 0.1502,
+          "p": "0.034"
+        },
+        "Yelp": {
+          "AUC": 0.5119,
+          "Spearman_rho": 0.0113,
+          "p": "0.874"
+        },
+        "Overall": {
+          "AUC": "\u2014",
+          "Spearman_rho": 0.1512,
+          "p": "<0.001"
+        }
+      }
+    },
+    {
+      "table_id": "Table4",
+      "title": "Cross-Domain Generalization",
+      "content": {
+        "Scientific (arXiv)": {
+          "mean_coherence": 0.4686,
+          "gap": "+0.4211"
+        },
+        "Educational": {
+          "mean_coherence": 0.4338,
+          "gap": "+0.3863"
+        },
+        "Wikipedia": {
+          "mean_coherence": 0.1752,
+          "gap": "+0.1277"
+        },
+        "Reuters News": {
+          "mean_coherence": 0.1264,
+          "gap": "+0.0789"
+        },
+        "Incoherent baseline": {
+          "mean_coherence": 0.0475,
+          "gap": "0.0 (reference)"
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "AUC=1.0000 is specific to controlled binary classification on 1,000 constructed paragraphs \u2014 generalizability to naturally occurring text is partial (GCDC: AUC 0.51\u20130.71)",
+    "Incoherent samples are artificially constructed \u2014 real-world incoherence is noisier",
+    "VNE is near-zero for paragraphs with fewer than 10 sentences \u2014 length sensitivity",
+    "Multi-paragraph coherence discrimination is weak \u2014 paragraph boundary effects not modelled",
+    "Yelp (informal review text) shows no significant correlation (\u03c1=0.011) \u2014 pipeline less effective for opinion-heavy domains",
+    "ECE=0.194 indicates moderate overconfidence in intermediate probability ranges",
+    "Entity grid comparison uses constructed dataset \u2014 GCDC entity grid comparison not computed"
+  ],
+  "future_work": [
+    "Evaluation on PDTB discourse benchmark",
+    "Supervised fine-tuning on GCDC for domain adaptation",
+    "Higher-order entanglement (max_order > 3) for longer documents",
+    "Paragraph boundary modelling for multi-paragraph coherence",
+    "Length normalization of entropy features for variable-length paragraphs",
+    "Integration with LLM-based coherence scoring for hybrid approach"
+  ],
+  "reproducibility_checklist": [
+    {
+      "item": "Dataset balanced (500/500)",
+      "status": true
+    },
+    {
+      "item": "Class weights balanced in all models",
+      "status": true
+    },
+    {
+      "item": "Random seed fixed (42) across all experiments",
+      "status": true
+    },
+    {
+      "item": "5-fold stratified CV used consistently",
+      "status": true
+    },
+    {
+      "item": "Bootstrap CI reported for main result",
+      "status": true
+    },
+    {
+      "item": "Ablation result reported alongside main AUC",
+      "status": true
+    },
+    {
+      "item": "Effect sizes (Cohen's d) reported for all key features",
+      "status": true
+    },
+    {
+      "item": "Model artifacts saved and versioned",
+      "status": true
+    },
+    {
+      "item": "Feature names saved with model (rf_fusion_feature_names.pkl)",
+      "status": true
+    },
+    {
+      "item": "Library versions documented",
+      "status": true
+    },
+    {
+      "item": "Fair baseline comparison (same 1,000 paragraphs)",
+      "status": true
+    },
+    {
+      "item": "Cross-domain evaluation on unseen data",
+      "status": true
+    },
+    {
+      "item": "GCDC evaluation on human-annotated benchmark",
+      "status": true
+    },
+    {
+      "item": "Explainability analysis (75 samples, both classes)",
+      "status": true
+    },
+    {
+      "item": "Reliability/calibration analysis",
+      "status": true
+    },
+    {
+      "item": "Limitations explicitly documented",
+      "status": true
+    }
+  ],
+  "headline_findings": [
+    "Full Fusion achieves AUC=1.0000 (5-fold CV, n=1,000)",
+    "Ablation: removing entanglement collapses AUC to 0.2333 (-0.7667)",
+    "topic_velocity and interaction_entropy are dominant coherence signals",
+    "Pipeline generalizes: GCDC Clinton AUC=0.7058, Educational Cohen's d=8.30",
+    "Bootstrap 95% CI: [1.0000, 1.0000] \u2014 result is stable",
+    "Entity grid fair baseline: AUC=0.8068 (+0.1932 gap to fusion)",
+    "Zero high-confidence errors in 1,000 samples",
+    "AUC maintained at 1.0000 under 20% feature perturbation"
+  ]
+}

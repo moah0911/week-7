@@ -1,0 +1,319 @@
+{
+  "dataset": {
+    "total_paragraphs": 1000,
+    "coherent": 500,
+    "incoherent": 500,
+    "sources": {
+      "coherent_pool": 500,
+      "incoherent_cross_story": 200,
+      "incoherent_filler": 150,
+      "incoherent_cross_domain": 150
+    },
+    "grades": {
+      "LOW": 483,
+      "HIGH": 267,
+      "MEDIUM": 250
+    },
+    "avg_sentences": 5.0,
+    "avg_n_shifts": 4.0
+  },
+  "entropy": {
+    "von_neumann_entropy": {
+      "mean_coherent": 1.28133,
+      "mean_incoherent": 1.47339,
+      "gap": -0.19206,
+      "cohens_d": -1.8008,
+      "significant": true,
+      "effect_size": "large"
+    },
+    "interaction_entropy": {
+      "mean_coherent": 2.27452,
+      "mean_incoherent": 2.08675,
+      "gap": 0.18777,
+      "cohens_d": 2.4156,
+      "significant": true,
+      "effect_size": "large"
+    },
+    "structural_entropy": {
+      "mean_coherent": 1.38382,
+      "mean_incoherent": 1.36369,
+      "gap": 0.02013,
+      "cohens_d": 2.0073,
+      "significant": true,
+      "effect_size": "large"
+    },
+    "normalized_entropy": {
+      "mean_coherent": 0.78072,
+      "mean_incoherent": 0.80491,
+      "gap": -0.02419,
+      "cohens_d": -0.8179,
+      "significant": true,
+      "effect_size": "large"
+    },
+    "entropy_coherence_score": {
+      "mean_coherent": 0.21928,
+      "mean_incoherent": 0.19509,
+      "gap": 0.02419,
+      "cohens_d": 0.8179,
+      "significant": true,
+      "effect_size": "large"
+    }
+  },
+  "ablation": {
+    "Baseline (Classical Only)": {
+      "lr_auc": 0.9929,
+      "rf_auc": 1.0,
+      "features_used": 3,
+      "gain_over_baseline": null
+    },
+    "Entropy Only": {
+      "lr_auc": 0.9999,
+      "rf_auc": 1.0,
+      "features_used": 5,
+      "gain_over_baseline": 0.007
+    },
+    "Graph Only": {
+      "lr_auc": 0.9866,
+      "rf_auc": 0.998,
+      "features_used": 4,
+      "gain_over_baseline": -0.0063
+    },
+    "Classical + Graph": {
+      "lr_auc": 0.9974,
+      "rf_auc": 1.0,
+      "features_used": 7,
+      "gain_over_baseline": 0.0045
+    },
+    "Classical + Entropy": {
+      "lr_auc": 0.9998,
+      "rf_auc": 1.0,
+      "features_used": 8,
+      "gain_over_baseline": 0.0069
+    },
+    "Entropy + Graph": {
+      "lr_auc": 0.9997,
+      "rf_auc": 1.0,
+      "features_used": 9,
+      "gain_over_baseline": 0.0068
+    },
+    "Full Pipeline (All)": {
+      "lr_auc": 0.9997,
+      "rf_auc": 1.0,
+      "features_used": 12,
+      "gain_over_baseline": 0.0068
+    }
+  },
+  "generalization": {
+    "cross_domain_gaps": {
+      "narrative_rocstories_vs_incoherent_cross_story": 0.0513,
+      "narrative_rocstories_vs_incoherent_cross_domain": 0.0583,
+      "narrative_rocstories_vs_incoherent_filler": 0.0537,
+      "factual_wikipedia_vs_incoherent_cross_story": 0.0807,
+      "factual_wikipedia_vs_incoherent_cross_domain": 0.0877,
+      "factual_wikipedia_vs_incoherent_filler": 0.0831,
+      "technical_domain_vs_incoherent_cross_story": 0.0772,
+      "technical_domain_vs_incoherent_cross_domain": 0.0842,
+      "technical_domain_vs_incoherent_filler": 0.0796
+    },
+    "all_gaps_positive": true,
+    "n_positive_gaps": 9,
+    "total_combinations": 9,
+    "verdict": "GENERALIZES",
+    "sbert_consecutive_auc": 0.9993,
+    "sbert_global_auc": 0.9999,
+    "note": "Per-source AUC is NaN by design \u2014 each source has one class. Cross-source gaps confirm generalization."
+  },
+  "prior_days": {
+    "day30_stability": {
+      "stable_features": [
+        "n_shifts",
+        "structural_entropy",
+        "normalized_entropy",
+        "interaction_entropy",
+        "entropy_coherence_score",
+        "von_neumann_entropy"
+      ],
+      "unstable_features": [
+        "graph_coherence_score",
+        "coherence_score",
+        "degree_centrality_max",
+        "neighbor_score",
+        "graph_density"
+      ],
+      "large_effect_features": [
+        "graph_density",
+        "neighbor_score",
+        "graph_coherence_score",
+        "degree_centrality_max",
+        "coherence_score",
+        "interaction_entropy",
+        "structural_entropy",
+        "von_neumann_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score"
+      ],
+      "significant_features": [
+        "graph_density",
+        "neighbor_score",
+        "graph_coherence_score",
+        "degree_centrality_max",
+        "coherence_score",
+        "interaction_entropy",
+        "structural_entropy",
+        "von_neumann_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score"
+      ],
+      "robust_bootstrap": [
+        "n_shifts",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score",
+        "coherence_score",
+        "neighbor_score",
+        "pagerank_max",
+        "interaction_entropy",
+        "von_neumann_entropy",
+        "graph_coherence_score",
+        "graph_density",
+        "degree_centrality_max"
+      ],
+      "grade_sensitive_features": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score",
+        "graph_density",
+        "graph_coherence_score",
+        "pagerank_max",
+        "degree_centrality_max",
+        "coherence_score",
+        "neighbor_score"
+      ]
+    },
+    "day32_narrative": {
+      "entropy_captures_shifts": [],
+      "best_causal_feature": [
+        "structural_entropy",
+        "interaction_entropy",
+        "pagerank_max",
+        "graph_coherence_score",
+        "degree_centrality_max"
+      ],
+      "best_continuity_feature": [
+        "von_neumann_entropy",
+        "entropy_coherence_score",
+        "normalized_entropy",
+        "structural_entropy",
+        "interaction_entropy"
+      ],
+      "incoherence_type_means": [
+        {
+          "incoherence_type": "incoherent_cross_story"
+        },
+        {
+          "incoherence_type": "incoherent_filler"
+        },
+        {
+          "incoherence_type": "incoherent_cross_domain"
+        }
+      ]
+    },
+    "day33_figures": {
+      "fig1_roc_curves": "ROC curves for all feature groups",
+      "fig2_feature_importance": "Random Forest feature importance",
+      "fig3_correlation_heatmap": "Spearman correlation matrix",
+      "fig4_entropy_distributions": "Entropy distributions coherent vs incoherent",
+      "fig5_ablation_summary": "Ablation study AUC bar chart",
+      "benchmark_comparison_table": "System comparison table",
+      "auc_results": {
+        "Entropy Only": 0.9999439999999999,
+        "Graph Only": 0.986592,
+        "Classical Only": 0.992864,
+        "Combined (Full)": 0.999688
+      },
+      "ablation_results": {
+        "Classical Only": 0.9929,
+        "Entropy Only": 0.9999,
+        "Graph Only": 0.9866,
+        "Classical + Graph": 0.9974,
+        "Classical + Entropy": 0.9998,
+        "Full Pipeline": 0.9997
+      },
+      "top_features_by_importance": [
+        "interaction_entropy",
+        "structural_entropy",
+        "neighbor_score",
+        "graph_density",
+        "graph_coherence_score"
+      ]
+    }
+  },
+  "real_sbert_baseline": {
+    "sbert_consecutive_auc": 0.9993,
+    "sbert_global_auc": 0.9999,
+    "sbert_consecutive_gap": 0.3451,
+    "sbert_global_gap": 0.3321,
+    "source_file": "day27_with_real_sbert.csv",
+    "method": "all-mpnet-base-v2 consecutive cosine similarity",
+    "note": "Real independent SBERT baseline \u2014 not estimated. Generated by fix_gap2_real_sbert_baseline.py"
+  },
+  "systems_comparison": {
+    "Combined Classifier": {
+      "auc": 1.0,
+      "f1": 1.0,
+      "type": "your_system"
+    },
+    "SBERT Global (real)": {
+      "auc": 0.9999,
+      "f1": 0.998,
+      "type": "baseline"
+    },
+    "SBERT Consecutive (real)": {
+      "auc": 0.9993,
+      "f1": 0.9934,
+      "type": "baseline"
+    },
+    "Interaction Entropy": {
+      "auc": 0.9969,
+      "f1": 0.978,
+      "type": "single_feature"
+    },
+    "Quantum Pipeline (neighbor)": {
+      "auc": 0.9934,
+      "f1": 0.9589,
+      "type": "single_feature"
+    },
+    "Graph Density": {
+      "auc": 0.9877,
+      "f1": 0.9449,
+      "type": "single_feature"
+    },
+    "Quantum Pipeline (full)": {
+      "auc": 0.979,
+      "f1": 0.9211,
+      "type": "fixed_formula"
+    },
+    "Graph Coherence Score": {
+      "auc": 0.978,
+      "f1": 0.9425,
+      "type": "single_feature"
+    },
+    "Von Neumann Entropy": {
+      "auc": 0.929,
+      "f1": 0.8821,
+      "type": "single_feature"
+    },
+    "Handcrafted Formula": {
+      "auc": 0.9886,
+      "f1": 0.9629,
+      "type": "fixed_formula"
+    },
+    "No Entanglement (ablation)": {
+      "auc": 0.2333,
+      "f1": 0.0,
+      "type": "ablation"
+    }
+  }
+}

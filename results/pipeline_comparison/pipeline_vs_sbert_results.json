@@ -1,0 +1,44 @@
+{
+  "pipeline_classifier": {
+    "accuracy": 0.949,
+    "precision": 0.9628865979381444,
+    "recall": 0.934,
+    "f1": 0.9482233502538071,
+    "n_samples": 1000,
+    "n_coherent": 500,
+    "n_incoherent": 500,
+    "roc_auc": 0.994572
+  },
+  "pipeline_raw": {
+    "accuracy": 0.92,
+    "precision": 0.9085603112840467,
+    "recall": 0.934,
+    "f1": 0.9211045364891519,
+    "n_samples": 1000,
+    "n_coherent": 500,
+    "n_incoherent": 500,
+    "roc_auc": 0.9790179999999999,
+    "threshold": 0.07030150753768843
+  },
+  "sbert_optimized": {
+    "accuracy": 0.987,
+    "precision": 0.9959266802443992,
+    "recall": 0.978,
+    "f1": 0.9868819374369324,
+    "n_samples": 1000,
+    "n_coherent": 500,
+    "n_incoherent": 500,
+    "roc_auc": 0.9992519999999999,
+    "threshold": 0.20714679105797004
+  },
+  "comparison_table": "-------------------------------------------------------------------------------------\nMethod                           Accuracy  Precision     Recall         F1    ROC-AUC\n-------------------------------------------------------------------------------------\nPipeline (classifier)              0.9490     0.9629     0.9340     0.9482     0.9946\nPipeline (raw score)               0.9200     0.9086     0.9340     0.9211     0.9790\nSBERT (optimized threshold)        0.9870     0.9959     0.9780     0.9869     0.9993\n-------------------------------------------------------------------------------------",
+  "n_examples": 1000,
+  "n_coherent": 500,
+  "n_incoherent": 500,
+  "feature_analysis": {
+    "n_shifts_value": 4,
+    "n_shifts_note": "n_shifts is constant (always 4) - zero variance feature",
+    "features_used": "coherence_score, neighbor_score, n_shifts, entropy_coherence_score",
+    "effective_features": "coherence_score, neighbor_score, entropy_coherence_score"
+  }
+}

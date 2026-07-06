@@ -1,0 +1,290 @@
+{
+  "SBERT Cosine_uncorrupted": {
+    "mean_score": 0.4112094437237829,
+    "std_score": 0.09176435569297463,
+    "min_score": 0.20791080221533775,
+    "max_score": 0.6850767135620117,
+    "count": 200
+  },
+  "Entity Continuity_uncorrupted": {
+    "mean_score": 0.12849934613997113,
+    "std_score": 0.08771141941734929,
+    "min_score": 0.0,
+    "max_score": 0.4583333333333333,
+    "count": 200
+  },
+  "BGE-M3 Cosine_uncorrupted": {
+    "mean_score": 0.6245174666494131,
+    "std_score": 0.0519466629222181,
+    "min_score": 0.4778069779276848,
+    "max_score": 0.7420763671398163,
+    "count": 200
+  },
+  "Global Coherence_uncorrupted": {
+    "mean_score": 0.5869611271440369,
+    "std_score": 0.06651837696758356,
+    "min_score": 0.42738643961071787,
+    "max_score": 0.7693060664969723,
+    "count": 200
+  },
+  "SBERT Cosine_shuffle": {
+    "mean_score": 0.3993454370880499,
+    "std_score": 0.09870256357023856,
+    "min_score": 0.0978194447234273,
+    "max_score": 0.6536887586116791,
+    "count": 200,
+    "degradation_from_baseline": 0.011864
+  },
+  "Entity Continuity_shuffle": {
+    "mean_score": 0.12206001984126985,
+    "std_score": 0.08559126361327586,
+    "min_score": 0.0,
+    "max_score": 0.4583333333333333,
+    "count": 200,
+    "degradation_from_baseline": 0.006439
+  },
+  "BGE-M3 Cosine_shuffle": {
+    "mean_score": 0.6128842521831394,
+    "std_score": 0.054914956848625435,
+    "min_score": 0.46766334027051926,
+    "max_score": 0.7390335947275162,
+    "count": 200,
+    "degradation_from_baseline": 0.011633
+  },
+  "Global Coherence_shuffle": {
+    "mean_score": 0.5804479185523661,
+    "std_score": 0.06470847621424582,
+    "min_score": 0.43590059832371614,
+    "max_score": 0.7594733872220025,
+    "count": 200,
+    "degradation_from_baseline": 0.006513
+  },
+  "SBERT Cosine_swap_adjacent": {
+    "mean_score": 0.40159344068262726,
+    "std_score": 0.09364381312212021,
+    "min_score": 0.1857359940186143,
+    "max_score": 0.7167787551879883,
+    "count": 200,
+    "degradation_from_baseline": 0.009616
+  },
+  "Entity Continuity_swap_adjacent": {
+    "mean_score": 0.12331060606060606,
+    "std_score": 0.08879685604981503,
+    "min_score": 0.0,
+    "max_score": 0.5208333333333333,
+    "count": 200,
+    "degradation_from_baseline": 0.005189
+  },
+  "BGE-M3 Cosine_swap_adjacent": {
+    "mean_score": 0.617156483232975,
+    "std_score": 0.05096873810977878,
+    "min_score": 0.47748637944459915,
+    "max_score": 0.7566528916358948,
+    "count": 200,
+    "degradation_from_baseline": 0.007361
+  },
+  "Global Coherence_swap_adjacent": {
+    "mean_score": 0.5810449804926452,
+    "std_score": 0.06781805898244025,
+    "min_score": 0.3968553201941996,
+    "max_score": 0.7922294440597241,
+    "count": 200,
+    "degradation_from_baseline": 0.005916
+  },
+  "SBERT Cosine_random_insertion": {
+    "mean_score": 0.32296325990254987,
+    "std_score": 0.07900657994330772,
+    "min_score": 0.12792688384652137,
+    "max_score": 0.5333198040723801,
+    "count": 200,
+    "degradation_from_baseline": 0.088246
+  },
+  "Entity Continuity_random_insertion": {
+    "mean_score": 0.09285943362193361,
+    "std_score": 0.0642546850853321,
+    "min_score": 0.0,
+    "max_score": 0.32999999999999996,
+    "count": 200,
+    "degradation_from_baseline": 0.03564
+  },
+  "BGE-M3 Cosine_random_insertion": {
+    "mean_score": 0.5695377534925938,
+    "std_score": 0.04587869173351514,
+    "min_score": 0.43825547099113465,
+    "max_score": 0.6714741945266723,
+    "count": 200,
+    "degradation_from_baseline": 0.05498
+  },
+  "Global Coherence_random_insertion": {
+    "mean_score": 0.5177380958925597,
+    "std_score": 0.05451292990347351,
+    "min_score": 0.3823464188231197,
+    "max_score": 0.6763441725995574,
+    "count": 200,
+    "degradation_from_baseline": 0.069223
+  },
+  "SBERT Cosine_distractor_injection": {
+    "mean_score": 0.32589797229762185,
+    "std_score": 0.08009376487196135,
+    "min_score": 0.13707144185900688,
+    "max_score": 0.5981378614902496,
+    "count": 200,
+    "degradation_from_baseline": 0.085311
+  },
+  "Entity Continuity_distractor_injection": {
+    "mean_score": 0.09561255411255411,
+    "std_score": 0.07174540773570807,
+    "min_score": 0.0,
+    "max_score": 0.4066666666666666,
+    "count": 200,
+    "degradation_from_baseline": 0.032887
+  },
+  "BGE-M3 Cosine_distractor_injection": {
+    "mean_score": 0.5773763845860959,
+    "std_score": 0.044614102133384445,
+    "min_score": 0.4563674986362457,
+    "max_score": 0.7056318879127502,
+    "count": 200,
+    "degradation_from_baseline": 0.047141
+  },
+  "Global Coherence_distractor_injection": {
+    "mean_score": 0.5183774959446832,
+    "std_score": 0.05951117453273359,
+    "min_score": 0.39174378813059474,
+    "max_score": 0.6771509170954351,
+    "count": 200,
+    "degradation_from_baseline": 0.068584
+  },
+  "SBERT Cosine_contradictory_insertion": {
+    "mean_score": 0.3067817160958657,
+    "std_score": 0.07133658296479313,
+    "min_score": 0.14758530482649804,
+    "max_score": 0.5062083601951599,
+    "count": 200,
+    "degradation_from_baseline": 0.104428
+  },
+  "Entity Continuity_contradictory_insertion": {
+    "mean_score": 0.08187739898989899,
+    "std_score": 0.05891546742162784,
+    "min_score": 0.0,
+    "max_score": 0.36666666666666664,
+    "count": 200,
+    "degradation_from_baseline": 0.046622
+  },
+  "BGE-M3 Cosine_contradictory_insertion": {
+    "mean_score": 0.5721806671321392,
+    "std_score": 0.04428875169060462,
+    "min_score": 0.44260565638542176,
+    "max_score": 0.6827166557312012,
+    "count": 200,
+    "degradation_from_baseline": 0.052337
+  },
+  "Global Coherence_contradictory_insertion": {
+    "mean_score": 0.5169944581909455,
+    "std_score": 0.05731065971153403,
+    "min_score": 0.34856760076507665,
+    "max_score": 0.6668120103944521,
+    "count": 200,
+    "degradation_from_baseline": 0.069967
+  },
+  "SBERT Cosine_topic_drift": {
+    "mean_score": 0.2838969126259326,
+    "std_score": 0.06649793275245086,
+    "min_score": 0.10075144190341234,
+    "max_score": 0.5104538947343826,
+    "count": 200,
+    "degradation_from_baseline": 0.127313
+  },
+  "Entity Continuity_topic_drift": {
+    "mean_score": 0.07051844336219336,
+    "std_score": 0.05977990485275755,
+    "min_score": 0.0,
+    "max_score": 0.375,
+    "count": 200,
+    "degradation_from_baseline": 0.057981
+  },
+  "BGE-M3 Cosine_topic_drift": {
+    "mean_score": 0.5476416298374533,
+    "std_score": 0.043653958601842756,
+    "min_score": 0.4639526680111885,
+    "max_score": 0.6558413952589035,
+    "count": 200,
+    "degradation_from_baseline": 0.076876
+  },
+  "Global Coherence_topic_drift": {
+    "mean_score": 0.5316874454106035,
+    "std_score": 0.057163301466158306,
+    "min_score": 0.38232243356688517,
+    "max_score": 0.7022408657566861,
+    "count": 200,
+    "degradation_from_baseline": 0.055274
+  },
+  "metadata": {
+    "n_examples": 200,
+    "corruption_types": [
+      "shuffle",
+      "swap_adjacent",
+      "random_insertion",
+      "distractor_injection",
+      "contradictory_insertion",
+      "topic_drift"
+    ],
+    "baselines": [
+      "SBERT Cosine",
+      "Entity Continuity",
+      "BGE-M3 Cosine",
+      "Global Coherence"
+    ],
+    "elapsed_sec": 33.31
+  },
+  "degradation_summary": {
+    "SBERT Cosine": {
+      "hardest_corruption": "topic_drift",
+      "max_degradation": 0.127313,
+      "all_degradations": {
+        "shuffle": 0.011864,
+        "swap_adjacent": 0.009616,
+        "random_insertion": 0.088246,
+        "distractor_injection": 0.085311,
+        "contradictory_insertion": 0.104428,
+        "topic_drift": 0.127313
+      }
+    },
+    "Entity Continuity": {
+      "hardest_corruption": "topic_drift",
+      "max_degradation": 0.057981,
+      "all_degradations": {
+        "shuffle": 0.006439,
+        "swap_adjacent": 0.005189,
+        "random_insertion": 0.03564,
+        "distractor_injection": 0.032887,
+        "contradictory_insertion": 0.046622,
+        "topic_drift": 0.057981
+      }
+    },
+    "BGE-M3 Cosine": {
+      "hardest_corruption": "topic_drift",
+      "max_degradation": 0.076876,
+      "all_degradations": {
+        "shuffle": 0.011633,
+        "swap_adjacent": 0.007361,
+        "random_insertion": 0.05498,
+        "distractor_injection": 0.047141,
+        "contradictory_insertion": 0.052337,
+        "topic_drift": 0.076876
+      }
+    },
+    "Global Coherence": {
+      "hardest_corruption": "contradictory_insertion",
+      "max_degradation": 0.069967,
+      "all_degradations": {
+        "shuffle": 0.006513,
+        "swap_adjacent": 0.005916,
+        "random_insertion": 0.069223,
+        "distractor_injection": 0.068584,
+        "contradictory_insertion": 0.069967,
+        "topic_drift": 0.055274
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+============================================================
+UNIFIED FEATURE COMPARISON REPORT
+============================================================
+
+1. BENCHMARK RESULTS
+----------------------------------------
+
+Baseline:
+  Features: 4
+  AUC: 0.9999 +/- 0.0003
+
+Graph:
+  Features: 11
+  AUC: 0.9999 +/- 0.0001
+
+Combined:
+  Features: 15
+  AUC: 1.0000 +/- 0.0000
+
+2. SYNERGY ANALYSIS
+----------------------------------------
+
+Baseline+Graph:
+  AUC Set 1: 0.9999
+  AUC Set 2: 0.9999
+  AUC Combined: 1.0000
+  Synergy: 0.0001 (0.01%)
+
+Baseline+Combined:
+  AUC Set 1: 0.9999
+  AUC Set 2: 1.0000
+  AUC Combined: 1.0000
+  Synergy: 0.0000 (0.00%)
+
+Graph+Combined:
+  AUC Set 1: 0.9999
+  AUC Set 2: 1.0000
+  AUC Combined: 1.0000
+  Synergy: 0.0000 (0.00%)
+
+3. CORRELATION ANALYSIS
+----------------------------------------
+
+Baseline:
+  Mean Correlation: 0.0545
+  Max Correlation: 0.9728
+  High Correlation Pairs: 4
+
+Graph:
+  Mean Correlation: -0.0367
+  Max Correlation: 0.9509
+  High Correlation Pairs: 14
+
+Combined:
+  Mean Correlation: -0.0383
+  Max Correlation: 0.9728
+  High Correlation Pairs: 30
+
+4. TOP FEATURES BY IMPORTANCE
+----------------------------------------
+
+Baseline:
+  interaction_entropy: 4.6465
+  neighbor_score: 2.7028
+  von_neumann_entropy: 2.3937
+  coherence_score: 0.6132
+
+Graph:
+  topic_velocity: 4.1758
+  contradiction_score: 1.5627
+  avg_shortest_path: 1.0224
+  graph_density: 0.9989
+  pagerank_max: 0.9729
+
+Combined:
+  interaction_entropy: 2.7208
+  topic_velocity: 1.9605
+  contradiction_score: 1.5848
+  neighbor_score: 0.8474
+  fragmentation: 0.7103
+
+5. FEATURE REDUNDANCY
+----------------------------------------
+
+Baseline:
+  High Correlation Pairs: 4
+  Mean Absolute Correlation: 0.7262
+
+Graph:
+  High Correlation Pairs: 14
+  Mean Absolute Correlation: 0.3407
+
+Combined:
+  High Correlation Pairs: 30
+  Mean Absolute Correlation: 0.4047
+
+============================================================

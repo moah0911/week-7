@@ -1,0 +1,464 @@
+{
+  "ROCStories": {
+    "dataset": "ROCStories",
+    "n_seeds": 10,
+    "k_folds": 5,
+    "classifier": "logistic_regression",
+    "n_features": 7,
+    "overall_statistics": {
+      "roc_auc": {
+        "mean": 0.49047657315150744,
+        "std": 0.018488474126648904,
+        "min": 0.4650759423909424,
+        "max": 0.5232953024220526,
+        "range": 0.05821936003111017,
+        "cv": 0.03769491783848735,
+        "cv_percent": 3.769491783848735,
+        "ci_95_lower": 0.46527078211737005,
+        "ci_95_upper": 0.5213370870404881,
+        "stability": "MODERATE"
+      },
+      "f1_score": {
+        "mean": 0.48014154925480934,
+        "std": 0.018282161015961987,
+        "min": 0.4542234257320083,
+        "max": 0.5022620047830132,
+        "range": 0.04803857905100489,
+        "cv": 0.0380766068763187,
+        "cv_percent": 3.80766068763187,
+        "ci_95_lower": 0.4548255692180617,
+        "ci_95_upper": 0.5022151577609432,
+        "stability": "MODERATE"
+      },
+      "accuracy": {
+        "mean": 0.488,
+        "std": 0.015722595205626844,
+        "min": 0.45599999999999996,
+        "max": 0.514,
+        "range": 0.05800000000000005,
+        "cv": 0.032218432798415665,
+        "cv_percent": 3.2218432798415666,
+        "ci_95_lower": 0.46004999999999996,
+        "ci_95_upper": 0.5113,
+        "stability": "MODERATE"
+      }
+    },
+    "feature_importance_stability": {
+      "mean_spearman_correlation": 0.9373015873015873,
+      "per_feature_stability": {
+        "sbert_cosine": {
+          "mean_importance": 0.1433305244047009,
+          "std_importance": 0.04269797691186709,
+          "cv": 0.2978987001492244,
+          "stability": "MODERATE"
+        },
+        "entity_continuity": {
+          "mean_importance": 0.04145509486435842,
+          "std_importance": 0.015434771766570415,
+          "cv": 0.3723250861461824,
+          "stability": "UNSTABLE"
+        },
+        "global_coherence": {
+          "mean_importance": 0.02636384988045029,
+          "std_importance": 0.002879449336330313,
+          "cv": 0.10921960750753344,
+          "stability": "MODERATE"
+        },
+        "all_pairs_similarity": {
+          "mean_importance": 0.3627481964459003,
+          "std_importance": 0.0018685624819215609,
+          "cv": 0.005151128248821591,
+          "stability": "STABLE"
+        },
+        "centroid_coherence": {
+          "mean_importance": 0.03891713174615185,
+          "std_importance": 0.012582376384081176,
+          "cv": 0.3233120176007146,
+          "stability": "UNSTABLE"
+        },
+        "first_last_similarity": {
+          "mean_importance": 0.16999665866684335,
+          "std_importance": 0.0011955789787541735,
+          "cv": 0.007032955754131906,
+          "stability": "STABLE"
+        },
+        "topic_progression": {
+          "mean_importance": 0.32218880430976443,
+          "std_importance": 0.004411799167225589,
+          "cv": 0.013693210652297899,
+          "stability": "STABLE"
+        }
+      },
+      "most_stable_features": [
+        "all_pairs_similarity",
+        "first_last_similarity",
+        "topic_progression"
+      ],
+      "least_stable_features": [
+        "sbert_cosine",
+        "centroid_coherence",
+        "entity_continuity"
+      ]
+    },
+    "per_seed_summary": {
+      "42": {
+        "roc_auc": 0.5145921229484328,
+        "f1_score": 0.4937319051598255,
+        "accuracy": 0.49399999999999994
+      },
+      "43": {
+        "roc_auc": 0.4870854597136656,
+        "f1_score": 0.5019144062318166,
+        "accuracy": 0.49399999999999994
+      },
+      "44": {
+        "roc_auc": 0.4650759423909424,
+        "f1_score": 0.46223489209203505,
+        "accuracy": 0.48
+      },
+      "45": {
+        "roc_auc": 0.4819824780843781,
+        "f1_score": 0.4685871581612206,
+        "accuracy": 0.4880000000000001
+      },
+      "46": {
+        "roc_auc": 0.49180260466255465,
+        "f1_score": 0.5022620047830132,
+        "accuracy": 0.502
+      },
+      "47": {
+        "roc_auc": 0.4881540185972827,
+        "f1_score": 0.4748669658109866,
+        "accuracy": 0.4779999999999999
+      },
+      "48": {
+        "roc_auc": 0.4659418967306209,
+        "f1_score": 0.4542234257320083,
+        "accuracy": 0.45599999999999996
+      },
+      "49": {
+        "roc_auc": 0.4791989466695489,
+        "f1_score": 0.4568996190033568,
+        "accuracy": 0.47400000000000003
+      },
+      "50": {
+        "roc_auc": 0.5232953024220526,
+        "f1_score": 0.502053795796035,
+        "accuracy": 0.514
+      },
+      "51": {
+        "roc_auc": 0.5076369592955956,
+        "f1_score": 0.48464131977779534,
+        "accuracy": 0.5
+      }
+    }
+  },
+  "DCwiki": {
+    "dataset": "DCwiki",
+    "n_seeds": 10,
+    "k_folds": 5,
+    "classifier": "logistic_regression",
+    "n_features": 7,
+    "overall_statistics": {
+      "roc_auc": {
+        "mean": 0.895647570901029,
+        "std": 0.0027310660302143136,
+        "min": 0.8905431450353918,
+        "max": 0.8989786875393679,
+        "range": 0.008435542503976157,
+        "cv": 0.003049264151374673,
+        "cv_percent": 0.3049264151374673,
+        "ci_95_lower": 0.890853014394441,
+        "ci_95_upper": 0.8988475798950597,
+        "stability": "STABLE"
+      },
+      "f1_score": {
+        "mean": 0.7827469388011294,
+        "std": 0.006452987993314646,
+        "min": 0.7734061653405236,
+        "max": 0.7936837550323753,
+        "range": 0.020277589691851672,
+        "cv": 0.008244028399776521,
+        "cv_percent": 0.8244028399776522,
+        "ci_95_lower": 0.7734299454205452,
+        "ci_95_upper": 0.7930934563500507,
+        "stability": "STABLE"
+      },
+      "accuracy": {
+        "mean": 0.8056000000000001,
+        "std": 0.006053098380168648,
+        "min": 0.7959999999999999,
+        "max": 0.8140000000000001,
+        "range": 0.018000000000000127,
+        "cv": 0.007513776539434766,
+        "cv_percent": 0.7513776539434766,
+        "ci_95_lower": 0.79645,
+        "ci_95_upper": 0.8140000000000001,
+        "stability": "STABLE"
+      }
+    },
+    "feature_importance_stability": {
+      "mean_spearman_correlation": 1.0,
+      "per_feature_stability": {
+        "sbert_cosine": {
+          "mean_importance": 0.8943404240408002,
+          "std_importance": 0.004511497177227264,
+          "cv": 0.005044496542875096,
+          "stability": "STABLE"
+        },
+        "entity_continuity": {
+          "mean_importance": 0.2600826080227399,
+          "std_importance": 0.002591870058537883,
+          "cv": 0.00996556470362396,
+          "stability": "STABLE"
+        },
+        "global_coherence": {
+          "mean_importance": 0.1801804504492725,
+          "std_importance": 0.0012496690693822022,
+          "cv": 0.006935652931637167,
+          "stability": "STABLE"
+        },
+        "all_pairs_similarity": {
+          "mean_importance": 0.4980446737643862,
+          "std_importance": 0.003658614135349529,
+          "cv": 0.007345955750709097,
+          "stability": "STABLE"
+        },
+        "centroid_coherence": {
+          "mean_importance": 0.04211874840651643,
+          "std_importance": 0.01950362435674783,
+          "cv": 0.46306277120357914,
+          "stability": "UNSTABLE"
+        },
+        "first_last_similarity": {
+          "mean_importance": 0.60194638478438,
+          "std_importance": 0.0015447759263521354,
+          "cv": 0.0025663015268469155,
+          "stability": "STABLE"
+        },
+        "topic_progression": {
+          "mean_importance": 2.593098024691046,
+          "std_importance": 0.006218945067796436,
+          "cv": 0.0023982684065857445,
+          "stability": "STABLE"
+        }
+      },
+      "most_stable_features": [
+        "topic_progression",
+        "first_last_similarity",
+        "sbert_cosine"
+      ],
+      "least_stable_features": [
+        "all_pairs_similarity",
+        "entity_continuity",
+        "centroid_coherence"
+      ]
+    },
+    "per_seed_summary": {
+      "42": {
+        "roc_auc": 0.8971657920846539,
+        "f1_score": 0.7824103515785928,
+        "accuracy": 0.806
+      },
+      "43": {
+        "roc_auc": 0.8971653949074152,
+        "f1_score": 0.7734061653405236,
+        "accuracy": 0.7959999999999999
+      },
+      "44": {
+        "roc_auc": 0.8905431450353918,
+        "f1_score": 0.787010374415637,
+        "accuracy": 0.8100000000000002
+      },
+      "45": {
+        "roc_auc": 0.8919203421867217,
+        "f1_score": 0.7735118545850639,
+        "accuracy": 0.798
+      },
+      "46": {
+        "roc_auc": 0.8989786875393679,
+        "f1_score": 0.7910602053331548,
+        "accuracy": 0.8140000000000001
+      },
+      "47": {
+        "roc_auc": 0.8982391774891774,
+        "f1_score": 0.7936837550323753,
+        "accuracy": 0.8140000000000001
+      },
+      "48": {
+        "roc_auc": 0.8983959868979978,
+        "f1_score": 0.781556517178075,
+        "accuracy": 0.804
+      },
+      "49": {
+        "roc_auc": 0.8957324864479738,
+        "f1_score": 0.7781113126791726,
+        "accuracy": 0.8
+      },
+      "50": {
+        "roc_auc": 0.8945382603949895,
+        "f1_score": 0.780790109582423,
+        "accuracy": 0.8039999999999999
+      },
+      "51": {
+        "roc_auc": 0.893796436026601,
+        "f1_score": 0.7859287422862772,
+        "accuracy": 0.8099999999999999
+      }
+    }
+  },
+  "DCchat": {
+    "dataset": "DCchat",
+    "n_seeds": 10,
+    "k_folds": 5,
+    "classifier": "logistic_regression",
+    "n_features": 7,
+    "overall_statistics": {
+      "roc_auc": {
+        "mean": 0.6446106275248151,
+        "std": 0.0058431018947710705,
+        "min": 0.6330369597069596,
+        "max": 0.6525989767713368,
+        "range": 0.019562017064377213,
+        "cv": 0.009064544773652731,
+        "cv_percent": 0.9064544773652731,
+        "ci_95_lower": 0.6337573829882605,
+        "ci_95_upper": 0.6519345036367143,
+        "stability": "STABLE"
+      },
+      "f1_score": {
+        "mean": 0.6007762791163826,
+        "std": 0.006184141622935317,
+        "min": 0.5938616352201258,
+        "max": 0.6143541045860949,
+        "range": 0.020492469365969046,
+        "cv": 0.010293584879933853,
+        "cv_percent": 1.0293584879933853,
+        "ci_95_lower": 0.5943215384040033,
+        "ci_95_upper": 0.6132146498614504,
+        "stability": "MODERATE"
+      },
+      "accuracy": {
+        "mean": 0.6113999999999999,
+        "std": 0.00613514466007119,
+        "min": 0.604,
+        "max": 0.622,
+        "range": 0.018000000000000016,
+        "cv": 0.010034584004041856,
+        "cv_percent": 1.0034584004041855,
+        "ci_95_lower": 0.604,
+        "ci_95_upper": 0.6211,
+        "stability": "MODERATE"
+      }
+    },
+    "feature_importance_stability": {
+      "mean_spearman_correlation": 0.9928571428571431,
+      "per_feature_stability": {
+        "sbert_cosine": {
+          "mean_importance": 0.3062552211332119,
+          "std_importance": 0.0031097539838888287,
+          "cv": 0.010154125609294276,
+          "stability": "STABLE"
+        },
+        "entity_continuity": {
+          "mean_importance": 0.07208603001834188,
+          "std_importance": 0.009824188344724464,
+          "cv": 0.13628421959462542,
+          "stability": "MODERATE"
+        },
+        "global_coherence": {
+          "mean_importance": 0.06627159464633496,
+          "std_importance": 0.0008572640147396,
+          "cv": 0.012935617730559764,
+          "stability": "STABLE"
+        },
+        "all_pairs_similarity": {
+          "mean_importance": 0.23111262168943622,
+          "std_importance": 0.0033382270050132676,
+          "cv": 0.01444415705473282,
+          "stability": "STABLE"
+        },
+        "centroid_coherence": {
+          "mean_importance": 0.13621249994060167,
+          "std_importance": 0.0013908591862316598,
+          "cv": 0.010210951174364859,
+          "stability": "STABLE"
+        },
+        "first_last_similarity": {
+          "mean_importance": 0.20216888378847542,
+          "std_importance": 0.0017541805342505944,
+          "cv": 0.008676807733112642,
+          "stability": "STABLE"
+        },
+        "topic_progression": {
+          "mean_importance": 0.7303587382558078,
+          "std_importance": 0.004494733333740582,
+          "cv": 0.00615414466659849,
+          "stability": "STABLE"
+        }
+      },
+      "most_stable_features": [
+        "topic_progression",
+        "first_last_similarity",
+        "sbert_cosine"
+      ],
+      "least_stable_features": [
+        "global_coherence",
+        "all_pairs_similarity",
+        "entity_continuity"
+      ]
+    },
+    "per_seed_summary": {
+      "42": {
+        "roc_auc": 0.6467696046139894,
+        "f1_score": 0.5977584732758945,
+        "accuracy": 0.612
+      },
+      "43": {
+        "roc_auc": 0.6330369597069596,
+        "f1_score": 0.5972148590259259,
+        "accuracy": 0.6040000000000001
+      },
+      "44": {
+        "roc_auc": 0.6467189993708884,
+        "f1_score": 0.6092898613654527,
+        "accuracy": 0.6180000000000001
+      },
+      "45": {
+        "roc_auc": 0.6464460440071772,
+        "f1_score": 0.6143541045860949,
+        "accuracy": 0.622
+      },
+      "46": {
+        "roc_auc": 0.6525989767713368,
+        "f1_score": 0.5977036577956658,
+        "accuracy": 0.6119999999999999
+      },
+      "47": {
+        "roc_auc": 0.6362388409571857,
+        "f1_score": 0.5938616352201258,
+        "accuracy": 0.608
+      },
+      "48": {
+        "roc_auc": 0.6495062092973223,
+        "f1_score": 0.6044469222609277,
+        "accuracy": 0.618
+      },
+      "49": {
+        "roc_auc": 0.6496457628396813,
+        "f1_score": 0.5985673547529218,
+        "accuracy": 0.604
+      },
+      "50": {
+        "roc_auc": 0.643888716629419,
+        "f1_score": 0.5959056493706923,
+        "accuracy": 0.612
+      },
+      "51": {
+        "roc_auc": 0.6412561610541918,
+        "f1_score": 0.5986602735101246,
+        "accuracy": 0.604
+      }
+    }
+  }
+}

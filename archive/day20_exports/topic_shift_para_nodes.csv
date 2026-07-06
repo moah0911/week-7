@@ -1,0 +1,7 @@
+node_id,position,sentence_preview
+0,0,Natural language processing enables computers to understand 
+1,1,Transformers replaced recurrent networks as the dominant arc
+2,2,Pre-training on large corpora yields powerful general repres
+3,3,I went to the market and bought some fresh vegetables.
+4,4,Fine-tuning adapts pre-trained models to specific NLP tasks.
+5,5,"BERT, GPT, and T5 are widely used transformer-based language"

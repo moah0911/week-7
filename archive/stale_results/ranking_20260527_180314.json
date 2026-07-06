@@ -1,0 +1,506 @@
+{
+  "rank_cosine_discoeval_BSOrocstory": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.26881781220436096,
+        "original_score": 0.26881781220436096
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.495075523853302,
+        "original_score": 0.495075523853302
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.2923329174518585,
+        "original_score": 0.2923329174518585
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.33077800273895264,
+        "original_score": 0.33077800273895264
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.4874365031719208,
+        "original_score": 0.4874365031719208
+      }
+    ],
+    "baseline": "cosine",
+    "task": "BSOrocstory"
+  },
+  "rank_entity_discoeval_BSOrocstory": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.2,
+        "original_score": 0.2
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.6666666666666666,
+        "original_score": 0.6666666666666666
+      }
+    ],
+    "baseline": "entity",
+    "task": "BSOrocstory"
+  },
+  "rank_bge_m3_discoeval_BSOrocstory": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.26881781220436096,
+        "original_score": 0.26881781220436096
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.495075523853302,
+        "original_score": 0.495075523853302
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.2923329174518585,
+        "original_score": 0.2923329174518585
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.33077800273895264,
+        "original_score": 0.33077800273895264
+      },
+      {
+        "task": "BSOrocstory",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.4874365031719208,
+        "original_score": 0.4874365031719208
+      }
+    ],
+    "baseline": "bge_m3",
+    "task": "BSOrocstory"
+  },
+  "rank_cosine_discoeval_BSOwiki": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0483226552605629,
+        "original_score": 0.0483226552605629
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5304587483406067,
+        "original_score": 0.5304587483406067
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.21903960406780243,
+        "original_score": 0.21903960406780243
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5539594888687134,
+        "original_score": 0.5539594888687134
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.25529855489730835,
+        "original_score": 0.25529855489730835
+      }
+    ],
+    "baseline": "cosine",
+    "task": "BSOwiki"
+  },
+  "rank_entity_discoeval_BSOwiki": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.07142857142857142,
+        "original_score": 0.07142857142857142
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      }
+    ],
+    "baseline": "entity",
+    "task": "BSOwiki"
+  },
+  "rank_bge_m3_discoeval_BSOwiki": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0483226552605629,
+        "original_score": 0.0483226552605629
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5304587483406067,
+        "original_score": 0.5304587483406067
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.21903960406780243,
+        "original_score": 0.21903960406780243
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5539594888687134,
+        "original_score": 0.5539594888687134
+      },
+      {
+        "task": "BSOwiki",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.25529855489730835,
+        "original_score": 0.25529855489730835
+      }
+    ],
+    "baseline": "bge_m3",
+    "task": "BSOwiki"
+  },
+  "rank_cosine_discoeval_BSOarxiv": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.4039803743362427,
+        "original_score": 0.4039803743362427
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5158320069313049,
+        "original_score": 0.5158320069313049
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.47102048993110657,
+        "original_score": 0.47102048993110657
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5875458121299744,
+        "original_score": 0.5875458121299744
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5326180458068848,
+        "original_score": 0.5326180458068848
+      }
+    ],
+    "baseline": "cosine",
+    "task": "BSOarxiv"
+  },
+  "rank_entity_discoeval_BSOarxiv": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.0,
+        "original_score": 0.0
+      }
+    ],
+    "baseline": "entity",
+    "task": "BSOarxiv"
+  },
+  "rank_bge_m3_discoeval_BSOarxiv": {
+    "num_examples": 5,
+    "num_variants_per_example": 5,
+    "mrr": 1.0,
+    "top1_accuracy": 1.0,
+    "mean_rank": 0.0,
+    "median_rank": 0.0,
+    "ndcg_mean": 1.0,
+    "spearman_mean": 0.0,
+    "ranks": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "per_example": [
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.4039803743362427,
+        "original_score": 0.4039803743362427
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5158320069313049,
+        "original_score": 0.5158320069313049
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.47102048993110657,
+        "original_score": 0.47102048993110657
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5875458121299744,
+        "original_score": 0.5875458121299744
+      },
+      {
+        "task": "BSOarxiv",
+        "num_variants": 2,
+        "predicted_rank_of_original": 0,
+        "top_score": 0.5326180458068848,
+        "original_score": 0.5326180458068848
+      }
+    ],
+    "baseline": "bge_m3",
+    "task": "BSOarxiv"
+  }
+}

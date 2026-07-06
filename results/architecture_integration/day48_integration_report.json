@@ -1,0 +1,394 @@
+{
+  "day": 48,
+  "task": "Final Architecture Integration Study",
+  "n_samples": 1000,
+  "configurations_evaluated": [
+    "1. Entropy only",
+    "2. Graph only",
+    "3. Quantum only",
+    "4. Entropy + Graph",
+    "5. Graph + Quantum",
+    "6. Entropy + Quantum",
+    "7. Full Architecture"
+  ],
+  "results": {
+    "1. Entropy only": {
+      "config": "1. Entropy only",
+      "components": [
+        "entropy"
+      ],
+      "n_features": 5,
+      "features": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score"
+      ],
+      "lr": {
+        "auc": 0.9999,
+        "f1": 0.996,
+        "acc": 0.996
+      }
+    },
+    "2. Graph only": {
+      "config": "2. Graph only",
+      "components": [
+        "graph"
+      ],
+      "n_features": 25,
+      "features": [
+        "coherence_score",
+        "neighbor_score",
+        "n_shifts",
+        "graph_density",
+        "graph_coherence_score",
+        "community_count",
+        "degree_centrality_max",
+        "fragmentation_score",
+        "modularity",
+        "embedding_1",
+        "embedding_2",
+        "embedding_3",
+        "embedding_4",
+        "embedding_5",
+        "embedding_6",
+        "embedding_7",
+        "embedding_8",
+        "embedding_9",
+        "embedding_10",
+        "embedding_11",
+        "embedding_12",
+        "embedding_13",
+        "embedding_14",
+        "embedding_15",
+        "embedding_16"
+      ],
+      "lr": {
+        "auc": 0.9992,
+        "f1": 0.9901,
+        "acc": 0.99
+      }
+    },
+    "3. Quantum only": {
+      "config": "3. Quantum only",
+      "components": [
+        "quantum"
+      ],
+      "n_features": 27,
+      "features": [
+        "quantum_density",
+        "quantum_connectivity",
+        "quantum_entropy",
+        "quantum_centrality",
+        "quantum_spectral_gap",
+        "amplitude_0",
+        "amplitude_1",
+        "amplitude_2",
+        "amplitude_3",
+        "amplitude_4",
+        "amplitude_5",
+        "amplitude_6",
+        "amplitude_7",
+        "phase_0",
+        "phase_1",
+        "phase_2",
+        "phase_3",
+        "phase_4",
+        "phase_5",
+        "phase_6",
+        "phase_7",
+        "amplitude_entropy",
+        "phase_entropy",
+        "amplitude_std",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps"
+      ],
+      "lr": {
+        "auc": 0.9886,
+        "f1": 0.9531,
+        "acc": 0.953
+      }
+    },
+    "4. Entropy + Graph": {
+      "config": "4. Entropy + Graph",
+      "components": [
+        "entropy",
+        "graph"
+      ],
+      "n_features": 30,
+      "features": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score",
+        "coherence_score",
+        "neighbor_score",
+        "n_shifts",
+        "graph_density",
+        "graph_coherence_score",
+        "community_count",
+        "degree_centrality_max",
+        "fragmentation_score",
+        "modularity",
+        "embedding_1",
+        "embedding_2",
+        "embedding_3",
+        "embedding_4",
+        "embedding_5",
+        "embedding_6",
+        "embedding_7",
+        "embedding_8",
+        "embedding_9",
+        "embedding_10",
+        "embedding_11",
+        "embedding_12",
+        "embedding_13",
+        "embedding_14",
+        "embedding_15",
+        "embedding_16"
+      ],
+      "lr": {
+        "auc": 1.0,
+        "f1": 0.998,
+        "acc": 0.998
+      }
+    },
+    "5. Graph + Quantum": {
+      "config": "5. Graph + Quantum",
+      "components": [
+        "graph",
+        "quantum"
+      ],
+      "n_features": 52,
+      "features": [
+        "coherence_score",
+        "neighbor_score",
+        "n_shifts",
+        "graph_density",
+        "graph_coherence_score",
+        "community_count",
+        "degree_centrality_max",
+        "fragmentation_score",
+        "modularity",
+        "embedding_1",
+        "embedding_2",
+        "embedding_3",
+        "embedding_4",
+        "embedding_5",
+        "embedding_6",
+        "embedding_7",
+        "embedding_8",
+        "embedding_9",
+        "embedding_10",
+        "embedding_11",
+        "embedding_12",
+        "embedding_13",
+        "embedding_14",
+        "embedding_15",
+        "embedding_16",
+        "quantum_density",
+        "quantum_connectivity",
+        "quantum_entropy",
+        "quantum_centrality",
+        "quantum_spectral_gap",
+        "amplitude_0",
+        "amplitude_1",
+        "amplitude_2",
+        "amplitude_3",
+        "amplitude_4",
+        "amplitude_5",
+        "amplitude_6",
+        "amplitude_7",
+        "phase_0",
+        "phase_1",
+        "phase_2",
+        "phase_3",
+        "phase_4",
+        "phase_5",
+        "phase_6",
+        "phase_7",
+        "amplitude_entropy",
+        "phase_entropy",
+        "amplitude_std",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps"
+      ],
+      "lr": {
+        "auc": 0.9991,
+        "f1": 0.9911,
+        "acc": 0.991
+      }
+    },
+    "6. Entropy + Quantum": {
+      "config": "6. Entropy + Quantum",
+      "components": [
+        "entropy",
+        "quantum"
+      ],
+      "n_features": 32,
+      "features": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score",
+        "quantum_density",
+        "quantum_connectivity",
+        "quantum_entropy",
+        "quantum_centrality",
+        "quantum_spectral_gap",
+        "amplitude_0",
+        "amplitude_1",
+        "amplitude_2",
+        "amplitude_3",
+        "amplitude_4",
+        "amplitude_5",
+        "amplitude_6",
+        "amplitude_7",
+        "phase_0",
+        "phase_1",
+        "phase_2",
+        "phase_3",
+        "phase_4",
+        "phase_5",
+        "phase_6",
+        "phase_7",
+        "amplitude_entropy",
+        "phase_entropy",
+        "amplitude_std",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps"
+      ],
+      "lr": {
+        "auc": 0.9996,
+        "f1": 0.994,
+        "acc": 0.994
+      }
+    },
+    "7. Full Architecture": {
+      "config": "7. Full Architecture",
+      "components": [
+        "entropy",
+        "graph",
+        "quantum"
+      ],
+      "n_features": 57,
+      "features": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score",
+        "coherence_score",
+        "neighbor_score",
+        "n_shifts",
+        "graph_density",
+        "graph_coherence_score",
+        "community_count",
+        "degree_centrality_max",
+        "fragmentation_score",
+        "modularity",
+        "embedding_1",
+        "embedding_2",
+        "embedding_3",
+        "embedding_4",
+        "embedding_5",
+        "embedding_6",
+        "embedding_7",
+        "embedding_8",
+        "embedding_9",
+        "embedding_10",
+        "embedding_11",
+        "embedding_12",
+        "embedding_13",
+        "embedding_14",
+        "embedding_15",
+        "embedding_16",
+        "quantum_density",
+        "quantum_connectivity",
+        "quantum_entropy",
+        "quantum_centrality",
+        "quantum_spectral_gap",
+        "amplitude_0",
+        "amplitude_1",
+        "amplitude_2",
+        "amplitude_3",
+        "amplitude_4",
+        "amplitude_5",
+        "amplitude_6",
+        "amplitude_7",
+        "phase_0",
+        "phase_1",
+        "phase_2",
+        "phase_3",
+        "phase_4",
+        "phase_5",
+        "phase_6",
+        "phase_7",
+        "amplitude_entropy",
+        "phase_entropy",
+        "amplitude_std",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps"
+      ],
+      "lr": {
+        "auc": 0.9997,
+        "f1": 0.998,
+        "acc": 0.998
+      },
+      "mlp": {
+        "auc": 0.9998,
+        "f1": 0.999,
+        "acc": 0.999
+      }
+    }
+  },
+  "component_gains": {
+    "1. Entropy only": {
+      "auc": 0.9999,
+      "gain_vs_entropy": 0.0
+    },
+    "2. Graph only": {
+      "auc": 0.9992,
+      "gain_vs_entropy": -0.0007
+    },
+    "3. Quantum only": {
+      "auc": 0.9886,
+      "gain_vs_entropy": -0.0113
+    },
+    "4. Entropy + Graph": {
+      "auc": 1.0,
+      "gain_vs_entropy": 0.0001
+    },
+    "5. Graph + Quantum": {
+      "auc": 0.9991,
+      "gain_vs_entropy": -0.0008
+    },
+    "6. Entropy + Quantum": {
+      "auc": 0.9996,
+      "gain_vs_entropy": -0.0003
+    },
+    "7. Full Architecture": {
+      "auc": 0.9997,
+      "gain_vs_entropy": -0.0002
+    }
+  },
+  "best_configuration": {
+    "name": "4. Entropy + Graph",
+    "auc": 1.0,
+    "f1": 0.998
+  },
+  "key_findings": [
+    "Entropy alone achieves AUC=0.9999 \u2014 dominant signal",
+    "Graph alone achieves AUC=0.9992",
+    "Quantum alone achieves AUC=0.9886",
+    "Best configuration: 4. Entropy + Graph (AUC=1.0000)",
+    "All 7 architecture configurations evaluated systematically"
+  ]
+}

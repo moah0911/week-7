@@ -1,0 +1,7 @@
+week,stage,experiment,accuracy,roc_auc,ranking_quality
+8,hybrid_fusion,classical_only,0.999,1.0,1.0
+8,hybrid_fusion,quantum_only,0.994,1.0,1.0
+8,hybrid_fusion,hybrid_weighted_fusion,0.999,1.0,1.0
+8,hybrid_fusion,hybrid_learned_fusion,0.999,1.0,1.0
+8,hybrid_fusion,hybrid_adaptive_fusion,0.999,1.0,1.0
+8,hybrid_fusion,full_fusion_unweighted,0.999,1.0,1.0

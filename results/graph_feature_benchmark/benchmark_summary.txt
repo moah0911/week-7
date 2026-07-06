@@ -1,0 +1,64 @@
+======================================================================
+GRAPH FEATURE BENCHMARK REPORT
+======================================================================
+
+Total samples: 1000
+Coherent: 500
+Incoherent: 500
+Features evaluated: 31
+
+----------------------------------------------------------------------
+SINGLE FEATURE RANKING (by ROC-AUC)
+----------------------------------------------------------------------
+Rank   Feature                             AUC    Pearson   Spearman
+--------------------------------------------------------------------
+1      label_1                          1.0000     1.0000     1.0000
+2      sparsity                         0.9856    -0.8716    -0.8510
+3      largest_component                0.9673     0.8520     0.8600
+4      graph_density                    0.9856     0.8716     0.8510
+5      graph_density_3                  0.9856     0.8716     0.8510
+6      components_topology              0.9636    -0.8302    -0.8531
+7      component_count                  0.9636    -0.8302    -0.8531
+8      score_v2                         0.9774     0.8420     0.8284
+9      component_ratio                  0.9636    -0.8302    -0.8531
+10     degree_centrality_max            0.9650     0.8357     0.8393
+11     graph_coherence_score            0.9774     0.8420     0.8284
+12     degree_centrality_max_3          0.9650     0.8357     0.8393
+13     fragmentation_score              0.9609    -0.7904    -0.8456
+14     score_v1                         0.9644     0.8156     0.8054
+15     communities                      0.9458    -0.7886    -0.8232
+16     communities_1                    0.9458    -0.7886    -0.8232
+17     disconnected_nodes               0.9353    -0.7471    -0.8116
+18     edges                            0.9312     0.7369     0.7615
+19     density_graph                    0.9312     0.7369     0.7615
+20     avg_degree                       0.9312     0.7369     0.7615
+
+----------------------------------------------------------------------
+CATEGORY ANALYSIS
+----------------------------------------------------------------------
+Category               Features   Mean AUC Best Feature             
+--------------------------------------------------------------------
+density                       2     0.9584 graph_density            
+centrality                    2     0.9481 degree_centrality_max    
+pagerank                      1     0.4335 pagerank_max             
+modularity                    1     0.3957 modularity               
+fragmentation                 5     0.8916 component_count          
+community                     2     0.9127 communities              
+
+----------------------------------------------------------------------
+REDUNDANT FEATURE PAIRS (correlation > 0.9)
+----------------------------------------------------------------------
+  edges <-> density_graph: 1.0000
+  edges <-> avg_degree: 1.0000
+  edges <-> score_v1: 0.9795
+  edges <-> score_v2: 0.9409
+  edges <-> graph_coherence_score: 0.9409
+  density_graph <-> avg_degree: 1.0000
+  density_graph <-> score_v1: 0.9795
+  density_graph <-> score_v2: 0.9409
+  density_graph <-> graph_coherence_score: 0.9409
+  avg_degree <-> score_v1: 0.9795
+
+======================================================================
+END OF REPORT
+======================================================================

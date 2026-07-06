@@ -1,0 +1,11 @@
+config,lr_auc,rf_auc,gain_vs_classical
+Classical only,0.9929,1.0,0.0
+Entropy only,0.9999,1.0,0.007
+Graph-J only,0.9866,0.998,-0.0063
+Graph-B only,0.9995,1.0,0.0066
+Classical+Entropy,0.9998,1.0,0.0069
+Classical+Graph-J,0.9974,1.0,0.0045
+Classical+Graph-B,0.9996,1.0,0.0067
+Entropy+Graph-J,0.9997,1.0,0.0068
+Entropy+Graph-B,1.0,1.0,0.0071
+Full Fusion,1.0,1.0,0.0071

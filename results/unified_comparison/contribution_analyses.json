@@ -1,0 +1,515 @@
+{
+  "Baseline": {
+    "group_contributions": {
+      "all": {
+        "n_features": 4,
+        "mean_auc": 0.99986,
+        "std_auc": 0.0002800000000000136,
+        "feature_importance": {
+          "coherence_score": 0.6132229613582415,
+          "neighbor_score": 2.7027600422081233,
+          "von_neumann_entropy": 2.3936885789321036,
+          "interaction_entropy": 4.646499133589699
+        },
+        "feature_list": [
+          "coherence_score",
+          "neighbor_score",
+          "von_neumann_entropy",
+          "interaction_entropy"
+        ]
+      }
+    },
+    "feature_ranking": [
+      {
+        "feature": "interaction_entropy",
+        "importance": 4.646499133589699,
+        "rank": 1
+      },
+      {
+        "feature": "neighbor_score",
+        "importance": 2.7027600422081233,
+        "rank": 2
+      },
+      {
+        "feature": "von_neumann_entropy",
+        "importance": 2.3936885789321036,
+        "rank": 3
+      },
+      {
+        "feature": "coherence_score",
+        "importance": 0.6132229613582415,
+        "rank": 4
+      }
+    ],
+    "redundancy": {
+      "n_high_corr_pairs": 4,
+      "high_corr_pairs": [
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "neighbor_score",
+          "correlation": 0.9727789319614085
+        },
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "von_neumann_entropy",
+          "correlation": -0.7921488420545019
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "von_neumann_entropy",
+          "correlation": -0.797813532707051
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "interaction_entropy",
+          "correlation": 0.7003309540704723
+        }
+      ],
+      "mean_abs_correlation": 0.7262229257452546
+    }
+  },
+  "Graph": {
+    "group_contributions": {
+      "all": {
+        "n_features": 11,
+        "mean_auc": 0.9999,
+        "std_auc": 0.00012649110640672125,
+        "feature_importance": {
+          "graph_coherence_score": 0.43692625845300487,
+          "spectral_entropy": 0.05222282109026754,
+          "fiedler_value": 0.06361999613830358,
+          "contradiction_score": 1.5626599368889875,
+          "topic_velocity": 4.175835162593474,
+          "graph_density": 0.9988655398880585,
+          "pagerank_max": 0.9728502018973441,
+          "communities": 0.5850467838685476,
+          "avg_shortest_path": 1.0223893338963304,
+          "modularity": 0.3688408537646517,
+          "fragmentation": 0.9161738578716965
+        },
+        "feature_list": [
+          "graph_coherence_score",
+          "spectral_entropy",
+          "fiedler_value",
+          "contradiction_score",
+          "topic_velocity",
+          "graph_density",
+          "pagerank_max",
+          "communities",
+          "avg_shortest_path",
+          "modularity",
+          "fragmentation"
+        ]
+      }
+    },
+    "feature_ranking": [
+      {
+        "feature": "topic_velocity",
+        "importance": 4.175835162593474,
+        "rank": 1
+      },
+      {
+        "feature": "contradiction_score",
+        "importance": 1.5626599368889875,
+        "rank": 2
+      },
+      {
+        "feature": "avg_shortest_path",
+        "importance": 1.0223893338963304,
+        "rank": 3
+      },
+      {
+        "feature": "graph_density",
+        "importance": 0.9988655398880585,
+        "rank": 4
+      },
+      {
+        "feature": "pagerank_max",
+        "importance": 0.9728502018973441,
+        "rank": 5
+      },
+      {
+        "feature": "fragmentation",
+        "importance": 0.9161738578716965,
+        "rank": 6
+      },
+      {
+        "feature": "communities",
+        "importance": 0.5850467838685476,
+        "rank": 7
+      },
+      {
+        "feature": "graph_coherence_score",
+        "importance": 0.43692625845300487,
+        "rank": 8
+      },
+      {
+        "feature": "modularity",
+        "importance": 0.3688408537646517,
+        "rank": 9
+      },
+      {
+        "feature": "fiedler_value",
+        "importance": 0.06361999613830358,
+        "rank": 10
+      },
+      {
+        "feature": "spectral_entropy",
+        "importance": 0.05222282109026754,
+        "rank": 11
+      }
+    ],
+    "redundancy": {
+      "n_high_corr_pairs": 14,
+      "high_corr_pairs": [
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "topic_velocity",
+          "correlation": -0.8149478142432974
+        },
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "graph_density",
+          "correlation": 0.9359492968045784
+        },
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "communities",
+          "correlation": -0.8922849494844848
+        },
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "fragmentation",
+          "correlation": -0.9277209185766657
+        },
+        {
+          "feature_1": "contradiction_score",
+          "feature_2": "topic_velocity",
+          "correlation": 0.7072991782079175
+        },
+        {
+          "feature_1": "topic_velocity",
+          "feature_2": "graph_density",
+          "correlation": -0.8405589538184602
+        },
+        {
+          "feature_1": "topic_velocity",
+          "feature_2": "communities",
+          "correlation": 0.7678227176261644
+        },
+        {
+          "feature_1": "topic_velocity",
+          "feature_2": "fragmentation",
+          "correlation": 0.7973147797962504
+        },
+        {
+          "feature_1": "graph_density",
+          "feature_2": "communities",
+          "correlation": -0.9080846242733864
+        },
+        {
+          "feature_1": "graph_density",
+          "feature_2": "fragmentation",
+          "correlation": -0.928544218750053
+        },
+        {
+          "feature_1": "pagerank_max",
+          "feature_2": "avg_shortest_path",
+          "correlation": 0.7076144265341643
+        },
+        {
+          "feature_1": "communities",
+          "feature_2": "avg_shortest_path",
+          "correlation": -0.7289364369200749
+        },
+        {
+          "feature_1": "communities",
+          "feature_2": "fragmentation",
+          "correlation": 0.9509437540890477
+        },
+        {
+          "feature_1": "avg_shortest_path",
+          "feature_2": "fragmentation",
+          "correlation": -0.7777290809659054
+        }
+      ],
+      "mean_abs_correlation": 0.34069686359480217
+    }
+  },
+  "Combined": {
+    "group_contributions": {
+      "all": {
+        "n_features": 15,
+        "mean_auc": 1.0,
+        "std_auc": 0.0,
+        "feature_importance": {
+          "coherence_score": 0.27226140150039196,
+          "neighbor_score": 0.8474160906441043,
+          "von_neumann_entropy": 0.5809315086144828,
+          "interaction_entropy": 2.7207867327584516,
+          "graph_coherence_score": 0.08371240016540626,
+          "spectral_entropy": 0.06820343712103878,
+          "fiedler_value": 0.03512888576317796,
+          "contradiction_score": 1.5848390756806252,
+          "topic_velocity": 1.960482033020251,
+          "graph_density": 0.660830824003417,
+          "pagerank_max": 0.5757398815156306,
+          "communities": 0.5898921927098772,
+          "avg_shortest_path": 0.5793066483249044,
+          "modularity": 0.09567356156399648,
+          "fragmentation": 0.7103218483830455
+        },
+        "feature_list": [
+          "coherence_score",
+          "neighbor_score",
+          "von_neumann_entropy",
+          "interaction_entropy",
+          "graph_coherence_score",
+          "spectral_entropy",
+          "fiedler_value",
+          "contradiction_score",
+          "topic_velocity",
+          "graph_density",
+          "pagerank_max",
+          "communities",
+          "avg_shortest_path",
+          "modularity",
+          "fragmentation"
+        ]
+      }
+    },
+    "feature_ranking": [
+      {
+        "feature": "interaction_entropy",
+        "importance": 2.7207867327584516,
+        "rank": 1
+      },
+      {
+        "feature": "topic_velocity",
+        "importance": 1.960482033020251,
+        "rank": 2
+      },
+      {
+        "feature": "contradiction_score",
+        "importance": 1.5848390756806252,
+        "rank": 3
+      },
+      {
+        "feature": "neighbor_score",
+        "importance": 0.8474160906441043,
+        "rank": 4
+      },
+      {
+        "feature": "fragmentation",
+        "importance": 0.7103218483830455,
+        "rank": 5
+      },
+      {
+        "feature": "graph_density",
+        "importance": 0.660830824003417,
+        "rank": 6
+      },
+      {
+        "feature": "communities",
+        "importance": 0.5898921927098772,
+        "rank": 7
+      },
+      {
+        "feature": "von_neumann_entropy",
+        "importance": 0.5809315086144828,
+        "rank": 8
+      },
+      {
+        "feature": "avg_shortest_path",
+        "importance": 0.5793066483249044,
+        "rank": 9
+      },
+      {
+        "feature": "pagerank_max",
+        "importance": 0.5757398815156306,
+        "rank": 10
+      },
+      {
+        "feature": "coherence_score",
+        "importance": 0.27226140150039196,
+        "rank": 11
+      },
+      {
+        "feature": "modularity",
+        "importance": 0.09567356156399648,
+        "rank": 12
+      },
+      {
+        "feature": "graph_coherence_score",
+        "importance": 0.08371240016540626,
+        "rank": 13
+      },
+      {
+        "feature": "spectral_entropy",
+        "importance": 0.06820343712103878,
+        "rank": 14
+      },
+      {
+        "feature": "fiedler_value",
+        "importance": 0.03512888576317796,
+        "rank": 15
+      }
+    ],
+    "redundancy": {
+      "n_high_corr_pairs": 30,
+      "high_corr_pairs": [
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "neighbor_score",
+          "correlation": 0.9727789319614085
+        },
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "von_neumann_entropy",
+          "correlation": -0.7921488420545019
+        },
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "graph_coherence_score",
+          "correlation": 0.7717112243638009
+        },
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "topic_velocity",
+          "correlation": -0.8593305983933557
+        },
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "graph_density",
+          "correlation": 0.8104748370560483
+        },
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "communities",
+          "correlation": -0.7407590207088002
+        },
+        {
+          "feature_1": "coherence_score",
+          "feature_2": "fragmentation",
+          "correlation": -0.7480038401953234
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "von_neumann_entropy",
+          "correlation": -0.797813532707051
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "interaction_entropy",
+          "correlation": 0.7003309540704723
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "graph_coherence_score",
+          "correlation": 0.7944414708100704
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "topic_velocity",
+          "correlation": -0.911718490236076
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "graph_density",
+          "correlation": 0.8348776224482336
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "communities",
+          "correlation": -0.7559581098564859
+        },
+        {
+          "feature_1": "neighbor_score",
+          "feature_2": "fragmentation",
+          "correlation": -0.7729311045756402
+        },
+        {
+          "feature_1": "von_neumann_entropy",
+          "feature_2": "topic_velocity",
+          "correlation": 0.7016001140535127
+        },
+        {
+          "feature_1": "interaction_entropy",
+          "feature_2": "topic_velocity",
+          "correlation": -0.7067886151699952
+        },
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "topic_velocity",
+          "correlation": -0.8149478142432974
+        },
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "graph_density",
+          "correlation": 0.9359492968045784
+        },
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "communities",
+          "correlation": -0.8922849494844848
+        },
+        {
+          "feature_1": "graph_coherence_score",
+          "feature_2": "fragmentation",
+          "correlation": -0.9277209185766657
+        },
+        {
+          "feature_1": "contradiction_score",
+          "feature_2": "topic_velocity",
+          "correlation": 0.7072991782079175
+        },
+        {
+          "feature_1": "topic_velocity",
+          "feature_2": "graph_density",
+          "correlation": -0.8405589538184602
+        },
+        {
+          "feature_1": "topic_velocity",
+          "feature_2": "communities",
+          "correlation": 0.7678227176261644
+        },
+        {
+          "feature_1": "topic_velocity",
+          "feature_2": "fragmentation",
+          "correlation": 0.7973147797962504
+        },
+        {
+          "feature_1": "graph_density",
+          "feature_2": "communities",
+          "correlation": -0.9080846242733864
+        },
+        {
+          "feature_1": "graph_density",
+          "feature_2": "fragmentation",
+          "correlation": -0.928544218750053
+        },
+        {
+          "feature_1": "pagerank_max",
+          "feature_2": "avg_shortest_path",
+          "correlation": 0.7076144265341643
+        },
+        {
+          "feature_1": "communities",
+          "feature_2": "avg_shortest_path",
+          "correlation": -0.7289364369200749
+        },
+        {
+          "feature_1": "communities",
+          "feature_2": "fragmentation",
+          "correlation": 0.9509437540890477
+        },
+        {
+          "feature_1": "avg_shortest_path",
+          "feature_2": "fragmentation",
+          "correlation": -0.7777290809659054
+        }
+      ],
+      "mean_abs_correlation": 0.4046800999228766
+    }
+  }
+}

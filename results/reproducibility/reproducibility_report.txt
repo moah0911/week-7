@@ -1,0 +1,184 @@
+======================================================================
+REPRODUCIBILITY ANALYSIS - MULTI-DATASET REPORT
+Day 37: Reproducibility Analysis
+======================================================================
+
+SUMMARY TABLE
+----------------------------------------------------------------------
+Dataset                AUC Mean    AUC Std    AUC CV%    F1 Mean     F1 Std
+---------------------------------------------------------------------------
+ROCStories               0.4905     0.0185       3.77     0.4801     0.0183
+DCwiki                   0.8956     0.0027       0.30     0.7827     0.0065
+DCchat                   0.6446     0.0058       0.91     0.6008     0.0062
+
+======================================================================
+DATASET: ROCStories
+======================================================================
+
+============================================================
+REPRODUCIBILITY ANALYSIS REPORT - Day 37
+============================================================
+
+Classifier: logistic_regression
+Seeds: 10 (42-51)
+Folds: 5
+Features: 7
+
+------------------------------------------------------------
+METRIC STABILITY ACROSS SEEDS
+------------------------------------------------------------
+
+Metric: roc_auc
+  Mean: 0.4905 ± 0.0185
+  Range: [0.4651, 0.5233]
+  95% CI: [0.4653, 0.5213]
+  CV: 3.77% (MODERATE)
+
+Metric: f1_score
+  Mean: 0.4801 ± 0.0183
+  Range: [0.4542, 0.5023]
+  95% CI: [0.4548, 0.5022]
+  CV: 3.81% (MODERATE)
+
+Metric: accuracy
+  Mean: 0.4880 ± 0.0157
+  Range: [0.4560, 0.5140]
+  95% CI: [0.4600, 0.5113]
+  CV: 3.22% (MODERATE)
+
+------------------------------------------------------------
+FEATURE IMPORTANCE STABILITY
+------------------------------------------------------------
+
+Mean Spearman correlation: 0.9373
+Range: [0.8214, 1.0000]
+
+Most stable features:
+  all_pairs_similarity: CV=0.0052 (STABLE)
+  first_last_similarity: CV=0.0070 (STABLE)
+  topic_progression: CV=0.0137 (STABLE)
+
+Least stable features:
+  sbert_cosine: CV=0.2979 (MODERATE)
+  centroid_coherence: CV=0.3233 (UNSTABLE)
+  entity_continuity: CV=0.3723 (UNSTABLE)
+
+============================================================
+END OF REPORT
+============================================================
+
+======================================================================
+DATASET: DCwiki
+======================================================================
+
+============================================================
+REPRODUCIBILITY ANALYSIS REPORT - Day 37
+============================================================
+
+Classifier: logistic_regression
+Seeds: 10 (42-51)
+Folds: 5
+Features: 7
+
+------------------------------------------------------------
+METRIC STABILITY ACROSS SEEDS
+------------------------------------------------------------
+
+Metric: roc_auc
+  Mean: 0.8956 ± 0.0027
+  Range: [0.8905, 0.8990]
+  95% CI: [0.8909, 0.8988]
+  CV: 0.30% (STABLE)
+
+Metric: f1_score
+  Mean: 0.7827 ± 0.0065
+  Range: [0.7734, 0.7937]
+  95% CI: [0.7734, 0.7931]
+  CV: 0.82% (STABLE)
+
+Metric: accuracy
+  Mean: 0.8056 ± 0.0061
+  Range: [0.7960, 0.8140]
+  95% CI: [0.7964, 0.8140]
+  CV: 0.75% (STABLE)
+
+------------------------------------------------------------
+FEATURE IMPORTANCE STABILITY
+------------------------------------------------------------
+
+Mean Spearman correlation: 1.0000
+Range: [1.0000, 1.0000]
+
+Most stable features:
+  topic_progression: CV=0.0024 (STABLE)
+  first_last_similarity: CV=0.0026 (STABLE)
+  sbert_cosine: CV=0.0050 (STABLE)
+
+Least stable features:
+  all_pairs_similarity: CV=0.0073 (STABLE)
+  entity_continuity: CV=0.0100 (STABLE)
+  centroid_coherence: CV=0.4631 (UNSTABLE)
+
+============================================================
+END OF REPORT
+============================================================
+
+======================================================================
+DATASET: DCchat
+======================================================================
+
+============================================================
+REPRODUCIBILITY ANALYSIS REPORT - Day 37
+============================================================
+
+Classifier: logistic_regression
+Seeds: 10 (42-51)
+Folds: 5
+Features: 7
+
+------------------------------------------------------------
+METRIC STABILITY ACROSS SEEDS
+------------------------------------------------------------
+
+Metric: roc_auc
+  Mean: 0.6446 ± 0.0058
+  Range: [0.6330, 0.6526]
+  95% CI: [0.6338, 0.6519]
+  CV: 0.91% (STABLE)
+
+Metric: f1_score
+  Mean: 0.6008 ± 0.0062
+  Range: [0.5939, 0.6144]
+  95% CI: [0.5943, 0.6132]
+  CV: 1.03% (MODERATE)
+
+Metric: accuracy
+  Mean: 0.6114 ± 0.0061
+  Range: [0.6040, 0.6220]
+  95% CI: [0.6040, 0.6211]
+  CV: 1.00% (MODERATE)
+
+------------------------------------------------------------
+FEATURE IMPORTANCE STABILITY
+------------------------------------------------------------
+
+Mean Spearman correlation: 0.9929
+Range: [0.9643, 1.0000]
+
+Most stable features:
+  topic_progression: CV=0.0062 (STABLE)
+  first_last_similarity: CV=0.0087 (STABLE)
+  sbert_cosine: CV=0.0102 (STABLE)
+
+Least stable features:
+  global_coherence: CV=0.0129 (STABLE)
+  all_pairs_similarity: CV=0.0144 (STABLE)
+  entity_continuity: CV=0.1363 (MODERATE)
+
+============================================================
+END OF REPORT
+============================================================
+
+======================================================================
+END OF MULTI-DATASET REPORT
+======================================================================

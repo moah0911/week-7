@@ -1,0 +1,72 @@
+[
+  {
+    "feature_name": "graph_coherence_score",
+    "roc_auc": 0.732372,
+    "cohens_d": 0.88220897789843,
+    "spearman_r": 0.4045226910623694,
+    "rank": 6
+  },
+  {
+    "feature_name": "spectral_entropy",
+    "roc_auc": 0.574514,
+    "cohens_d": 0.14220578151684887,
+    "spearman_r": 0.15697614887121858,
+    "rank": 9
+  },
+  {
+    "feature_name": "fiedler_value",
+    "roc_auc": 0.53228,
+    "cohens_d": -0.1980123823099912,
+    "spearman_r": -0.03368961345335702,
+    "rank": 10
+  },
+  {
+    "feature_name": "contradiction_score",
+    "roc_auc": 0.9226679999999999,
+    "cohens_d": -2.1857534623457475,
+    "spearman_r": -0.754838872757153,
+    "rank": 4
+  },
+  {
+    "feature_name": "local_coherence_score",
+    "roc_auc": 0.732494,
+    "cohens_d": 0.7474018402525636,
+    "spearman_r": 0.40271541691567675,
+    "rank": 7
+  },
+  {
+    "feature_name": "final_agscf_score",
+    "roc_auc": 0.8358,
+    "cohens_d": 1.5402731024993712,
+    "spearman_r": 0.6683433036384533,
+    "rank": 5
+  },
+  {
+    "feature_name": "topic_velocity",
+    "roc_auc": 0.998976,
+    "cohens_d": -4.297375416158496,
+    "spearman_r": -0.8643618820637988,
+    "rank": 1
+  },
+  {
+    "feature_name": "graph_density",
+    "roc_auc": 0.9865900000000001,
+    "cohens_d": 3.5524944483049343,
+    "spearman_r": 0.8509789565095652,
+    "rank": 2
+  },
+  {
+    "feature_name": "pagerank_max",
+    "roc_auc": 0.5772960000000001,
+    "cohens_d": -0.019930368505656108,
+    "spearman_r": -0.269809836695184,
+    "rank": 8
+  },
+  {
+    "feature_name": "degree_centrality_max",
+    "roc_auc": 0.967114,
+    "cohens_d": 3.039903550880321,
+    "spearman_r": 0.8393297431502812,
+    "rank": 3
+  }
+]

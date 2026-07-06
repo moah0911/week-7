@@ -1,0 +1,57 @@
+{
+  "Baseline": {
+    "roc_auc": 1.0,
+    "f1_score": 0.999000999000999,
+    "n_features": 4,
+    "feature_names": [
+      "coherence_score",
+      "neighbor_score",
+      "von_neumann_entropy",
+      "interaction_entropy"
+    ],
+    "feature_importance": {
+      "coherence_score": 0.1709653269107844,
+      "neighbor_score": 0.3543378394917506,
+      "von_neumann_entropy": 0.01264967734621827,
+      "interaction_entropy": 0.46204715625124676
+    }
+  },
+  "Graph-Advanced": {
+    "roc_auc": 1.0,
+    "f1_score": 0.998003992015968,
+    "n_features": 7,
+    "feature_names": [
+      "graph_coherence_score",
+      "spectral_entropy",
+      "fiedler_value",
+      "contradiction_score",
+      "local_coherence_score",
+      "final_agscf_score",
+      "topic_velocity"
+    ],
+    "feature_importance": {
+      "graph_coherence_score": 0.05020398471104273,
+      "spectral_entropy": 0.015124395186727197,
+      "fiedler_value": 0.009231790147979669,
+      "contradiction_score": 0.1683307047906941,
+      "local_coherence_score": 0.06873261483649976,
+      "final_agscf_score": 0.12990963724817195,
+      "topic_velocity": 0.5584668730788845
+    }
+  },
+  "Graph-Structural": {
+    "roc_auc": 0.9917480000000001,
+    "f1_score": 0.9910802775024777,
+    "n_features": 3,
+    "feature_names": [
+      "graph_density",
+      "pagerank_max",
+      "degree_centrality_max"
+    ],
+    "feature_importance": {
+      "graph_density": 0.3935869783819638,
+      "pagerank_max": 0.3199422710567844,
+      "degree_centrality_max": 0.2864707505612517
+    }
+  }
+}

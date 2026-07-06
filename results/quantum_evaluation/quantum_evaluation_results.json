@@ -1,0 +1,223 @@
+{
+  "models": {
+    "learned_fusion_10": {
+      "n_features": 10,
+      "feature_names": [
+        "coherence_score",
+        "neighbor_score",
+        "n_shifts",
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score",
+        "graph_density",
+        "graph_coherence_score"
+      ]
+    },
+    "rf_fusion_29": {
+      "n_features": 29,
+      "feature_names": [
+        "neighbor_score",
+        "coherence_score",
+        "n_shifts",
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "structural_entropy",
+        "normalized_entropy",
+        "entropy_coherence_score",
+        "graph_density",
+        "graph_coherence_score",
+        "community_count",
+        "degree_centrality_max",
+        "fragmentation_score",
+        "component_ratio",
+        "component_count",
+        "graph_radius",
+        "disconnected_nodes",
+        "graph_diameter",
+        "largest_community",
+        "community_ratio",
+        "avg_shortest_path",
+        "pagerank_max",
+        "modularity",
+        "bridge_edge_count",
+        "b_graph_coherence_score",
+        "spectral_entropy",
+        "fiedler_value",
+        "contradiction_score",
+        "topic_velocity"
+      ]
+    }
+  },
+  "results": {
+    "learned_fusion_10": {
+      "pipeline_1000": {
+        "model": "learned_fusion_10",
+        "dataset": "pipeline_1000",
+        "n_samples": 1000,
+        "auc": 0.999912,
+        "f1": 0.9950248756218906,
+        "accuracy": 0.995,
+        "brier_score": 0.003606488274423926,
+        "log_loss": 0.01690939668614498
+      }
+    },
+    "rf_fusion_29": {
+      "pipeline_1000": {
+        "model": "rf_fusion_29",
+        "dataset": "pipeline_1000",
+        "n_samples": 1000,
+        "auc": 1.0,
+        "f1": 1.0,
+        "accuracy": 1.0,
+        "brier_score": 0.0003246777777777781,
+        "log_loss": 0.009528389748891601
+      }
+    }
+  },
+  "validation": {
+    "status": "PASS",
+    "checks": [
+      {
+        "model": "learned_fusion_10",
+        "dataset": "pipeline_1000",
+        "metric": "auc",
+        "expected": 1.0,
+        "actual": 0.999912,
+        "diff": 8.799999999997699e-05,
+        "passed": true
+      },
+      {
+        "model": "learned_fusion_10",
+        "dataset": "pipeline_1000",
+        "metric": "f1",
+        "expected": 1.0,
+        "actual": 0.9950248756218906,
+        "diff": 0.00497512437810943,
+        "passed": true
+      },
+      {
+        "model": "learned_fusion_10",
+        "dataset": "pipeline_1000",
+        "metric": "accuracy",
+        "expected": 0.998,
+        "actual": 0.995,
+        "diff": 0.0030000000000000027,
+        "passed": true
+      },
+      {
+        "model": "learned_fusion_10",
+        "dataset": "pipeline_1000",
+        "metric": "brier_score",
+        "expected": 0.0025,
+        "actual": 0.003606488274423926,
+        "diff": 0.001106488274423926,
+        "passed": true
+      },
+      {
+        "model": "rf_fusion_29",
+        "dataset": "pipeline_1000",
+        "metric": "auc",
+        "expected": 1.0,
+        "actual": 1.0,
+        "diff": 0.0,
+        "passed": true
+      },
+      {
+        "model": "rf_fusion_29",
+        "dataset": "pipeline_1000",
+        "metric": "f1",
+        "expected": 0.999,
+        "actual": 1.0,
+        "diff": 0.0010000000000000009,
+        "passed": true
+      },
+      {
+        "model": "rf_fusion_29",
+        "dataset": "pipeline_1000",
+        "metric": "accuracy",
+        "expected": 0.999,
+        "actual": 1.0,
+        "diff": 0.0010000000000000009,
+        "passed": true
+      }
+    ]
+  },
+  "comparisons": {
+    "learned_fusion_10_pipeline_1000": {
+      "model": "learned_fusion_10",
+      "dataset": "pipeline_1000",
+      "entity_grid": {
+        "baseline_auc": 0.8068,
+        "model_auc": 0.999912,
+        "improvement": 0.19311200000000006,
+        "ratio": 1.239355478433317
+      },
+      "sbert_classical": {
+        "baseline_auc": 0.9929,
+        "model_auc": 0.999912,
+        "improvement": 0.007012000000000018,
+        "ratio": 1.007062141202538
+      },
+      "handcrafted_formula": {
+        "baseline_auc": 0.989,
+        "model_auc": 0.999912,
+        "improvement": 0.010912000000000033,
+        "ratio": 1.0110333670374116
+      }
+    },
+    "rf_fusion_29_pipeline_1000": {
+      "model": "rf_fusion_29",
+      "dataset": "pipeline_1000",
+      "entity_grid": {
+        "baseline_auc": 0.8068,
+        "model_auc": 1.0,
+        "improvement": 0.19320000000000004,
+        "ratio": 1.2394645513138325
+      },
+      "sbert_classical": {
+        "baseline_auc": 0.9929,
+        "model_auc": 1.0,
+        "improvement": 0.007099999999999995,
+        "ratio": 1.0071507704703393
+      },
+      "handcrafted_formula": {
+        "baseline_auc": 0.989,
+        "model_auc": 1.0,
+        "improvement": 0.01100000000000001,
+        "ratio": 1.0111223458038423
+      }
+    }
+  },
+  "baselines": {
+    "entity_grid": {
+      "auc": 0.8068,
+      "f1": 0.7709,
+      "accuracy": 0.789
+    },
+    "sbert_classical": {
+      "auc": 0.9929
+    },
+    "handcrafted_formula": {
+      "auc": 0.989
+    }
+  },
+  "official_numbers": {
+    "learned_fusion_10": {
+      "pipeline_1000": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "accuracy": 0.998,
+        "brier_score": 0.0025
+      }
+    },
+    "rf_fusion_29": {
+      "pipeline_1000": {
+        "auc": 1.0,
+        "f1": 0.999,
+        "accuracy": 0.999
+      }
+    }
+  }
+}

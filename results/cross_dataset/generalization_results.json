@@ -1,0 +1,526 @@
+{
+  "rocstories_to_dcwiki": {
+    "source": {
+      "dataset": "rocstories",
+      "split": "test",
+      "task": null,
+      "n_examples": 500,
+      "n_coherent": 255,
+      "n_incoherent": 245
+    },
+    "target": {
+      "dataset": "discoeval",
+      "split": "test",
+      "task": "DCwiki",
+      "n_examples": 500,
+      "n_coherent": 226,
+      "n_incoherent": 274
+    },
+    "source_result": {
+      "train_metrics": {
+        "accuracy": 0.554,
+        "precision": 0.5655737704918032,
+        "recall": 0.5411764705882353,
+        "f1_score": 0.5531062124248497,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.554,
+        "precision": 0.5655737704918032,
+        "recall": 0.5411764705882353,
+        "f1_score": 0.5531062124248497,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.5581432573029212
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "target_result": {
+      "train_metrics": {
+        "accuracy": 0.554,
+        "precision": 0.5655737704918032,
+        "recall": 0.5411764705882353,
+        "f1_score": 0.5531062124248497,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.51,
+        "precision": 0.46441947565543074,
+        "recall": 0.5486725663716814,
+        "f1_score": 0.5030425963488844,
+        "n_samples": 500,
+        "n_coherent": 226,
+        "n_incoherent": 274,
+        "roc_auc": 0.4932659388928364
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "generalization_metrics": {
+      "source_auc": 0.5581432573029212,
+      "target_auc": 0.4932659388928364,
+      "auc_drop": 0.06487731841008487,
+      "generalization_ratio": 0.8837622464103799,
+      "source_accuracy": 0.554,
+      "target_accuracy": 0.51,
+      "accuracy_drop": 0.04400000000000004,
+      "source_f1": 0.5531062124248497,
+      "target_f1": 0.5030425963488844,
+      "f1_drop": 0.05006361607596532,
+      "feature_importance_shift": {
+        "sbert_cosine": {
+          "source_importance": 0.06720643450345339,
+          "target_importance": 0.06720643450345339,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "entity_continuity": {
+          "source_importance": -0.011881805251736774,
+          "target_importance": -0.011881805251736774,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "global_coherence": {
+          "source_importance": 0.021965522567453488,
+          "target_importance": 0.021965522567453488,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "all_pairs_similarity": {
+          "source_importance": 0.3660537785999627,
+          "target_importance": 0.3660537785999627,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "centroid_coherence": {
+          "source_importance": -0.005755238243478265,
+          "target_importance": -0.005755238243478265,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "first_last_similarity": {
+          "source_importance": -0.17115917453661375,
+          "target_importance": -0.17115917453661375,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "topic_progression": {
+          "source_importance": -0.3314385648727777,
+          "target_importance": -0.3314385648727777,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        }
+      }
+    },
+    "feature_names": [
+      "sbert_cosine",
+      "entity_continuity",
+      "global_coherence",
+      "all_pairs_similarity",
+      "centroid_coherence",
+      "first_last_similarity",
+      "topic_progression"
+    ],
+    "classifier": "logistic_regression",
+    "elapsed_seconds": 112.68059039115906
+  },
+  "rocstories_to_dcchat": {
+    "source": {
+      "dataset": "rocstories",
+      "split": "test",
+      "task": null,
+      "n_examples": 500,
+      "n_coherent": 255,
+      "n_incoherent": 245
+    },
+    "target": {
+      "dataset": "discoeval",
+      "split": "test",
+      "task": "DCchat",
+      "n_examples": 500,
+      "n_coherent": 258,
+      "n_incoherent": 242
+    },
+    "source_result": {
+      "train_metrics": {
+        "accuracy": 0.554,
+        "precision": 0.5655737704918032,
+        "recall": 0.5411764705882353,
+        "f1_score": 0.5531062124248497,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.554,
+        "precision": 0.5655737704918032,
+        "recall": 0.5411764705882353,
+        "f1_score": 0.5531062124248497,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.5581432573029212
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "target_result": {
+      "train_metrics": {
+        "accuracy": 0.554,
+        "precision": 0.5655737704918032,
+        "recall": 0.5411764705882353,
+        "f1_score": 0.5531062124248497,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.526,
+        "precision": 0.5353535353535354,
+        "recall": 0.6162790697674418,
+        "f1_score": 0.572972972972973,
+        "n_samples": 500,
+        "n_coherent": 258,
+        "n_incoherent": 242,
+        "roc_auc": 0.5123326286116984
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "generalization_metrics": {
+      "source_auc": 0.5581432573029212,
+      "target_auc": 0.5123326286116984,
+      "auc_drop": 0.04581062869122288,
+      "generalization_ratio": 0.9179231709927115,
+      "source_accuracy": 0.554,
+      "target_accuracy": 0.526,
+      "accuracy_drop": 0.028000000000000025,
+      "source_f1": 0.5531062124248497,
+      "target_f1": 0.572972972972973,
+      "f1_drop": -0.019866760548123308,
+      "feature_importance_shift": {
+        "sbert_cosine": {
+          "source_importance": 0.06720643450345339,
+          "target_importance": 0.06720643450345339,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "entity_continuity": {
+          "source_importance": -0.011881805251736774,
+          "target_importance": -0.011881805251736774,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "global_coherence": {
+          "source_importance": 0.021965522567453488,
+          "target_importance": 0.021965522567453488,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "all_pairs_similarity": {
+          "source_importance": 0.3660537785999627,
+          "target_importance": 0.3660537785999627,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "centroid_coherence": {
+          "source_importance": -0.005755238243478265,
+          "target_importance": -0.005755238243478265,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "first_last_similarity": {
+          "source_importance": -0.17115917453661375,
+          "target_importance": -0.17115917453661375,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "topic_progression": {
+          "source_importance": -0.3314385648727777,
+          "target_importance": -0.3314385648727777,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        }
+      }
+    },
+    "feature_names": [
+      "sbert_cosine",
+      "entity_continuity",
+      "global_coherence",
+      "all_pairs_similarity",
+      "centroid_coherence",
+      "first_last_similarity",
+      "topic_progression"
+    ],
+    "classifier": "logistic_regression",
+    "elapsed_seconds": 101.93417716026306
+  },
+  "dcwiki_to_rocstories": {
+    "source": {
+      "dataset": "discoeval",
+      "split": "test",
+      "task": "DCwiki",
+      "n_examples": 500,
+      "n_coherent": 226,
+      "n_incoherent": 274
+    },
+    "target": {
+      "dataset": "rocstories",
+      "split": "test",
+      "task": null,
+      "n_examples": 500,
+      "n_coherent": 255,
+      "n_incoherent": 245
+    },
+    "source_result": {
+      "train_metrics": {
+        "accuracy": 0.812,
+        "precision": 0.7946428571428571,
+        "recall": 0.7876106194690266,
+        "f1_score": 0.7911111111111111,
+        "n_samples": 500,
+        "n_coherent": 226,
+        "n_incoherent": 274,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.812,
+        "precision": 0.7946428571428571,
+        "recall": 0.7876106194690266,
+        "f1_score": 0.7911111111111111,
+        "n_samples": 500,
+        "n_coherent": 226,
+        "n_incoherent": 274,
+        "roc_auc": 0.9005878173244624
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "target_result": {
+      "train_metrics": {
+        "accuracy": 0.812,
+        "precision": 0.7946428571428571,
+        "recall": 0.7876106194690266,
+        "f1_score": 0.7911111111111111,
+        "n_samples": 500,
+        "n_coherent": 226,
+        "n_incoherent": 274,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.504,
+        "precision": 0.5076923076923077,
+        "recall": 0.9058823529411765,
+        "f1_score": 0.6507042253521127,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.4995758303321328
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "generalization_metrics": {
+      "source_auc": 0.9005878173244624,
+      "target_auc": 0.4995758303321328,
+      "auc_drop": 0.40101198699232954,
+      "generalization_ratio": 0.5547219501772879,
+      "source_accuracy": 0.812,
+      "target_accuracy": 0.504,
+      "accuracy_drop": 0.30800000000000005,
+      "source_f1": 0.7911111111111111,
+      "target_f1": 0.6507042253521127,
+      "f1_drop": 0.1404068857589984,
+      "feature_importance_shift": {
+        "sbert_cosine": {
+          "source_importance": -0.9796646184431024,
+          "target_importance": -0.9796646184431024,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "entity_continuity": {
+          "source_importance": 0.27105279418938355,
+          "target_importance": 0.27105279418938355,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "global_coherence": {
+          "source_importance": 0.18822200190414018,
+          "target_importance": 0.18822200190414018,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "all_pairs_similarity": {
+          "source_importance": 0.5120816803838093,
+          "target_importance": 0.5120816803838093,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "centroid_coherence": {
+          "source_importance": -0.00945693861293847,
+          "target_importance": -0.00945693861293847,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "first_last_similarity": {
+          "source_importance": -0.6156651419207568,
+          "target_importance": -0.6156651419207568,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "topic_progression": {
+          "source_importance": 2.6753138741451172,
+          "target_importance": 2.6753138741451172,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        }
+      }
+    },
+    "feature_names": [
+      "sbert_cosine",
+      "entity_continuity",
+      "global_coherence",
+      "all_pairs_similarity",
+      "centroid_coherence",
+      "first_last_similarity",
+      "topic_progression"
+    ],
+    "classifier": "logistic_regression",
+    "elapsed_seconds": 35.29278588294983
+  },
+  "dcchat_to_rocstories": {
+    "source": {
+      "dataset": "discoeval",
+      "split": "test",
+      "task": "DCchat",
+      "n_examples": 500,
+      "n_coherent": 258,
+      "n_incoherent": 242
+    },
+    "target": {
+      "dataset": "rocstories",
+      "split": "test",
+      "task": null,
+      "n_examples": 500,
+      "n_coherent": 255,
+      "n_incoherent": 245
+    },
+    "source_result": {
+      "train_metrics": {
+        "accuracy": 0.63,
+        "precision": 0.6622222222222223,
+        "recall": 0.5775193798449613,
+        "f1_score": 0.6169772256728778,
+        "n_samples": 500,
+        "n_coherent": 258,
+        "n_incoherent": 242,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.63,
+        "precision": 0.6622222222222223,
+        "recall": 0.5775193798449613,
+        "f1_score": 0.6169772256728778,
+        "n_samples": 500,
+        "n_coherent": 258,
+        "n_incoherent": 242,
+        "roc_auc": 0.6661701582420398
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "target_result": {
+      "train_metrics": {
+        "accuracy": 0.63,
+        "precision": 0.6622222222222223,
+        "recall": 0.5775193798449613,
+        "f1_score": 0.6169772256728778,
+        "n_samples": 500,
+        "n_coherent": 258,
+        "n_incoherent": 242,
+        "roc_auc": 0.5
+      },
+      "test_metrics": {
+        "accuracy": 0.514,
+        "precision": 0.513215859030837,
+        "recall": 0.9137254901960784,
+        "f1_score": 0.6572637517630465,
+        "n_samples": 500,
+        "n_coherent": 255,
+        "n_incoherent": 245,
+        "roc_auc": 0.4989675870348139
+      },
+      "classifier_name": "logistic_regression"
+    },
+    "generalization_metrics": {
+      "source_auc": 0.6661701582420398,
+      "target_auc": 0.4989675870348139,
+      "auc_drop": 0.16720257120722593,
+      "generalization_ratio": 0.7490092146300013,
+      "source_accuracy": 0.63,
+      "target_accuracy": 0.514,
+      "accuracy_drop": 0.11599999999999999,
+      "source_f1": 0.6169772256728778,
+      "target_f1": 0.6572637517630465,
+      "f1_drop": -0.040286526090168695,
+      "feature_importance_shift": {
+        "sbert_cosine": {
+          "source_importance": -0.3156802919960604,
+          "target_importance": -0.3156802919960604,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "entity_continuity": {
+          "source_importance": -0.06823649850431446,
+          "target_importance": -0.06823649850431446,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "global_coherence": {
+          "source_importance": 0.06677166169195863,
+          "target_importance": 0.06677166169195863,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "all_pairs_similarity": {
+          "source_importance": 0.2322388241438911,
+          "target_importance": 0.2322388241438911,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "centroid_coherence": {
+          "source_importance": -0.13630510468907067,
+          "target_importance": -0.13630510468907067,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "first_last_similarity": {
+          "source_importance": -0.2035457282581408,
+          "target_importance": -0.2035457282581408,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        },
+        "topic_progression": {
+          "source_importance": 0.7365688584526683,
+          "target_importance": 0.7365688584526683,
+          "shift": 0.0,
+          "relative_shift": 0.0
+        }
+      }
+    },
+    "feature_names": [
+      "sbert_cosine",
+      "entity_continuity",
+      "global_coherence",
+      "all_pairs_similarity",
+      "centroid_coherence",
+      "first_last_similarity",
+      "topic_progression"
+    ],
+    "classifier": "logistic_regression",
+    "elapsed_seconds": 24.852377891540527
+  }
+}

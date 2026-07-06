@@ -1,0 +1,15 @@
+Feature,Coherent_Mean,Incoherent_Mean,Difference,Coherent_STD,Incoherent_STD,Effect_Size
+component_count,1.198,3.566,2.368,0.3989,1.0525,2.9752
+component_ratio,0.2396,0.7132,0.4736,0.0798,0.2105,2.9752
+fragmentation_score,0.0792,1.0456,0.9664,0.1596,0.5055,2.5782
+community_count,1.746,3.652,1.906,0.4837,0.9363,2.5578
+avg_shortest_path,1.0844,0.0412,1.0432,0.5655,0.265,2.3623
+disconnected_nodes,0.198,2.662,2.464,0.3989,1.4994,2.2459
+avg_eccentricity,1.5224,0.06,1.4624,0.8344,0.3908,2.2447
+graph_diameter,1.808,0.072,1.736,1.0026,0.4725,2.2151
+graph_radius,1.006,0.042,0.964,0.6346,0.2764,1.9695
+largest_community,3.706,2.144,1.562,0.8973,0.8152,1.8221
+community_ratio,0.7412,0.4288,0.3124,0.1795,0.163,1.8221
+bridge_node_count,1.216,2.0,0.784,1.4593,1.482,0.5331
+bridge_edge_count,0.72,1.162,0.442,1.0038,0.9642,0.4491
+modularity,0.0519,0.0668,0.0149,0.079,0.1537,0.122

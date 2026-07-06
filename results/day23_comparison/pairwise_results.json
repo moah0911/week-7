@@ -1,0 +1,38 @@
+{
+  "SBERT Cosine": {
+    "num_examples": 150,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.39976113706827165,
+    "reversed_mean": 0.39976113706827165,
+    "score_separation": 0.0,
+    "ties": 150,
+    "baseline": "SBERT Cosine"
+  },
+  "Entity Continuity": {
+    "num_examples": 150,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.07011423525705619,
+    "reversed_mean": 0.07011423525705619,
+    "score_separation": 0.0,
+    "ties": 150,
+    "baseline": "Entity Continuity"
+  },
+  "Global Coherence": {
+    "num_examples": 150,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.614296023779114,
+    "reversed_mean": 0.614296023779114,
+    "score_separation": 0.0,
+    "ties": 150,
+    "baseline": "Global Coherence"
+  },
+  "BGE-M3 Cosine": {
+    "num_examples": 150,
+    "pairwise_ranking_accuracy": 0.5,
+    "correct_mean": 0.5663217182954152,
+    "reversed_mean": 0.5663217182954152,
+    "score_separation": 0.0,
+    "ties": 150,
+    "baseline": "BGE-M3 Cosine"
+  }
+}

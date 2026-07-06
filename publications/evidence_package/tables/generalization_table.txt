@@ -1,0 +1,98 @@
+======================================================================
+CROSS-DATASET GENERALIZATION REPORT
+Day 31: Cross-Dataset Generalization Study
+======================================================================
+
+EXPERIMENT SUMMARY
+----------------------------------------------------------------------
+Experiment                       Source AUC   Target AUC   AUC Drop   Gen. Ratio
+--------------------------------------------------------------------------------
+rocstories_to_dcwiki                 0.5581       0.4933     0.0649       0.8838
+rocstories_to_dcchat                 0.5581       0.5123     0.0458       0.9179
+dcwiki_to_rocstories                 0.9006       0.4996     0.4010       0.5547
+dcchat_to_rocstories                 0.6662       0.4990     0.1672       0.7490
+
+======================================================================
+DETAILED RESULTS
+======================================================================
+
+--- ROCSTORIES_TO_DCWIKI ---
+Source: rocstories
+  Examples: 500 (coherent: 255, incoherent: 245)
+Target: discoeval/DCwiki
+  Examples: 500 (coherent: 226, incoherent: 274)
+Source metrics: AUC=0.5581, Acc=0.5540, F1=0.5531
+Target metrics: AUC=0.4933, Acc=0.5100, F1=0.5030
+Generalization: AUC drop=0.0649, Ratio=0.8838
+Feature importance shift:
+  sbert_cosine: source=0.0672, target=0.0672, shift=0.0000
+  entity_continuity: source=-0.0119, target=-0.0119, shift=0.0000
+  global_coherence: source=0.0220, target=0.0220, shift=0.0000
+  all_pairs_similarity: source=0.3661, target=0.3661, shift=0.0000
+  centroid_coherence: source=-0.0058, target=-0.0058, shift=0.0000
+  first_last_similarity: source=-0.1712, target=-0.1712, shift=0.0000
+  topic_progression: source=-0.3314, target=-0.3314, shift=0.0000
+
+--- ROCSTORIES_TO_DCCHAT ---
+Source: rocstories
+  Examples: 500 (coherent: 255, incoherent: 245)
+Target: discoeval/DCchat
+  Examples: 500 (coherent: 258, incoherent: 242)
+Source metrics: AUC=0.5581, Acc=0.5540, F1=0.5531
+Target metrics: AUC=0.5123, Acc=0.5260, F1=0.5730
+Generalization: AUC drop=0.0458, Ratio=0.9179
+Feature importance shift:
+  sbert_cosine: source=0.0672, target=0.0672, shift=0.0000
+  entity_continuity: source=-0.0119, target=-0.0119, shift=0.0000
+  global_coherence: source=0.0220, target=0.0220, shift=0.0000
+  all_pairs_similarity: source=0.3661, target=0.3661, shift=0.0000
+  centroid_coherence: source=-0.0058, target=-0.0058, shift=0.0000
+  first_last_similarity: source=-0.1712, target=-0.1712, shift=0.0000
+  topic_progression: source=-0.3314, target=-0.3314, shift=0.0000
+
+--- DCWIKI_TO_ROCSTORIES ---
+Source: discoeval/DCwiki
+  Examples: 500 (coherent: 226, incoherent: 274)
+Target: rocstories
+  Examples: 500 (coherent: 255, incoherent: 245)
+Source metrics: AUC=0.9006, Acc=0.8120, F1=0.7911
+Target metrics: AUC=0.4996, Acc=0.5040, F1=0.6507
+Generalization: AUC drop=0.4010, Ratio=0.5547
+Feature importance shift:
+  sbert_cosine: source=-0.9797, target=-0.9797, shift=0.0000
+  entity_continuity: source=0.2711, target=0.2711, shift=0.0000
+  global_coherence: source=0.1882, target=0.1882, shift=0.0000
+  all_pairs_similarity: source=0.5121, target=0.5121, shift=0.0000
+  centroid_coherence: source=-0.0095, target=-0.0095, shift=0.0000
+  first_last_similarity: source=-0.6157, target=-0.6157, shift=0.0000
+  topic_progression: source=2.6753, target=2.6753, shift=0.0000
+
+--- DCCHAT_TO_ROCSTORIES ---
+Source: discoeval/DCchat
+  Examples: 500 (coherent: 258, incoherent: 242)
+Target: rocstories
+  Examples: 500 (coherent: 255, incoherent: 245)
+Source metrics: AUC=0.6662, Acc=0.6300, F1=0.6170
+Target metrics: AUC=0.4990, Acc=0.5140, F1=0.6573
+Generalization: AUC drop=0.1672, Ratio=0.7490
+Feature importance shift:
+  sbert_cosine: source=-0.3157, target=-0.3157, shift=0.0000
+  entity_continuity: source=-0.0682, target=-0.0682, shift=0.0000
+  global_coherence: source=0.0668, target=0.0668, shift=0.0000
+  all_pairs_similarity: source=0.2322, target=0.2322, shift=0.0000
+  centroid_coherence: source=-0.1363, target=-0.1363, shift=0.0000
+  first_last_similarity: source=-0.2035, target=-0.2035, shift=0.0000
+  topic_progression: source=0.7366, target=0.7366, shift=0.0000
+
+======================================================================
+ANALYSIS
+======================================================================
+Average AUC drop: 0.1697
+Average generalization ratio: 0.7764
+
+Best generalization: rocstories_to_dcchat (ratio=0.9179)
+Worst generalization: dcwiki_to_rocstories (ratio=0.5547)
+
+======================================================================
+END OF REPORT
+======================================================================

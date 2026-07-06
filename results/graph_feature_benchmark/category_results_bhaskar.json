@@ -1,0 +1,77 @@
+{
+  "coherence": {
+    "features": [
+      "graph_coherence_score"
+    ],
+    "n_features": 1,
+    "mean_auc": 0.97736,
+    "best_feature": "graph_coherence_score",
+    "best_auc": 0.97736
+  },
+  "spectral": {
+    "features": [
+      "spectral_entropy",
+      "fiedler_value"
+    ],
+    "n_features": 2,
+    "mean_auc": 0.537257,
+    "best_feature": "spectral_entropy",
+    "best_auc": 0.574514
+  },
+  "semantic": {
+    "features": [
+      "contradiction_score",
+      "topic_velocity"
+    ],
+    "n_features": 2,
+    "mean_auc": 0.960822,
+    "best_feature": "topic_velocity",
+    "best_auc": 0.998976
+  },
+  "density": {
+    "features": [
+      "graph_density"
+    ],
+    "n_features": 1,
+    "mean_auc": 0.9865900000000001,
+    "best_feature": "graph_density",
+    "best_auc": 0.9865900000000001
+  },
+  "centrality": {
+    "features": [
+      "pagerank_max"
+    ],
+    "n_features": 1,
+    "mean_auc": 0.5772960000000001,
+    "best_feature": "pagerank_max",
+    "best_auc": 0.5772960000000001
+  },
+  "community": {
+    "features": [
+      "communities",
+      "modularity"
+    ],
+    "n_features": 2,
+    "mean_auc": 0.67089,
+    "best_feature": "communities",
+    "best_auc": 0.950002
+  },
+  "structural": {
+    "features": [
+      "avg_shortest_path"
+    ],
+    "n_features": 1,
+    "mean_auc": 0.754892,
+    "best_feature": "avg_shortest_path",
+    "best_auc": 0.754892
+  },
+  "fragmentation": {
+    "features": [
+      "fragmentation"
+    ],
+    "n_features": 1,
+    "mean_auc": 0.96867,
+    "best_feature": "fragmentation",
+    "best_auc": 0.96867
+  }
+}

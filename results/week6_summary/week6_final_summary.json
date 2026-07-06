@@ -1,0 +1,646 @@
+{
+  "generated": "2026-06-20T16:44:05",
+  "week": 6,
+  "day": 42,
+  "lead": "Evaluation, Validation and Benchmarking Lead",
+  "day_36_benchmark_standardization": {
+    "protocol_version": "v1",
+    "n_systems": 26,
+    "n_compliant": 26,
+    "n_warnings": 37,
+    "n_errors": 0,
+    "best_system": {
+      "config": "RF \u2014 Full Fusion (all)",
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "n_features": 19
+    },
+    "validation": {
+      "n_systems": 26,
+      "n_compliant": 26,
+      "n_warnings": 37,
+      "n_errors": 0
+    },
+    "improvements": {
+      "entity_grid": {
+        "auc_improvement": 0.19320000000000004,
+        "f1_improvement": 0.22909999999999997,
+        "auc_ratio": 1.2394645513138325
+      },
+      "sbert_global": {
+        "auc_improvement": 9.999999999998899e-05,
+        "f1_improvement": 0.0020000000000000018,
+        "auc_ratio": 1.000100010001
+      },
+      "sbert_consecutive": {
+        "auc_improvement": 0.0007000000000000339,
+        "f1_improvement": 0.00660000000000005,
+        "auc_ratio": 1.0007004903432404
+      },
+      "interaction_entropy": {
+        "auc_improvement": 0.0030999999999999917,
+        "f1_improvement": 0.02200000000000002,
+        "auc_ratio": 1.0031096398836392
+      },
+      "von_neumann_entropy": {
+        "auc_improvement": 0.07099999999999995,
+        "f1_improvement": 0.1179,
+        "auc_ratio": 1.0764262648008611
+      },
+      "graph_density": {
+        "auc_improvement": 0.012299999999999978,
+        "f1_improvement": 0.05510000000000004,
+        "auc_ratio": 1.0124531740407006
+      },
+      "graph_coherence_score": {
+        "auc_improvement": 0.02200000000000002,
+        "f1_improvement": 0.057499999999999996,
+        "auc_ratio": 1.0224948875255624
+      },
+      "quantum_pipeline_neighbor": {
+        "auc_improvement": 0.00660000000000005,
+        "f1_improvement": 0.041100000000000025,
+        "auc_ratio": 1.00664384940608
+      },
+      "quantum_pipeline_full": {
+        "auc_improvement": 0.02100000000000002,
+        "f1_improvement": 0.07889999999999997,
+        "auc_ratio": 1.0214504596527068
+      },
+      "handcrafted_formula": {
+        "auc_improvement": 0.011399999999999966,
+        "f1_improvement": 0.03710000000000002,
+        "auc_ratio": 1.0115314586283632
+      },
+      "no_entanglement": {
+        "auc_improvement": 0.7666999999999999,
+        "f1_improvement": 1.0,
+        "auc_ratio": 4.286326618088299
+      }
+    },
+    "top_systems": [
+      {
+        "config": "RF \u2014 Full Fusion (all)",
+        "n_features": 19,
+        "roc_auc": 1.0,
+        "f1_score": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auc_ci_lo": 1.0,
+        "auc_ci_hi": 1.0
+      },
+      {
+        "config": "RF \u2014 Entropy + Graph-B",
+        "n_features": 12,
+        "roc_auc": 1.0,
+        "f1_score": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auc_ci_lo": 1.0,
+        "auc_ci_hi": 1.0
+      },
+      {
+        "config": "RF \u2014 Classical + Entropy",
+        "n_features": 8,
+        "roc_auc": 1.0,
+        "f1_score": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auc_ci_lo": 1.0,
+        "auc_ci_hi": 1.0
+      },
+      {
+        "config": "RF \u2014 Classical + Graph-J",
+        "n_features": 7,
+        "roc_auc": 1.0,
+        "f1_score": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auc_ci_lo": 1.0,
+        "auc_ci_hi": 1.0
+      },
+      {
+        "config": "RF \u2014 Classical + Graph-B",
+        "n_features": 10,
+        "roc_auc": 1.0,
+        "f1_score": 1.0,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "auc_ci_lo": 1.0,
+        "auc_ci_hi": 1.0
+      }
+    ]
+  },
+  "day_37_reproducibility": {
+    "ROCStories": {
+      "n_seeds": 10,
+      "k_folds": 5,
+      "auc_mean": 0.49047657315150744,
+      "auc_std": 0.018488474126648904,
+      "auc_cv_pct": 3.769491783848735,
+      "f1_mean": 0.48014154925480934,
+      "f1_std": 0.018282161015961987,
+      "feature_stability_mean_spearman": 0.9373015873015873
+    },
+    "DCwiki": {
+      "n_seeds": 10,
+      "k_folds": 5,
+      "auc_mean": 0.895647570901029,
+      "auc_std": 0.0027310660302143136,
+      "auc_cv_pct": 0.3049264151374673,
+      "f1_mean": 0.7827469388011294,
+      "f1_std": 0.006452987993314646,
+      "feature_stability_mean_spearman": 1.0
+    },
+    "DCchat": {
+      "n_seeds": 10,
+      "k_folds": 5,
+      "auc_mean": 0.6446106275248151,
+      "auc_std": 0.0058431018947710705,
+      "auc_cv_pct": 0.9064544773652731,
+      "f1_mean": 0.6007762791163826,
+      "f1_std": 0.006184141622935317,
+      "feature_stability_mean_spearman": 0.9928571428571431
+    }
+  },
+  "day_38_failure_taxonomy": {
+    "ROCStories": {
+      "n_total": 500,
+      "n_errors": 221,
+      "error_rate": 0.442,
+      "dominant_category": "topic_drift",
+      "dominant_percentage": 82.35294117647058,
+      "category_counts": {
+        "topic_drift": 182,
+        "other": 23,
+        "temporal": 6,
+        "contradiction": 10
+      }
+    },
+    "DCwiki": {
+      "n_total": 500,
+      "n_errors": 93,
+      "error_rate": 0.186,
+      "dominant_category": "topic_drift",
+      "dominant_percentage": 97.84946236559139,
+      "category_counts": {
+        "topic_drift": 91,
+        "other": 1,
+        "temporal": 1
+      }
+    },
+    "DCchat": {
+      "n_total": 500,
+      "n_errors": 186,
+      "error_rate": 0.372,
+      "dominant_category": "topic_drift",
+      "dominant_percentage": 98.38709677419355,
+      "category_counts": {
+        "topic_drift": 183,
+        "temporal": 2,
+        "contradiction": 1
+      }
+    }
+  },
+  "day_39_quantum_evaluation": {
+    "models": {
+      "learned_fusion_10": {
+        "n_features": 10,
+        "feature_names": [
+          "coherence_score",
+          "neighbor_score",
+          "n_shifts",
+          "von_neumann_entropy",
+          "interaction_entropy",
+          "structural_entropy",
+          "normalized_entropy",
+          "entropy_coherence_score",
+          "graph_density",
+          "graph_coherence_score"
+        ]
+      },
+      "rf_fusion_29": {
+        "n_features": 29,
+        "feature_names": [
+          "neighbor_score",
+          "coherence_score",
+          "n_shifts",
+          "von_neumann_entropy",
+          "interaction_entropy",
+          "structural_entropy",
+          "normalized_entropy",
+          "entropy_coherence_score",
+          "graph_density",
+          "graph_coherence_score",
+          "community_count",
+          "degree_centrality_max",
+          "fragmentation_score",
+          "component_ratio",
+          "component_count",
+          "graph_radius",
+          "disconnected_nodes",
+          "graph_diameter",
+          "largest_community",
+          "community_ratio",
+          "avg_shortest_path",
+          "pagerank_max",
+          "modularity",
+          "bridge_edge_count",
+          "b_graph_coherence_score",
+          "spectral_entropy",
+          "fiedler_value",
+          "contradiction_score",
+          "topic_velocity"
+        ]
+      }
+    },
+    "validation_status": "PASS",
+    "comparisons": {
+      "learned_fusion_10_pipeline_1000": {
+        "model": "learned_fusion_10",
+        "dataset": "pipeline_1000",
+        "entity_grid": {
+          "baseline_auc": 0.8068,
+          "model_auc": 0.999912,
+          "improvement": 0.19311200000000006,
+          "ratio": 1.239355478433317
+        },
+        "sbert_classical": {
+          "baseline_auc": 0.9929,
+          "model_auc": 0.999912,
+          "improvement": 0.007012000000000018,
+          "ratio": 1.007062141202538
+        },
+        "handcrafted_formula": {
+          "baseline_auc": 0.989,
+          "model_auc": 0.999912,
+          "improvement": 0.010912000000000033,
+          "ratio": 1.0110333670374116
+        }
+      },
+      "rf_fusion_29_pipeline_1000": {
+        "model": "rf_fusion_29",
+        "dataset": "pipeline_1000",
+        "entity_grid": {
+          "baseline_auc": 0.8068,
+          "model_auc": 1.0,
+          "improvement": 0.19320000000000004,
+          "ratio": 1.2394645513138325
+        },
+        "sbert_classical": {
+          "baseline_auc": 0.9929,
+          "model_auc": 1.0,
+          "improvement": 0.007099999999999995,
+          "ratio": 1.0071507704703393
+        },
+        "handcrafted_formula": {
+          "baseline_auc": 0.989,
+          "model_auc": 1.0,
+          "improvement": 0.01100000000000001,
+          "ratio": 1.0111223458038423
+        }
+      }
+    }
+  },
+  "day_40_robustness_certification": {
+    "protocol": "benchmark_protocol_v1.0",
+    "tiers": {
+      "adversarial": {
+        "n_measurements": 64,
+        "mean_auc_degradation": 0.000570804897631472,
+        "max_auc_degradation": 0.01525491770373355,
+        "min_auc_degradation": 0.0
+      },
+      "subtle_topic_drift": {
+        "n_measurements": 64,
+        "mean_auc_degradation": 0.006507803091128056,
+        "max_auc_degradation": 0.08490566037735836,
+        "min_auc_degradation": -0.0020072260136492215
+      },
+      "long_range_disruption": {
+        "n_measurements": 64,
+        "mean_auc_degradation": 0.0058930901244480145,
+        "max_auc_degradation": 0.11300682456844635,
+        "min_auc_degradation": -0.0020072260136492215
+      },
+      "discourse_disruption": {
+        "n_measurements": 48,
+        "mean_auc_degradation": 0.0010245216111334152,
+        "max_auc_degradation": 0.0335206744279406,
+        "min_auc_degradation": 0.0
+      }
+    },
+    "overall": {
+      "n_measurements": 240,
+      "mean_auc_degradation": 0.0036640238190820277,
+      "robustness_score": 0.996335976180918
+    },
+    "baseline_metrics": {
+      "RandomForest|baseline": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "RandomForest|entropy": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "RandomForest|graph_b": {
+        "auc": 1.0,
+        "f1": 0.9894736842105263,
+        "n_eval": 100
+      },
+      "RandomForest|quantum_graph": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "RandomForest|baseline+entropy": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "RandomForest|baseline+graph_b": {
+        "auc": 1.0,
+        "f1": 0.9894736842105263,
+        "n_eval": 100
+      },
+      "RandomForest|entropy+graph_b": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "RandomForest|full": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "LogisticRegression|baseline": {
+        "auc": 0.9939783219590526,
+        "f1": 0.967032967032967,
+        "n_eval": 100
+      },
+      "LogisticRegression|entropy": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "LogisticRegression|graph_b": {
+        "auc": 0.9991971095945403,
+        "f1": 0.9894736842105263,
+        "n_eval": 100
+      },
+      "LogisticRegression|quantum_graph": {
+        "auc": 0.9947812123645123,
+        "f1": 0.9787234042553191,
+        "n_eval": 100
+      },
+      "LogisticRegression|baseline+entropy": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "LogisticRegression|baseline+graph_b": {
+        "auc": 0.9991971095945403,
+        "f1": 0.9894736842105263,
+        "n_eval": 100
+      },
+      "LogisticRegression|entropy+graph_b": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      },
+      "LogisticRegression|full": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "n_eval": 100
+      }
+    }
+  },
+  "day_41_publication_validation": {
+    "project": "Quantum Multi-Sentence Coherence Modeling using Entanglement-Based Semantic Representations",
+    "status": "Publication Ready",
+    "main_results": {
+      "dataset": {
+        "total_paragraphs": 1000,
+        "coherent": 500,
+        "incoherent": 500,
+        "incoherence_types": 3,
+        "sentences_per_paragraph": 5,
+        "source": "ROCStories + cross-story mixing across 5 source stories"
+      },
+      "features": {
+        "total": 29,
+        "classical": 3,
+        "entropy": 5,
+        "graph_j": 16,
+        "graph_b": 5,
+        "classical_features": [
+          "neighbor_score",
+          "coherence_score",
+          "n_shifts"
+        ],
+        "entropy_features": [
+          "von_neumann_entropy",
+          "interaction_entropy",
+          "structural_entropy",
+          "normalized_entropy",
+          "entropy_coherence_score"
+        ],
+        "graph_b_features": [
+          "b_graph_coherence_score",
+          "spectral_entropy",
+          "fiedler_value",
+          "contradiction_score",
+          "topic_velocity"
+        ]
+      },
+      "main_classification": {
+        "model": "Logistic Regression",
+        "config": "Entropy + Graph-B (10 features)",
+        "evaluation": "5-fold stratified CV",
+        "auc": 1.0,
+        "f1": 1.0,
+        "accuracy": 0.998,
+        "brier_score": 0.0025,
+        "log_loss": 0.0131,
+        "bootstrap_auc_ci_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "rf_full_fusion": {
+        "model": "Random Forest",
+        "config": "Full Fusion (29 features)",
+        "n_estimators": 300,
+        "evaluation": "5-fold stratified CV",
+        "auc": 1.0,
+        "f1": 0.999,
+        "accuracy": 0.999
+      },
+      "ablation": {
+        "full_fusion_auc": 1.0,
+        "no_entanglement_auc": 0.2333,
+        "auc_drop": 0.7667,
+        "finding": "Removing entanglement features causes catastrophic AUC collapse"
+      },
+      "baselines": {
+        "entity_grid": {
+          "method": "spaCy NER + noun-chunk Jaccard similarity",
+          "dataset": "Same 1,000 paragraphs (fair comparison)",
+          "auc": 0.8068,
+          "f1": 0.7709,
+          "accuracy": 0.789,
+          "cohens_d": 1.3032
+        },
+        "sbert_classical": {
+          "method": "SBERT neighbor similarity (3 classical features)",
+          "auc": 0.9929
+        },
+        "handcrafted_formula": {
+          "method": "Handcrafted coherence formula",
+          "auc": 0.989
+        }
+      },
+      "feature_importance": {
+        "method": "RF mean decrease impurity (29 features)",
+        "top_features": [
+          {
+            "rank": 1,
+            "feature": "topic_velocity",
+            "importance": 0.1723,
+            "group": "Graph-B"
+          },
+          {
+            "rank": 2,
+            "feature": "interaction_entropy",
+            "importance": 0.147,
+            "group": "Entropy"
+          },
+          {
+            "rank": 3,
+            "feature": "structural_entropy",
+            "importance": 0.1294,
+            "group": "Entropy"
+          },
+          {
+            "rank": 4,
+            "feature": "neighbor_score",
+            "importance": 0.1104,
+            "group": "Classical"
+          },
+          {
+            "rank": 5,
+            "feature": "graph_density",
+            "importance": 0.1035,
+            "group": "Graph-J"
+          }
+        ]
+      },
+      "effect_sizes": {
+        "von_neumann_entropy": {
+          "cohens_d": -1.8008,
+          "direction": "coherent < incoherent"
+        },
+        "interaction_entropy": {
+          "cohens_d": 2.4156,
+          "direction": "coherent > incoherent"
+        },
+        "structural_entropy": {
+          "cohens_d": 2.0073,
+          "direction": "coherent > incoherent"
+        },
+        "entropy_coherence_score": {
+          "cohens_d": 0.8179,
+          "direction": "coherent > incoherent"
+        }
+      }
+    },
+    "generalization_results": {
+      "cross_domain": {
+        "wikipedia": {
+          "mean_coherence": 0.1752,
+          "gap": 0.1277
+        },
+        "reuters_news": {
+          "mean_coherence": 0.1264,
+          "gap": 0.0789
+        },
+        "educational": {
+          "mean_coherence": 0.4338,
+          "cohens_d": 8.2995
+        },
+        "scientific_arxiv": {
+          "mean_coherence": 0.4686,
+          "gap": 0.4211
+        },
+        "incoherent_baseline": 0.0475
+      },
+      "gcdc": {
+        "clinton": {
+          "auc": 0.7058,
+          "spearman": 0.3349,
+          "p_value": 0.0
+        },
+        "yahoo": {
+          "auc": 0.626,
+          "spearman": 0.1838,
+          "p_value": 0.0107
+        },
+        "enron": {
+          "auc": 0.6052,
+          "spearman": 0.1502,
+          "p_value": 0.0337
+        },
+        "yelp": {
+          "auc": 0.5119,
+          "spearman": 0.0113,
+          "p_value": 0.8743
+        },
+        "overall_spearman": 0.1512,
+        "overall_p": 0.0,
+        "n_docs": 792
+      }
+    },
+    "publication_tables": [
+      "project",
+      "author",
+      "date",
+      "week",
+      "day",
+      "status",
+      "main_results",
+      "generalization_results",
+      "reliability_results",
+      "explainability_results",
+      "scalability_results",
+      "reproducibility",
+      "figures",
+      "tables",
+      "limitations",
+      "future_work",
+      "reproducibility_checklist",
+      "headline_findings"
+    ]
+  },
+  "limitations": [
+    "Perfect-AUC ceiling on current benchmark.",
+    "Cross-domain transfer to long-form discourse not validated.",
+    "Single-fold robustness certification.",
+    "Failure taxonomy is topic-drift-dominant.",
+    "No inter-annotator agreement study."
+  ],
+  "future_roadmap": [
+    "Introduce harder non-perfect-AUC benchmarks (GCDC, BSOarxiv).",
+    "Multi-seed robustness with bootstrap CIs.",
+    "Extended failure taxonomy on harder benchmarks.",
+    "Reviewer-style statistical tests (paired t, Wilcoxon, McNemar).",
+    "Quantum-model evaluation extension."
+  ]
+}

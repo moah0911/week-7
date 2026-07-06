@@ -1,0 +1,512 @@
+{
+  "cosine_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5454545454545454,
+      "kendall_tau": 0.08944271909999157,
+      "spearman": 0.10444659357341869,
+      "roc_auc": 0.56,
+      "pairwise_ranking_accuracy": 0.56,
+      "threshold_used": 0.3746395980794819,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.37213716097176075,
+      "score_std": 0.05445863556508051,
+      "score_min": 0.2780240438878536,
+      "score_max": 0.44134701788425446,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3746395980794819,
+        "val_f1_at_threshold": 0.7272727272727273,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3746395980794819,
+      "val_f1_at_threshold": 0.7272727272727273,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "entity_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.0,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.13357142857142856,
+      "score_std": 0.056564502492083064,
+      "score_min": 0.0625,
+      "score_max": 0.225,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.0,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.0,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "bge_m3_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5454545454545454,
+      "kendall_tau": 0.08944271909999157,
+      "spearman": 0.10444659357341869,
+      "roc_auc": 0.56,
+      "pairwise_ranking_accuracy": 0.56,
+      "threshold_used": 0.3746395980794819,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.37213716097176075,
+      "score_std": 0.05445863556508051,
+      "score_min": 0.2780240438878536,
+      "score_max": 0.44134701788425446,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3746395980794819,
+        "val_f1_at_threshold": 0.7272727272727273,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3746395980794819,
+      "val_f1_at_threshold": 0.7272727272727273,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "cosine_discoeval_DCwiki": {
+    "metrics": {
+      "accuracy": 0.6,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1_score": 0.3333333333333333,
+      "kendall_tau": 0.4472135954999579,
+      "spearman": 0.5222329678670935,
+      "roc_auc": 0.8,
+      "pairwise_ranking_accuracy": 0.8,
+      "threshold_used": 0.3670278573781252,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.29141276564449065,
+      "score_std": 0.06740858689020789,
+      "score_min": 0.15824563056230545,
+      "score_max": 0.4131552934646606,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3670278573781252,
+        "val_f1_at_threshold": 0.75,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3670278573781252,
+      "val_f1_at_threshold": 0.75,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "entity_discoeval_DCwiki": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.09370425713316363,
+      "spearman": 0.10606601717798211,
+      "roc_auc": 0.56,
+      "pairwise_ranking_accuracy": 0.56,
+      "threshold_used": 0.0,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.016140281630993705,
+      "score_std": 0.016529208077184516,
+      "score_min": 0.0,
+      "score_max": 0.05219298245614035,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.0,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.0,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "bge_m3_discoeval_DCwiki": {
+    "metrics": {
+      "accuracy": 0.6,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1_score": 0.3333333333333333,
+      "kendall_tau": 0.4472135954999579,
+      "spearman": 0.5222329678670935,
+      "roc_auc": 0.8,
+      "pairwise_ranking_accuracy": 0.8,
+      "threshold_used": 0.3670278573781252,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.29141276564449065,
+      "score_std": 0.06740858689020789,
+      "score_min": 0.15824563056230545,
+      "score_max": 0.4131552934646606,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3670278573781252,
+        "val_f1_at_threshold": 0.75,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3670278573781252,
+      "val_f1_at_threshold": 0.75,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "cosine_discoeval_DCchat": {
+    "metrics": {
+      "accuracy": 0.9,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1_score": 0.9090909090909091,
+      "kendall_tau": 0.4472135954999579,
+      "spearman": 0.5222329678670935,
+      "roc_auc": 0.8,
+      "pairwise_ranking_accuracy": 0.8,
+      "threshold_used": 0.33742364114340473,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.3457934021577239,
+      "score_std": 0.0748930693425216,
+      "score_min": 0.21331193670630455,
+      "score_max": 0.48350399136543276,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.33742364114340473,
+        "val_f1_at_threshold": 0.9090909090909091,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.33742364114340473,
+      "val_f1_at_threshold": 0.9090909090909091,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "entity_discoeval_DCchat": {
+    "metrics": {
+      "accuracy": 0.6,
+      "precision": 0.5555555555555556,
+      "recall": 1.0,
+      "f1_score": 0.7142857142857143,
+      "kendall_tau": 0.7000000000000001,
+      "spearman": 0.7642682515091809,
+      "roc_auc": 0.92,
+      "pairwise_ranking_accuracy": 0.92,
+      "threshold_used": 0.02333333333333333,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.060984848484848475,
+      "score_std": 0.02878239580959071,
+      "score_min": 0.0,
+      "score_max": 0.09166666666666666,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.02333333333333333,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.02333333333333333,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "bge_m3_discoeval_DCchat": {
+    "metrics": {
+      "accuracy": 0.9,
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1_score": 0.9090909090909091,
+      "kendall_tau": 0.4472135954999579,
+      "spearman": 0.5222329678670935,
+      "roc_auc": 0.8,
+      "pairwise_ranking_accuracy": 0.8,
+      "threshold_used": 0.33742364114340473,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.3457934021577239,
+      "score_std": 0.0748930693425216,
+      "score_min": 0.21331193670630455,
+      "score_max": 0.48350399136543276,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.33742364114340473,
+        "val_f1_at_threshold": 0.9090909090909091,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.33742364114340473,
+      "val_f1_at_threshold": 0.9090909090909091,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "cosine_discoeval_BSOrocstory": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.20909981966018676,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.374888151884079,
+      "score_std": 0.09708153759393673,
+      "score_min": 0.26881781220436096,
+      "score_max": 0.495075523853302,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.20909981966018676,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.20909981966018676,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "entity_discoeval_BSOrocstory": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.0,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.17333333333333334,
+      "score_std": 0.2585429257288709,
+      "score_min": 0.0,
+      "score_max": 0.6666666666666666,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.0,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.0,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "bge_m3_discoeval_BSOrocstory": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.20909981966018676,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.374888151884079,
+      "score_std": 0.09708153759393673,
+      "score_min": 0.26881781220436096,
+      "score_max": 0.495075523853302,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.20909981966018676,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.20909981966018676,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "cosine_discoeval_BSOwiki": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5454545454545454,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.24329276919364928,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.3214158102869987,
+      "score_std": 0.19349819781113944,
+      "score_min": 0.0483226552605629,
+      "score_max": 0.5539594888687134,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.24329276919364928,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.24329276919364928,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "entity_discoeval_BSOwiki": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.0,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.014285714285714285,
+      "score_std": 0.02857142857142857,
+      "score_min": 0.0,
+      "score_max": 0.07142857142857142,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.0,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.0,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "bge_m3_discoeval_BSOwiki": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5454545454545454,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.24329276919364928,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.3214158102869987,
+      "score_std": 0.19349819781113944,
+      "score_min": 0.0483226552605629,
+      "score_max": 0.5539594888687134,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.24329276919364928,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.24329276919364928,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  }
+}

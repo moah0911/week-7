@@ -1,0 +1,1394 @@
+{
+  "results": {
+    "DCwiki": {
+      "dataset": "DCwiki",
+      "domain": "Factual",
+      "split": "test",
+      "n_samples": 4000,
+      "n_features": 17,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression",
+        "Fidelity",
+        "Trace Similarity",
+        "Quantum Overlap",
+        "State Correlation",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps",
+        "State Diffusion",
+        "Coherence Flow",
+        "Information Transport"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 4000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.8244999999999999,
+            "f1": 0.8217661110178266,
+            "auc": 0.90167,
+            "precision": 0.8354073334578253,
+            "recall": 0.8089999999999999,
+            "std_accuracy": 0.014845032839303511,
+            "std_f1": 0.014352465762848394,
+            "std_auc": 0.01708826507065592,
+            "brier": 0.1258834354991722,
+            "log_loss": 0.3989117558219682
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.8921458334872389,
+            "auc_ci_upper": 0.910653142140866,
+            "auc_ci_mean": 0.9015707219615531
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.84625,
+              "f1": 0.8456712672521958,
+              "auc": 0.93096875,
+              "precision": 0.8488664987405542,
+              "recall": 0.8425
+            },
+            {
+              "fold": 1,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.82,
+              "f1": 0.8177215189873418,
+              "auc": 0.8991250000000001,
+              "precision": 0.8282051282051283,
+              "recall": 0.8075
+            },
+            {
+              "fold": 2,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.815,
+              "f1": 0.8136020151133502,
+              "auc": 0.8931875,
+              "precision": 0.8197969543147208,
+              "recall": 0.8075
+            },
+            {
+              "fold": 3,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.805,
+              "f1": 0.8035264483627204,
+              "auc": 0.8791875000000001,
+              "precision": 0.8096446700507615,
+              "recall": 0.7975
+            },
+            {
+              "fold": 4,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.83625,
+              "f1": 0.8283093053735255,
+              "auc": 0.9058812500000002,
+              "precision": 0.8705234159779615,
+              "recall": 0.79
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 4000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.8154999999999999,
+            "f1": 0.8147315477398239,
+            "auc": 0.8853081249999999,
+            "precision": 0.8180323948505016,
+            "recall": 0.8115,
+            "std_accuracy": 0.01833030277982335,
+            "std_f1": 0.018667224052426074,
+            "std_auc": 0.01564912220481549,
+            "brier": 0.13581395,
+            "log_loss": 0.4534221457505863
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.8751746814254318,
+            "auc_ci_upper": 0.8948620265934548,
+            "auc_ci_mean": 0.8851091141852965
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.84375,
+              "f1": 0.8435544430538173,
+              "auc": 0.914065625,
+              "precision": 0.8446115288220551,
+              "recall": 0.8425
+            },
+            {
+              "fold": 1,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.825,
+              "f1": 0.8236775818639799,
+              "auc": 0.8848625,
+              "precision": 0.8299492385786802,
+              "recall": 0.8175
+            },
+            {
+              "fold": 2,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.80125,
+              "f1": 0.8019925280199253,
+              "auc": 0.8743781250000001,
+              "precision": 0.7990074441687345,
+              "recall": 0.805
+            },
+            {
+              "fold": 3,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.79125,
+              "f1": 0.7888748419721872,
+              "auc": 0.86865625,
+              "precision": 0.7979539641943734,
+              "recall": 0.78
+            },
+            {
+              "fold": 4,
+              "n_train": 3200,
+              "n_test": 800,
+              "accuracy": 0.81625,
+              "f1": 0.8155583437892095,
+              "auc": 0.884578125,
+              "precision": 0.818639798488665,
+              "recall": 0.8125
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 134.58,
+      "includes_quantum_features": true,
+      "quantum_groups": [
+        "quantum_similarity",
+        "attention",
+        "propagation",
+        "representation"
+      ]
+    },
+    "DCchat": {
+      "dataset": "DCchat",
+      "domain": "Conversational",
+      "split": "test",
+      "n_samples": 2418,
+      "n_features": 17,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression",
+        "Fidelity",
+        "Trace Similarity",
+        "Quantum Overlap",
+        "State Correlation",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps",
+        "State Diffusion",
+        "Coherence Flow",
+        "Information Transport"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 2418,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.6149744195198741,
+            "f1": 0.5973407053825804,
+            "auc": 0.6579753440644855,
+            "precision": 0.6253989675113829,
+            "recall": 0.5723637735331437,
+            "std_accuracy": 0.024993961090631636,
+            "std_f1": 0.031552407797248994,
+            "std_auc": 0.033336792759860595,
+            "brier": 0.23067100386062891,
+            "log_loss": 0.6528369555403334
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.6340712249832001,
+            "auc_ci_upper": 0.6767532415332749,
+            "auc_ci_mean": 0.6558572537730807
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.628099173553719,
+              "f1": 0.6234309623430963,
+              "auc": 0.6897240625640326,
+              "precision": 0.6313559322033898,
+              "recall": 0.6157024793388429
+            },
+            {
+              "fold": 1,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.640495867768595,
+              "f1": 0.6329113924050633,
+              "auc": 0.6780445324772897,
+              "precision": 0.646551724137931,
+              "recall": 0.6198347107438017
+            },
+            {
+              "fold": 2,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.5681818181818182,
+              "f1": 0.5426695842450766,
+              "auc": 0.5942558568403797,
+              "precision": 0.5767441860465117,
+              "recall": 0.512396694214876
+            },
+            {
+              "fold": 3,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.6128364389233955,
+              "f1": 0.5908096280087527,
+              "auc": 0.6666609512705326,
+              "precision": 0.625,
+              "recall": 0.5601659751037344
+            },
+            {
+              "fold": 4,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.6252587991718427,
+              "f1": 0.5968819599109132,
+              "auc": 0.6611913171701931,
+              "precision": 0.6473429951690821,
+              "recall": 0.5537190082644629
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 2418,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.5798299197508684,
+            "f1": 0.5676401839421052,
+            "auc": 0.6184913635640946,
+            "precision": 0.5838661541080841,
+            "recall": 0.5525427797400638,
+            "std_accuracy": 0.023106994276646864,
+            "std_f1": 0.029864096758917137,
+            "std_auc": 0.0367825759229194,
+            "brier": 0.24369189412737802,
+            "log_loss": 0.6827702721179808
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.5968822776823104,
+            "auc_ci_upper": 0.6403360566878564,
+            "auc_ci_mean": 0.6180152953867707
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.5929752066115702,
+              "f1": 0.5904365904365905,
+              "auc": 0.6447134758554742,
+              "precision": 0.5941422594142259,
+              "recall": 0.5867768595041323
+            },
+            {
+              "fold": 1,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.5826446280991735,
+              "f1": 0.5720338983050848,
+              "auc": 0.6397274776313093,
+              "precision": 0.5869565217391305,
+              "recall": 0.5578512396694215
+            },
+            {
+              "fold": 2,
+              "n_train": 1934,
+              "n_test": 484,
+              "accuracy": 0.5351239669421488,
+              "f1": 0.5098039215686274,
+              "auc": 0.5471023154156138,
+              "precision": 0.5391705069124424,
+              "recall": 0.4834710743801653
+            },
+            {
+              "fold": 3,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.6004140786749482,
+              "f1": 0.5902335456475584,
+              "auc": 0.6414903466959295,
+              "precision": 0.6043478260869565,
+              "recall": 0.5767634854771784
+            },
+            {
+              "fold": 4,
+              "n_train": 1935,
+              "n_test": 483,
+              "accuracy": 0.587991718426501,
+              "f1": 0.5756929637526652,
+              "auc": 0.619423202222146,
+              "precision": 0.5947136563876652,
+              "recall": 0.5578512396694215
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 63.54,
+      "includes_quantum_features": true,
+      "quantum_groups": [
+        "quantum_similarity",
+        "attention",
+        "propagation",
+        "representation"
+      ]
+    },
+    "GCDC": {
+      "dataset": "GCDC",
+      "domain": "Multi-domain (Clinton, Enron, Yelp, Yahoo)",
+      "split": "all",
+      "n_samples": 792,
+      "n_features": 4,
+      "class_balance": 0.48358585858585856,
+      "feature_names": [
+        "von_neumann_entropy",
+        "interaction_entropy",
+        "topic_velocity",
+        "neighbor_score"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 792,
+          "n_features": 4,
+          "feature_names": [
+            "von_neumann_entropy",
+            "interaction_entropy",
+            "topic_velocity",
+            "neighbor_score"
+          ],
+          "metrics": {
+            "accuracy": 0.5757503383488575,
+            "f1": 0.5849488705987873,
+            "auc": 0.5912241493114407,
+            "precision": 0.5551404602119796,
+            "recall": 0.6188653451811346,
+            "std_accuracy": 0.01729252589346218,
+            "std_f1": 0.019901420497675983,
+            "std_auc": 0.02936079335206577,
+            "brier": 0.24537460411878453,
+            "log_loss": 0.6843698270262658
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.551805229437548,
+            "auc_ci_upper": 0.633401784762305,
+            "auc_ci_mean": 0.5908385135292131
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 633,
+              "n_test": 159,
+              "accuracy": 0.5849056603773585,
+              "f1": 0.5975609756097561,
+              "auc": 0.6263858093126387,
+              "precision": 0.5632183908045977,
+              "recall": 0.6363636363636364
+            },
+            {
+              "fold": 1,
+              "n_train": 633,
+              "n_test": 159,
+              "accuracy": 0.5723270440251572,
+              "f1": 0.5802469135802469,
+              "auc": 0.5608172315489389,
+              "precision": 0.5529411764705883,
+              "recall": 0.6103896103896104
+            },
+            {
+              "fold": 2,
+              "n_train": 634,
+              "n_test": 158,
+              "accuracy": 0.5949367088607594,
+              "f1": 0.6144578313253012,
+              "auc": 0.5922657252888318,
+              "precision": 0.5666666666666667,
+              "recall": 0.6710526315789473
+            },
+            {
+              "fold": 3,
+              "n_train": 634,
+              "n_test": 158,
+              "accuracy": 0.5443037974683544,
+              "f1": 0.5555555555555556,
+              "auc": 0.5556803594351732,
+              "precision": 0.5232558139534884,
+              "recall": 0.5921052631578947
+            },
+            {
+              "fold": 4,
+              "n_train": 634,
+              "n_test": 158,
+              "accuracy": 0.5822784810126582,
+              "f1": 0.5769230769230769,
+              "auc": 0.620971620971621,
+              "precision": 0.569620253164557,
+              "recall": 0.5844155844155844
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 792,
+          "n_features": 4,
+          "feature_names": [
+            "von_neumann_entropy",
+            "interaction_entropy",
+            "topic_velocity",
+            "neighbor_score"
+          ],
+          "metrics": {
+            "accuracy": 0.5379109943475837,
+            "f1": 0.5087925065830716,
+            "auc": 0.548744387041349,
+            "precision": 0.5243532034576811,
+            "recall": 0.4961722488038277,
+            "std_accuracy": 0.012860906367821992,
+            "std_f1": 0.01832903671504564,
+            "std_auc": 0.015315386357903799,
+            "brier": 0.2766216238372181,
+            "log_loss": 0.7663430128587134
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.5066269325363668,
+            "auc_ci_upper": 0.5890324804473257,
+            "auc_ci_mean": 0.5485794751597389
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 633,
+              "n_test": 159,
+              "accuracy": 0.5157232704402516,
+              "f1": 0.5095541401273885,
+              "auc": 0.5532150776053215,
+              "precision": 0.5,
+              "recall": 0.5194805194805194
+            },
+            {
+              "fold": 1,
+              "n_train": 633,
+              "n_test": 159,
+              "accuracy": 0.5345911949685535,
+              "f1": 0.4788732394366197,
+              "auc": 0.5738834336395312,
+              "precision": 0.5230769230769231,
+              "recall": 0.44155844155844154
+            },
+            {
+              "fold": 2,
+              "n_train": 634,
+              "n_test": 158,
+              "accuracy": 0.5379746835443038,
+              "f1": 0.535031847133758,
+              "auc": 0.548620025673941,
+              "precision": 0.5185185185185185,
+              "recall": 0.5526315789473685
+            },
+            {
+              "fold": 3,
+              "n_train": 634,
+              "n_test": 158,
+              "accuracy": 0.5506329113924051,
+              "f1": 0.5034965034965035,
+              "auc": 0.5274390243902439,
+              "precision": 0.5373134328358209,
+              "recall": 0.47368421052631576
+            },
+            {
+              "fold": 4,
+              "n_train": 634,
+              "n_test": 158,
+              "accuracy": 0.5506329113924051,
+              "f1": 0.5170068027210885,
+              "auc": 0.5405643738977072,
+              "precision": 0.5428571428571428,
+              "recall": 0.4935064935064935
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 6.52,
+      "data_type": "precomputed",
+      "note": "GCDC: pre-computed features only",
+      "includes_quantum_features": false
+    },
+    "BSOarxiv": {
+      "dataset": "BSOarxiv",
+      "domain": "Academic",
+      "split": "test",
+      "n_samples": 8000,
+      "n_features": 17,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression",
+        "Fidelity",
+        "Trace Similarity",
+        "Quantum Overlap",
+        "State Correlation",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps",
+        "State Diffusion",
+        "Coherence Flow",
+        "Information Transport"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 8000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.48262499999999997,
+            "f1": 0.46545601172422446,
+            "auc": 0.47788453124999997,
+            "precision": 0.48178749559236317,
+            "recall": 0.462,
+            "std_accuracy": 0.008304742620936544,
+            "std_f1": 0.05701068587745097,
+            "std_auc": 0.006523829860954965,
+            "brier": 0.2505299866635383,
+            "log_loss": 0.6942119651882226
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.46424230647784964,
+            "auc_ci_upper": 0.4899015108707714,
+            "auc_ci_mean": 0.4764946624019907
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.474375,
+              "f1": 0.455663430420712,
+              "auc": 0.46959531250000003,
+              "precision": 0.47248322147651006,
+              "recall": 0.44
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.4825,
+              "f1": 0.5524324324324325,
+              "auc": 0.47263749999999993,
+              "precision": 0.4866666666666667,
+              "recall": 0.63875
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.493125,
+              "f1": 0.4771115409413282,
+              "auc": 0.48541875,
+              "precision": 0.49267643142476697,
+              "recall": 0.4625
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.490625,
+              "f1": 0.37355880092236743,
+              "auc": 0.48545625000000003,
+              "precision": 0.48502994011976047,
+              "recall": 0.30375
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.4725,
+              "f1": 0.46851385390428213,
+              "auc": 0.47631484375,
+              "precision": 0.4720812182741117,
+              "recall": 0.465
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 8000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.146125,
+            "f1": 0.13760737957352415,
+            "auc": 0.04865078124999998,
+            "precision": 0.13899524137185953,
+            "recall": 0.13625,
+            "std_accuracy": 0.00646384173692395,
+            "std_f1": 0.006072135360322132,
+            "std_auc": 0.00370623843932641,
+            "brier": 0.5471400642960964,
+            "log_loss": 1.4316893727828692
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.044590098754496474,
+            "auc_ci_upper": 0.05250285854665739,
+            "auc_ci_mean": 0.0486418800702574
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.1475,
+              "f1": 0.1388888888888889,
+              "auc": 0.04780234374999999,
+              "precision": 0.14030612244897958,
+              "recall": 0.1375
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.145625,
+              "f1": 0.13316423589093215,
+              "auc": 0.04665156249999999,
+              "precision": 0.13513513513513514,
+              "recall": 0.13125
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.149375,
+              "f1": 0.14456316781898176,
+              "auc": 0.050971874999999986,
+              "precision": 0.14538558786346398,
+              "recall": 0.14375
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.134375,
+              "f1": 0.12838263058527374,
+              "auc": 0.04350859374999998,
+              "precision": 0.12927756653992395,
+              "recall": 0.1275
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.15375,
+              "f1": 0.14303797468354432,
+              "auc": 0.05431953125,
+              "precision": 0.14487179487179488,
+              "recall": 0.14125
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 168.84,
+      "includes_quantum_features": true,
+      "quantum_groups": [
+        "quantum_similarity",
+        "attention",
+        "propagation",
+        "representation"
+      ]
+    },
+    "BSOwiki": {
+      "dataset": "BSOwiki",
+      "domain": "Factual",
+      "split": "test",
+      "n_samples": 8000,
+      "n_features": 17,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression",
+        "Fidelity",
+        "Trace Similarity",
+        "Quantum Overlap",
+        "State Correlation",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps",
+        "State Diffusion",
+        "Coherence Flow",
+        "Information Transport"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 8000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.479,
+            "f1": 0.47160518236122506,
+            "auc": 0.47851015625000004,
+            "precision": 0.477155942668816,
+            "recall": 0.47450000000000003,
+            "std_accuracy": 0.01050743784183375,
+            "std_f1": 0.05340055216527943,
+            "std_auc": 0.008472790376128282,
+            "brier": 0.25047863218283256,
+            "log_loss": 0.6941089854777176
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.46562229767217417,
+            "auc_ci_upper": 0.49131077458549305,
+            "auc_ci_mean": 0.4782176328019129
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.491875,
+              "f1": 0.5636070853462157,
+              "auc": 0.482565625,
+              "precision": 0.49388523047977423,
+              "recall": 0.65625
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.465625,
+              "f1": 0.4796104686548996,
+              "auc": 0.46451406250000005,
+              "precision": 0.46737841043890865,
+              "recall": 0.4925
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.48375,
+              "f1": 0.458005249343832,
+              "auc": 0.48615937499999995,
+              "precision": 0.48204419889502764,
+              "recall": 0.43625
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.4675,
+              "f1": 0.3983050847457627,
+              "auc": 0.47311875000000003,
+              "precision": 0.4577922077922078,
+              "recall": 0.3525
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.48625,
+              "f1": 0.45849802371541504,
+              "auc": 0.48619296875,
+              "precision": 0.48467966573816157,
+              "recall": 0.435
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 8000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.142625,
+            "f1": 0.1394427560949497,
+            "auc": 0.04828734374999999,
+            "precision": 0.1399076002561425,
+            "recall": 0.139,
+            "std_accuracy": 0.004301162633521317,
+            "std_f1": 0.008755866597300724,
+            "std_auc": 0.002910398307886202,
+            "brier": 0.5480867584039939,
+            "log_loss": 1.4345166089245827
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.04396713919247343,
+            "auc_ci_upper": 0.05261982161243713,
+            "auc_ci_mean": 0.048187120025256706
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.143125,
+              "f1": 0.14151534126487164,
+              "auc": 0.04967734375,
+              "precision": 0.14178168130489335,
+              "recall": 0.14125
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.140625,
+              "f1": 0.14860681114551083,
+              "auc": 0.04780078124999999,
+              "precision": 0.147239263803681,
+              "recall": 0.15
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.148125,
+              "f1": 0.14759224515322075,
+              "auc": 0.050246093749999984,
+              "precision": 0.1476846057571965,
+              "recall": 0.1475
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.135625,
+              "f1": 0.1252371916508539,
+              "auc": 0.04284062499999999,
+              "precision": 0.1267605633802817,
+              "recall": 0.12375
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.145625,
+              "f1": 0.13426219126029132,
+              "auc": 0.05087187499999999,
+              "precision": 0.13607188703465983,
+              "recall": 0.1325
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 154.42,
+      "includes_quantum_features": true,
+      "quantum_groups": [
+        "quantum_similarity",
+        "attention",
+        "propagation",
+        "representation"
+      ]
+    },
+    "BSOrocstory": {
+      "dataset": "BSOrocstory",
+      "domain": "Narrative",
+      "split": "test",
+      "n_samples": 8000,
+      "n_features": 17,
+      "class_balance": 0.5,
+      "feature_names": [
+        "sbert_cosine",
+        "entity_continuity",
+        "global_coherence",
+        "all_pairs_similarity",
+        "centroid_coherence",
+        "first_last_similarity",
+        "topic_progression",
+        "Fidelity",
+        "Trace Similarity",
+        "Quantum Overlap",
+        "State Correlation",
+        "Quantum Attention Weights",
+        "State-Aware Attention",
+        "Coherence Attention Maps",
+        "State Diffusion",
+        "Coherence Flow",
+        "Information Transport"
+      ],
+      "classifiers": {
+        "LR": {
+          "classifier": "LR",
+          "n_samples": 8000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.48925,
+            "f1": 0.48584683056852374,
+            "auc": 0.48489328125000003,
+            "precision": 0.488955605975755,
+            "recall": 0.49000000000000005,
+            "std_accuracy": 0.00527967802048572,
+            "std_f1": 0.04344266859516149,
+            "std_auc": 0.006596344342998346,
+            "brier": 0.25040327220780323,
+            "log_loss": 0.6939578664334115
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.47155994185419803,
+            "auc_ci_upper": 0.4981228784718285,
+            "auc_ci_mean": 0.4842436601335755
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.489375,
+              "f1": 0.5571815718157181,
+              "auc": 0.489765625,
+              "precision": 0.49186602870813395,
+              "recall": 0.6425
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.485625,
+              "f1": 0.5045153521974715,
+              "auc": 0.47406875000000004,
+              "precision": 0.48664343786295006,
+              "recall": 0.52375
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.498125,
+              "f1": 0.4635938543754175,
+              "auc": 0.4856765625,
+              "precision": 0.49784791965566716,
+              "recall": 0.43375
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.4825,
+              "f1": 0.42738589211618255,
+              "auc": 0.4818796875,
+              "precision": 0.47832817337461303,
+              "recall": 0.38625
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.490625,
+              "f1": 0.4765574823378292,
+              "auc": 0.49307578125000007,
+              "precision": 0.4900924702774108,
+              "recall": 0.46375
+            }
+          ]
+        },
+        "RF": {
+          "classifier": "RF",
+          "n_samples": 8000,
+          "n_features": 17,
+          "feature_names": [
+            "sbert_cosine",
+            "entity_continuity",
+            "global_coherence",
+            "all_pairs_similarity",
+            "centroid_coherence",
+            "first_last_similarity",
+            "topic_progression",
+            "Fidelity",
+            "Trace Similarity",
+            "Quantum Overlap",
+            "State Correlation",
+            "Quantum Attention Weights",
+            "State-Aware Attention",
+            "Coherence Attention Maps",
+            "State Diffusion",
+            "Coherence Flow",
+            "Information Transport"
+          ],
+          "metrics": {
+            "accuracy": 0.14525,
+            "f1": 0.14588086169131265,
+            "auc": 0.05128078125,
+            "precision": 0.14555975686520833,
+            "recall": 0.14625,
+            "std_accuracy": 0.005341465154805377,
+            "std_f1": 0.016679382198002246,
+            "std_auc": 0.004022277976120931,
+            "brier": 0.5493226337212539,
+            "log_loss": 1.4424413844353934
+          },
+          "confidence_intervals": {
+            "auc_ci_lower": 0.046987333748226244,
+            "auc_ci_upper": 0.05579684572147336,
+            "auc_ci_mean": 0.05126180277255307
+          },
+          "fold_results": [
+            {
+              "fold": 0,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.145,
+              "f1": 0.14819427148194272,
+              "auc": 0.047244531249999985,
+              "precision": 0.14764267990074442,
+              "recall": 0.14875
+            },
+            {
+              "fold": 1,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.1425,
+              "f1": 0.14782608695652175,
+              "auc": 0.052099218749999995,
+              "precision": 0.1469135802469136,
+              "recall": 0.14875
+            },
+            {
+              "fold": 2,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.150625,
+              "f1": 0.15955473098330242,
+              "auc": 0.05379921875,
+              "precision": 0.15789473684210525,
+              "recall": 0.16125
+            },
+            {
+              "fold": 3,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.136875,
+              "f1": 0.1141757536882617,
+              "auc": 0.04627578125000001,
+              "precision": 0.11725955204216074,
+              "recall": 0.11125
+            },
+            {
+              "fold": 4,
+              "n_train": 6400,
+              "n_test": 1600,
+              "accuracy": 0.15125,
+              "f1": 0.15965346534653466,
+              "auc": 0.056985156249999995,
+              "precision": 0.15808823529411764,
+              "recall": 0.16125
+            }
+          ]
+        }
+      },
+      "elapsed_seconds": 115.84,
+      "includes_quantum_features": true,
+      "quantum_groups": [
+        "quantum_similarity",
+        "attention",
+        "propagation",
+        "representation"
+      ]
+    }
+  },
+  "summary": {
+    "datasets": {
+      "DCwiki": {
+        "n_samples": 4000,
+        "domain": "Factual",
+        "n_features": 17,
+        "LR": {
+          "auc": 0.90167,
+          "f1": 0.8217661110178266,
+          "accuracy": 0.8244999999999999
+        },
+        "RF": {
+          "auc": 0.8853081249999999,
+          "f1": 0.8147315477398239,
+          "accuracy": 0.8154999999999999
+        }
+      },
+      "DCchat": {
+        "n_samples": 2418,
+        "domain": "Conversational",
+        "n_features": 17,
+        "LR": {
+          "auc": 0.6579753440644855,
+          "f1": 0.5973407053825804,
+          "accuracy": 0.6149744195198741
+        },
+        "RF": {
+          "auc": 0.6184913635640946,
+          "f1": 0.5676401839421052,
+          "accuracy": 0.5798299197508684
+        }
+      },
+      "GCDC": {
+        "n_samples": 792,
+        "domain": "Multi-domain (Clinton, Enron, Yelp, Yahoo)",
+        "n_features": 4,
+        "LR": {
+          "auc": 0.5912241493114407,
+          "f1": 0.5849488705987873,
+          "accuracy": 0.5757503383488575
+        },
+        "RF": {
+          "auc": 0.548744387041349,
+          "f1": 0.5087925065830716,
+          "accuracy": 0.5379109943475837
+        }
+      },
+      "BSOarxiv": {
+        "n_samples": 8000,
+        "domain": "Academic",
+        "n_features": 17,
+        "LR": {
+          "auc": 0.47788453124999997,
+          "f1": 0.46545601172422446,
+          "accuracy": 0.48262499999999997
+        },
+        "RF": {
+          "auc": 0.04865078124999998,
+          "f1": 0.13760737957352415,
+          "accuracy": 0.146125
+        }
+      },
+      "BSOwiki": {
+        "n_samples": 8000,
+        "domain": "Factual",
+        "n_features": 17,
+        "LR": {
+          "auc": 0.47851015625000004,
+          "f1": 0.47160518236122506,
+          "accuracy": 0.479
+        },
+        "RF": {
+          "auc": 0.04828734374999999,
+          "f1": 0.1394427560949497,
+          "accuracy": 0.142625
+        }
+      },
+      "BSOrocstory": {
+        "n_samples": 8000,
+        "domain": "Narrative",
+        "n_features": 17,
+        "LR": {
+          "auc": 0.48489328125000003,
+          "f1": 0.48584683056852374,
+          "accuracy": 0.48925
+        },
+        "RF": {
+          "auc": 0.05128078125,
+          "f1": 0.14588086169131265,
+          "accuracy": 0.14525
+        }
+      }
+    },
+    "overall": {}
+  }
+}

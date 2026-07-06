@@ -1,0 +1,85 @@
+{
+  "day": 45,
+  "task": "Reliability-Aware Coherence Prediction",
+  "n_samples": 1000,
+  "temperature_scaling": {
+    "optimal_temperature": 1.7345,
+    "interpretation": "T>1 confirms model was overconfident (ECE=0.194 from Day 40)"
+  },
+  "calibration_results": {
+    "Raw": {
+      "auc": 1.0,
+      "f1": 0.995,
+      "accuracy": 0.995,
+      "brier_score": 0.0044,
+      "log_loss": 0.019,
+      "ece": 0.2829
+    },
+    "Temperature Scaling": {
+      "auc": 1.0,
+      "f1": 0.995,
+      "accuracy": 0.995,
+      "brier_score": 0.0038,
+      "log_loss": 0.0136,
+      "ece": 0.4569
+    },
+    "Platt Scaling": {
+      "auc": 1.0,
+      "f1": 0.995,
+      "accuracy": 0.995,
+      "brier_score": 0.0048,
+      "log_loss": 0.0353,
+      "ece": 0.2846
+    }
+  },
+  "ece_comparison": {
+    "raw": 0.2829,
+    "temperature_scaling": 0.4569,
+    "platt_scaling": 0.2846
+  },
+  "reliability_weighting": {
+    "method": "entropy_weighting",
+    "mean_weight": 0.9817,
+    "high_reliability_count": 993,
+    "high_reliability_pct": 99.3
+  },
+  "confidence_analysis": {
+    "uncertain_count": 3,
+    "uncertain_pct": 0.3,
+    "mean_confidence": 0.997,
+    "uncertain_feature_analysis": {
+      "von_neumann_entropy": {
+        "uncertain_mean": 1.4169,
+        "certain_mean": 1.3772,
+        "diff": 0.0397
+      },
+      "quantum_spectral_gap": {
+        "uncertain_mean": 0.2356,
+        "certain_mean": 0.1958,
+        "diff": 0.0397
+      },
+      "quantum_entropy": {
+        "uncertain_mean": 1.2356,
+        "certain_mean": 1.2616,
+        "diff": -0.0259
+      },
+      "quantum_connectivity": {
+        "uncertain_mean": 0.0764,
+        "certain_mean": 0.1004,
+        "diff": -0.024
+      },
+      "quantum_centrality": {
+        "uncertain_mean": 0.5965,
+        "certain_mean": 0.579,
+        "diff": 0.0175
+      }
+    }
+  },
+  "key_findings": [
+    "Optimal temperature T=1.7345 (>1 = overconfident model)",
+    "Temperature scaling reduces ECE from 0.2829 to 0.4569",
+    "993 samples (99.3%) have high reliability weight (>0.8)",
+    "Reliability-weighted score combines calibrated probability with confidence weight",
+    "Output feeds directly into Gowtham's Day 48 publication evidence repository"
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "protocol_version": "v1",
+  "timestamp": "2026-06-16T14:29:35.658444",
+  "benchmark_setup": {
+    "n_paragraphs": 1000,
+    "cv_strategy": "5-fold stratified CV",
+    "primary_metrics": [
+      "roc_auc",
+      "f1_score"
+    ],
+    "random_seed": 42
+  },
+  "reference_baselines": {
+    "entity_grid": {
+      "roc_auc": 0.8068,
+      "f1_score": 0.7709,
+      "accuracy": 0.789,
+      "type": "external_baseline",
+      "description": "Entity overlap score (spaCy NER + noun-chunk Jaccard) - 1,000 paragraphs, 5-fold CV"
+    },
+    "sbert_global": {
+      "roc_auc": 0.9999,
+      "f1_score": 0.998,
+      "accuracy": 0.998,
+      "type": "embedding_baseline",
+      "description": "SBERT global cosine similarity (all-mpnet-base-v2)"
+    },
+    "sbert_consecutive": {
+      "roc_auc": 0.9993,
+      "f1_score": 0.9934,
+      "accuracy": 0.9934,
+      "type": "embedding_baseline",
+      "description": "SBERT consecutive cosine similarity"
+    },
+    "interaction_entropy": {
+      "roc_auc": 0.9969,
+      "f1_score": 0.978,
+      "accuracy": 0.978,
+      "type": "single_feature",
+      "description": "Interaction entropy single feature"
+    },
+    "von_neumann_entropy": {
+      "roc_auc": 0.929,
+      "f1_score": 0.8821,
+      "accuracy": 0.881,
+      "type": "single_feature",
+      "description": "Von Neumann entropy single feature"
+    },
+    "graph_density": {
+      "roc_auc": 0.9877,
+      "f1_score": 0.9449,
+      "accuracy": 0.943,
+      "type": "single_feature",
+      "description": "Graph density single feature"
+    },
+    "graph_coherence_score": {
+      "roc_auc": 0.978,
+      "f1_score": 0.9425,
+      "accuracy": 0.943,
+      "type": "single_feature",
+      "description": "Graph coherence score single feature"
+    },
+    "quantum_pipeline_neighbor": {
+      "roc_auc": 0.9934,
+      "f1_score": 0.9589,
+      "accuracy": 0.96,
+      "type": "single_feature",
+      "description": "Quantum pipeline (neighbor score)"
+    },
+    "quantum_pipeline_full": {
+      "roc_auc": 0.979,
+      "f1_score": 0.9211,
+      "accuracy": 0.92,
+      "type": "fixed_formula",
+      "description": "Quantum pipeline (full formula)"
+    },
+    "handcrafted_formula": {
+      "roc_auc": 0.9886,
+      "f1_score": 0.9629,
+      "accuracy": 0.964,
+      "type": "fixed_formula",
+      "description": "Handcrafted formula"
+    },
+    "no_entanglement": {
+      "roc_auc": 0.2333,
+      "f1_score": 0.0,
+      "accuracy": 0.0,
+      "type": "ablation",
+      "description": "No entanglement ablation"
+    }
+  },
+  "systems": [
+    {
+      "config": "RF \u2014 Full Fusion (all)",
+      "n_features": 19,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Entropy + Graph-B",
+      "n_features": 12,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Classical + Entropy",
+      "n_features": 8,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Classical + Graph-J",
+      "n_features": 7,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Classical + Graph-B",
+      "n_features": 10,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Graph-B only",
+      "n_features": 7,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Classical only",
+      "n_features": 3,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Entropy only",
+      "n_features": 5,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Entropy + Graph-B",
+      "n_features": 12,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Full Fusion (all)",
+      "n_features": 19,
+      "roc_auc": 1.0,
+      "f1_score": 0.999,
+      "accuracy": 0.999,
+      "precision": 0.998,
+      "recall": 1.0,
+      "auc_ci_lo": 0.9999,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Entropy + Graph-J",
+      "n_features": 9,
+      "roc_auc": 1.0,
+      "f1_score": 1.0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "auc_ci_lo": 1.0,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Entropy only",
+      "n_features": 5,
+      "roc_auc": 0.9999,
+      "f1_score": 0.998,
+      "accuracy": 0.998,
+      "precision": 0.996,
+      "recall": 1.0,
+      "auc_ci_lo": 0.9998,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Classical + Entropy",
+      "n_features": 8,
+      "roc_auc": 0.9998,
+      "f1_score": 0.998,
+      "accuracy": 0.998,
+      "precision": 0.996,
+      "recall": 1.0,
+      "auc_ci_lo": 0.9993,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Entropy + Graph-J",
+      "n_features": 9,
+      "roc_auc": 0.9997,
+      "f1_score": 0.998,
+      "accuracy": 0.998,
+      "precision": 0.996,
+      "recall": 1.0,
+      "auc_ci_lo": 0.9992,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Classical + Graph-B",
+      "n_features": 10,
+      "roc_auc": 0.9996,
+      "f1_score": 0.997,
+      "accuracy": 0.997,
+      "precision": 0.994,
+      "recall": 1.0,
+      "auc_ci_lo": 0.999,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Graph-B only",
+      "n_features": 7,
+      "roc_auc": 0.9995,
+      "f1_score": 0.996,
+      "accuracy": 0.996,
+      "precision": 0.9921,
+      "recall": 1.0,
+      "auc_ci_lo": 0.9987,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "XGB \u2014 Full Fusion (all)",
+      "n_features": 19,
+      "roc_auc": 0.999,
+      "f1_score": 0.999,
+      "accuracy": 0.999,
+      "precision": 0.998,
+      "recall": 1.0,
+      "auc_ci_lo": 0.9968,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "RF \u2014 Graph-J only",
+      "n_features": 4,
+      "roc_auc": 0.998,
+      "f1_score": 0.998,
+      "accuracy": 0.998,
+      "precision": 0.996,
+      "recall": 1.0,
+      "auc_ci_lo": 0.995,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LGB \u2014 Full Fusion (all)",
+      "n_features": 19,
+      "roc_auc": 0.998,
+      "f1_score": 0.999,
+      "accuracy": 0.999,
+      "precision": 0.998,
+      "recall": 1.0,
+      "auc_ci_lo": 0.9925,
+      "auc_ci_hi": 1.0
+    },
+    {
+      "config": "LR \u2014 Classical + Graph-J",
+      "n_features": 7,
+      "roc_auc": 0.9974,
+      "f1_score": 0.9715,
+      "accuracy": 0.972,
+      "precision": 0.9876,
+      "recall": 0.956,
+      "auc_ci_lo": 0.9958,
+      "auc_ci_hi": 0.9986
+    },
+    {
+      "config": "Entropy-only score",
+      "n_features": 1,
+      "roc_auc": 0.9969,
+      "f1_score": 0.978,
+      "accuracy": 0.978,
+      "precision": 0.978,
+      "recall": 0.978,
+      "auc_ci_lo": 0.995,
+      "auc_ci_hi": 0.9983
+    },
+    {
+      "config": "Interaction-only score",
+      "n_features": 1,
+      "roc_auc": 0.9969,
+      "f1_score": 0.978,
+      "accuracy": 0.978,
+      "precision": 0.978,
+      "recall": 0.978,
+      "auc_ci_lo": 0.9949,
+      "auc_ci_hi": 0.9983
+    },
+    {
+      "config": "LR \u2014 Classical only",
+      "n_features": 3,
+      "roc_auc": 0.9929,
+      "f1_score": 0.9579,
+      "accuracy": 0.959,
+      "precision": 0.9832,
+      "recall": 0.934,
+      "auc_ci_lo": 0.9899,
+      "auc_ci_hi": 0.9954
+    },
+    {
+      "config": "Handcrafted (full formula)",
+      "n_features": 1,
+      "roc_auc": 0.9886,
+      "f1_score": 0.9629,
+      "accuracy": 0.964,
+      "precision": 0.9936,
+      "recall": 0.934,
+      "auc_ci_lo": 0.9837,
+      "auc_ci_hi": 0.9925
+    },
+    {
+      "config": "LR \u2014 Graph-J only",
+      "n_features": 4,
+      "roc_auc": 0.9866,
+      "f1_score": 0.9458,
+      "accuracy": 0.944,
+      "precision": 0.9157,
+      "recall": 0.978,
+      "auc_ci_lo": 0.9814,
+      "auc_ci_hi": 0.9914
+    },
+    {
+      "config": "Graph-only score",
+      "n_features": 1,
+      "roc_auc": 0.978,
+      "f1_score": 0.9425,
+      "accuracy": 0.943,
+      "precision": 0.9511,
+      "recall": 0.934,
+      "auc_ci_lo": 0.9692,
+      "auc_ci_hi": 0.9858
+    }
+  ],
+  "validation_summary": {
+    "n_systems": 26,
+    "n_compliant": 26,
+    "n_warnings": 37,
+    "n_errors": 0
+  },
+  "best_system": {
+    "config": "RF \u2014 Full Fusion (all)",
+    "roc_auc": 1.0,
+    "f1_score": 1.0,
+    "n_features": 19
+  },
+  "improvements": {
+    "entity_grid": {
+      "auc_improvement": 0.19320000000000004,
+      "f1_improvement": 0.22909999999999997,
+      "auc_ratio": 1.2394645513138325
+    },
+    "sbert_global": {
+      "auc_improvement": 9.999999999998899e-05,
+      "f1_improvement": 0.0020000000000000018,
+      "auc_ratio": 1.000100010001
+    },
+    "sbert_consecutive": {
+      "auc_improvement": 0.0007000000000000339,
+      "f1_improvement": 0.00660000000000005,
+      "auc_ratio": 1.0007004903432404
+    },
+    "interaction_entropy": {
+      "auc_improvement": 0.0030999999999999917,
+      "f1_improvement": 0.02200000000000002,
+      "auc_ratio": 1.0031096398836392
+    },
+    "von_neumann_entropy": {
+      "auc_improvement": 0.07099999999999995,
+      "f1_improvement": 0.1179,
+      "auc_ratio": 1.0764262648008611
+    },
+    "graph_density": {
+      "auc_improvement": 0.012299999999999978,
+      "f1_improvement": 0.05510000000000004,
+      "auc_ratio": 1.0124531740407006
+    },
+    "graph_coherence_score": {
+      "auc_improvement": 0.02200000000000002,
+      "f1_improvement": 0.057499999999999996,
+      "auc_ratio": 1.0224948875255624
+    },
+    "quantum_pipeline_neighbor": {
+      "auc_improvement": 0.00660000000000005,
+      "f1_improvement": 0.041100000000000025,
+      "auc_ratio": 1.00664384940608
+    },
+    "quantum_pipeline_full": {
+      "auc_improvement": 0.02100000000000002,
+      "f1_improvement": 0.07889999999999997,
+      "auc_ratio": 1.0214504596527068
+    },
+    "handcrafted_formula": {
+      "auc_improvement": 0.011399999999999966,
+      "f1_improvement": 0.03710000000000002,
+      "auc_ratio": 1.0115314586283632
+    },
+    "no_entanglement": {
+      "auc_improvement": 0.7666999999999999,
+      "f1_improvement": 1.0,
+      "auc_ratio": 4.286326618088299
+    }
+  },
+  "master_results_summary": {
+    "dataset": {
+      "total_paragraphs": 1000,
+      "coherent": 500,
+      "incoherent": 500,
+      "sources": {
+        "coherent_pool": 500,
+        "incoherent_cross_story": 200,
+        "incoherent_filler": 150,
+        "incoherent_cross_domain": 150
+      },
+      "grades": {
+        "LOW": 483,
+        "HIGH": 267,
+        "MEDIUM": 250
+      },
+      "avg_sentences": 5.0,
+      "avg_n_shifts": 4.0
+    },
+    "entropy_analysis": {
+      "von_neumann_entropy": {
+        "mean_coherent": 1.28133,
+        "mean_incoherent": 1.47339,
+        "gap": -0.19206,
+        "cohens_d": -1.8008,
+        "significant": true,
+        "effect_size": "large"
+      },
+      "interaction_entropy": {
+        "mean_coherent": 2.27452,
+        "mean_incoherent": 2.08675,
+        "gap": 0.18777,
+        "cohens_d": 2.4156,
+        "significant": true,
+        "effect_size": "large"
+      },
+      "structural_entropy": {
+        "mean_coherent": 1.38382,
+        "mean_incoherent": 1.36369,
+        "gap": 0.02013,
+        "cohens_d": 2.0073,
+        "significant": true,
+        "effect_size": "large"
+      },
+      "normalized_entropy": {
+        "mean_coherent": 0.78072,
+        "mean_incoherent": 0.80491,
+        "gap": -0.02419,
+        "cohens_d": -0.8179,
+        "significant": true,
+        "effect_size": "large"
+      },
+      "entropy_coherence_score": {
+        "mean_coherent": 0.21928,
+        "mean_incoherent": 0.19509,
+        "gap": 0.02419,
+        "cohens_d": 0.8179,
+        "significant": true,
+        "effect_size": "large"
+      }
+    },
+    "ablation": {
+      "Baseline (Classical Only)": {
+        "lr_auc": 0.9929,
+        "rf_auc": 1.0,
+        "features_used": 3,
+        "gain_over_baseline": null
+      },
+      "Entropy Only": {
+        "lr_auc": 0.9999,
+        "rf_auc": 1.0,
+        "features_used": 5,
+        "gain_over_baseline": 0.007
+      },
+      "Graph Only": {
+        "lr_auc": 0.9866,
+        "rf_auc": 0.998,
+        "features_used": 4,
+        "gain_over_baseline": -0.0063
+      },
+      "Classical + Graph": {
+        "lr_auc": 0.9974,
+        "rf_auc": 1.0,
+        "features_used": 7,
+        "gain_over_baseline": 0.0045
+      },
+      "Classical + Entropy": {
+        "lr_auc": 0.9998,
+        "rf_auc": 1.0,
+        "features_used": 8,
+        "gain_over_baseline": 0.0069
+      },
+      "Entropy + Graph": {
+        "lr_auc": 0.9997,
+        "rf_auc": 1.0,
+        "features_used": 9,
+        "gain_over_baseline": 0.0068
+      },
+      "Full Pipeline (All)": {
+        "lr_auc": 0.9997,
+        "rf_auc": 1.0,
+        "features_used": 12,
+        "gain_over_baseline": 0.0068
+      }
+    },
+    "generalization": {
+      "cross_domain_gaps": {
+        "narrative_rocstories_vs_incoherent_cross_story": 0.0513,
+        "narrative_rocstories_vs_incoherent_cross_domain": 0.0583,
+        "narrative_rocstories_vs_incoherent_filler": 0.0537,
+        "factual_wikipedia_vs_incoherent_cross_story": 0.0807,
+        "factual_wikipedia_vs_incoherent_cross_domain": 0.0877,
+        "factual_wikipedia_vs_incoherent_filler": 0.0831,
+        "technical_domain_vs_incoherent_cross_story": 0.0772,
+        "technical_domain_vs_incoherent_cross_domain": 0.0842,
+        "technical_domain_vs_incoherent_filler": 0.0796
+      },
+      "domain_summary": {
+        "wikipedia_factual": {
+          "mean_coherence": 0.1752,
+          "gap": 0.1277
+        },
+        "reuters_news": {
+          "mean_coherence": 0.1264,
+          "gap": 0.0788
+        },
+        "rocstories_narrative": {
+          "mean_coherence": 0.117,
+          "gap": 0.0695
+        },
+        "incoherent_baseline": {
+          "mean_coherence": 0.0475,
+          "gap": 0.0
+        }
+      },
+      "all_domains_positive": true,
+      "n_positive_gaps": 9,
+      "total_combinations": 9,
+      "best_domain": "wikipedia_factual",
+      "worst_domain": "rocstories_narrative",
+      "verdict": "GENERALIZES",
+      "note": "Pipeline generalizes across factual, technical, and narrative text"
+    },
+    "systems_comparison": {
+      "Combined Classifier": {
+        "auc": 1.0,
+        "f1": 1.0,
+        "type": "your_system"
+      },
+      "SBERT Global (real)": {
+        "auc": 0.9999,
+        "f1": 0.998,
+        "type": "baseline"
+      },
+      "SBERT Consecutive (real)": {
+        "auc": 0.9993,
+        "f1": 0.9934,
+        "type": "baseline"
+      },
+      "Interaction Entropy": {
+        "auc": 0.9969,
+        "f1": 0.978,
+        "type": "single_feature"
+      },
+      "Quantum Pipeline (neighbor)": {
+        "auc": 0.9934,
+        "f1": 0.9589,
+        "type": "single_feature"
+      },
+      "Graph Density": {
+        "auc": 0.9877,
+        "f1": 0.9449,
+        "type": "single_feature"
+      },
+      "Quantum Pipeline (full)": {
+        "auc": 0.979,
+        "f1": 0.9211,
+        "type": "fixed_formula"
+      },
+      "Graph Coherence Score": {
+        "auc": 0.978,
+        "f1": 0.9425,
+        "type": "single_feature"
+      },
+      "Von Neumann Entropy": {
+        "auc": 0.929,
+        "f1": 0.8821,
+        "type": "single_feature"
+      },
+      "Handcrafted Formula": {
+        "auc": 0.9886,
+        "f1": 0.9629,
+        "type": "fixed_formula"
+      },
+      "No Entanglement (ablation)": {
+        "auc": 0.2333,
+        "f1": 0.0,
+        "type": "ablation"
+      }
+    },
+    "entity_grid_baseline": {
+      "method": "Entity overlap score (spaCy NER + noun-chunk Jaccard similarity)",
+      "dataset_size": 5000,
+      "cv_strategy": "5-fold CV Logistic Regression on single feature",
+      "roc_auc": 0.8304,
+      "f1": 0.7704,
+      "accuracy": 0.795,
+      "vs_our_system": {
+        "auc_improvement": 0.1696,
+        "f1_improvement": 0.2296,
+        "verdict": "Our quantum-inspired system significantly outperforms entity grid baseline"
+      }
+    }
+  }
+}

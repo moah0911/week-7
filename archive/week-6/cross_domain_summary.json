@@ -1,0 +1,22 @@
+{
+  "wikipedia_factual": {
+    "mean_coherence": 0.1752,
+    "gap": 0.1277
+  },
+  "reuters_news": {
+    "mean_coherence": 0.1264,
+    "gap": 0.0788
+  },
+  "rocstories_narrative": {
+    "mean_coherence": 0.117,
+    "gap": 0.0695
+  },
+  "incoherent_baseline": {
+    "mean_coherence": 0.0475,
+    "gap": 0.0
+  },
+  "all_domains_positive": true,
+  "best_domain": "wikipedia_factual",
+  "worst_domain": "rocstories_narrative",
+  "note": "Pipeline generalizes across factual, technical, and narrative text"
+}

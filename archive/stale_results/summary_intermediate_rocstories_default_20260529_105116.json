@@ -1,0 +1,104 @@
+{
+  "cosine_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": -0.006822422923379534,
+      "spearman": -0.00831425959970394,
+      "roc_auc": 0.49520000000000003,
+      "pairwise_ranking_accuracy": 0.4952,
+      "threshold_used": 0.19051330709487807,
+      "num_examples": 100,
+      "num_coherent": 50,
+      "num_incoherent": 50,
+      "score_mean": 0.41100352086126807,
+      "score_std": 0.080538306039109,
+      "score_min": 0.24956057034432888,
+      "score_max": 0.6306182146072388,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.19051330709487807,
+        "val_f1_at_threshold": 0.6711409395973155,
+        "hit_boundary": "False",
+        "val_examples": 100
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.19051330709487807,
+      "val_f1_at_threshold": 0.6711409395973155,
+      "hit_boundary": "False",
+      "val_examples": 100
+    }
+  },
+  "entity_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": -0.054814027505002624,
+      "spearman": -0.0658908463082955,
+      "roc_auc": 0.462,
+      "pairwise_ranking_accuracy": 0.462,
+      "threshold_used": 0.0,
+      "num_examples": 100,
+      "num_coherent": 50,
+      "num_incoherent": 50,
+      "score_mean": 0.14908085317460318,
+      "score_std": 0.0789234028451536,
+      "score_min": 0.0,
+      "score_max": 0.39166666666666666,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.0,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 100
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.0,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 100
+    }
+  },
+  "bge_m3_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.96,
+      "f1_score": 0.6575342465753424,
+      "kendall_tau": 0.01819312779567876,
+      "spearman": 0.02217135893254384,
+      "roc_auc": 0.5127999999999999,
+      "pairwise_ranking_accuracy": 0.5128,
+      "threshold_used": 0.5270510006528728,
+      "num_examples": 100,
+      "num_coherent": 50,
+      "num_incoherent": 50,
+      "score_mean": 0.6194146773219109,
+      "score_std": 0.04896638317387269,
+      "score_min": 0.4971025884151459,
+      "score_max": 0.7254081964492798,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.5270510006528728,
+        "val_f1_at_threshold": 0.6805555555555556,
+        "hit_boundary": "False",
+        "val_examples": 100
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.5270510006528728,
+      "val_f1_at_threshold": 0.6805555555555556,
+      "hit_boundary": "False",
+      "val_examples": 100
+    }
+  }
+}

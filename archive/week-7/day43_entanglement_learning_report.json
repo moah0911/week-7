@@ -1,0 +1,127 @@
+{
+  "day": 43,
+  "task": "Quantum Entanglement Learning Framework",
+  "n_samples": 1000,
+  "studies": {
+    "interaction_strength": {
+      "strongest_feature": "quantum_density",
+      "results": [
+        {
+          "feature": "quantum_density",
+          "cohens_d": 3.0765,
+          "p_value": 0.0,
+          "threshold": 0.0492,
+          "direction": "coherent > incoherent",
+          "significant": true
+        },
+        {
+          "feature": "quantum_spectral_gap",
+          "cohens_d": 2.536,
+          "p_value": 0.0,
+          "threshold": 0.196,
+          "direction": "coherent > incoherent",
+          "significant": true
+        },
+        {
+          "feature": "quantum_connectivity",
+          "cohens_d": 2.4139,
+          "p_value": 0.0,
+          "threshold": 0.1003,
+          "direction": "coherent > incoherent",
+          "significant": true
+        },
+        {
+          "feature": "quantum_entropy",
+          "cohens_d": 0.8657,
+          "p_value": 0.0,
+          "threshold": 1.2615,
+          "direction": "coherent > incoherent",
+          "significant": true
+        },
+        {
+          "feature": "quantum_centrality",
+          "cohens_d": -0.937,
+          "p_value": 0.0,
+          "threshold": 0.579,
+          "direction": "coherent < incoherent",
+          "significant": true
+        }
+      ]
+    },
+    "entanglement_evolution": {
+      "method": "proxy_avg_entanglement",
+      "coherent_mean": 0.0716,
+      "incoherent_mean": 0.0268,
+      "cohens_d": 3.0765
+    },
+    "entanglement_distributions": {
+      "interaction_entropy": {
+        "overlap_coefficient": 0.054,
+        "coherent_median": 2.2788,
+        "incoherent_median": 2.1059
+      },
+      "structural_entropy": {
+        "overlap_coefficient": 0.079,
+        "coherent_median": 1.3846,
+        "incoherent_median": 1.3671
+      },
+      "quantum_connectivity": {
+        "overlap_coefficient": 0.353,
+        "coherent_median": 0.1493,
+        "incoherent_median": 0.0473
+      },
+      "quantum_density": {
+        "overlap_coefficient": 0.51,
+        "coherent_median": 0.0712,
+        "incoherent_median": 0.0251
+      },
+      "quantum_entropy": {
+        "overlap_coefficient": 0.434,
+        "coherent_median": 1.2973,
+        "incoherent_median": 1.251
+      },
+      "quantum_spectral_gap": {
+        "overlap_coefficient": 0.876,
+        "coherent_median": 0.2797,
+        "incoherent_median": 0.0945
+      }
+    },
+    "coherence_state_relationships": {
+      "fusion_results": {
+        "Quantum Graph only (5)": {
+          "auc": 0.9855,
+          "f1": 0.955,
+          "n_features": 5
+        },
+        "Entropy only (5)": {
+          "auc": 0.9999,
+          "f1": 0.996,
+          "n_features": 5
+        },
+        "Quantum+Entropy (10)": {
+          "auc": 0.9999,
+          "f1": 0.996,
+          "n_features": 10
+        }
+      }
+    }
+  },
+  "learned_features": {
+    "features": [
+      "interaction_strength_score",
+      "entanglement_separation_score",
+      "quantum_entropy_alignment",
+      "entanglement_coherence_ratio",
+      "spectral_entanglement_index"
+    ],
+    "auc": 0.9987,
+    "f1": 0.9839
+  },
+  "key_findings": [
+    "quantum_density is the strongest entanglement signal (d=3.0765)",
+    "interaction_entropy and structural_entropy have lowest distribution overlap (0.054, 0.079)",
+    "quantum_centrality shows reversed direction (coherent < incoherent)",
+    "Entropy only (5 features) matches Quantum+Entropy (10 features) \u2014 AUC=0.9999",
+    "Quantum graph features alone achieve AUC=0.9855 \u2014 strong standalone signal"
+  ]
+}

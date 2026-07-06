@@ -1,0 +1,187 @@
+{
+  "day": 44,
+  "task": "Entropy-Quantum MLP Fusion Layer",
+  "model": "MLP (64\u219232\u219216\u2192dual head)",
+  "n_samples": 1000,
+  "n_features": 34,
+  "feature_groups": {
+    "entropy": [
+      "von_neumann_entropy",
+      "interaction_entropy",
+      "structural_entropy",
+      "normalized_entropy",
+      "entropy_coherence_score"
+    ],
+    "quantum_graph": [
+      "quantum_density",
+      "quantum_connectivity",
+      "quantum_entropy",
+      "quantum_centrality",
+      "quantum_spectral_gap"
+    ],
+    "learned": [
+      "interaction_strength_score",
+      "entanglement_separation_score",
+      "quantum_entropy_alignment",
+      "entanglement_coherence_ratio",
+      "spectral_entanglement_index"
+    ],
+    "quantum_state": [
+      "amplitude_0",
+      "amplitude_1",
+      "amplitude_2",
+      "amplitude_3",
+      "amplitude_4",
+      "amplitude_5",
+      "amplitude_6",
+      "amplitude_7",
+      "phase_0",
+      "phase_1",
+      "phase_2",
+      "phase_3",
+      "phase_4",
+      "phase_5",
+      "phase_6",
+      "phase_7",
+      "amplitude_entropy",
+      "phase_entropy",
+      "amplitude_std"
+    ]
+  },
+  "cv_results": {
+    "overall": {
+      "auc": 1.0,
+      "f1": 0.995,
+      "acc": 0.995
+    },
+    "fold_metrics": [
+      {
+        "fold": 1,
+        "auc": 0.9997,
+        "f1": 0.9803921568627451
+      },
+      {
+        "fold": 2,
+        "auc": 1.0,
+        "f1": 1.0
+      },
+      {
+        "fold": 3,
+        "auc": 1.0,
+        "f1": 1.0
+      },
+      {
+        "fold": 4,
+        "auc": 1.0,
+        "f1": 1.0
+      },
+      {
+        "fold": 5,
+        "auc": 1.0,
+        "f1": 0.9950248756218906
+      }
+    ],
+    "top5_features_by_attention": [
+      {
+        "feature": "phase_7",
+        "attention_weight": 0.0713
+      },
+      {
+        "feature": "amplitude_3",
+        "attention_weight": 0.054
+      },
+      {
+        "feature": "amplitude_std",
+        "attention_weight": 0.0475
+      },
+      {
+        "feature": "amplitude_0",
+        "attention_weight": 0.0429
+      },
+      {
+        "feature": "phase_4",
+        "attention_weight": 0.0417
+      }
+    ]
+  },
+  "ablation": {
+    "Entropy only": {
+      "auc": 0.9999,
+      "f1": 0.996
+    },
+    "Quantum Graph only": {
+      "auc": 0.9855,
+      "f1": 0.955
+    },
+    "Learned features only": {
+      "auc": 0.9987,
+      "f1": 0.9839
+    },
+    "Entropy + Quantum Graph": {
+      "auc": 0.9999,
+      "f1": 0.996
+    },
+    "All features (MLP)": {
+      "auc": 1.0,
+      "f1": 0.995,
+      "acc": 0.995
+    }
+  },
+  "output_features": [
+    "story_id",
+    "label",
+    "von_neumann_entropy",
+    "interaction_entropy",
+    "structural_entropy",
+    "normalized_entropy",
+    "entropy_coherence_score",
+    "quantum_density",
+    "quantum_connectivity",
+    "quantum_entropy",
+    "quantum_centrality",
+    "quantum_spectral_gap",
+    "interaction_strength_score",
+    "entanglement_separation_score",
+    "quantum_entropy_alignment",
+    "entanglement_coherence_ratio",
+    "spectral_entanglement_index",
+    "amplitude_0",
+    "amplitude_1",
+    "amplitude_2",
+    "amplitude_3",
+    "amplitude_4",
+    "amplitude_5",
+    "amplitude_6",
+    "amplitude_7",
+    "phase_0",
+    "phase_1",
+    "phase_2",
+    "phase_3",
+    "phase_4",
+    "phase_5",
+    "phase_6",
+    "phase_7",
+    "amplitude_entropy",
+    "phase_entropy",
+    "amplitude_std",
+    "mlp_coherence_prob",
+    "mlp_coherence_score",
+    "mlp_attention_weighted_score",
+    "fusion_top1_phase_7",
+    "fusion_top2_amplitude_3",
+    "fusion_top3_amplitude_std",
+    "fusion_top4_amplitude_0",
+    "fusion_top5_phase_4",
+    "fusion_top6_amplitude_5",
+    "fusion_top7_amplitude_entropy",
+    "fusion_top8_quantum_entropy"
+  ],
+  "quantum_state_features_pending": false,
+  "next_step": "When Bhaskar delivers quantum_states.pkl (his Day 47), rerun with --quantum_states quantum_states.pkl to add amplitude/phase features to the fusion layer",
+  "key_findings": [
+    "MLP fusion AUC: 1.0000",
+    "Top attention feature: phase_7",
+    "MLP produces both classification probability and regression score",
+    "Top 8 attention features exported as quantum-ready fusion vector for Stage 9"
+  ]
+}

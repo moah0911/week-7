@@ -1,0 +1,8 @@
+feature,coherent_mean,topic_drift_mean,incoherent_mean
+community_count,1.746,,
+modularity,0.05188832407780511,,
+fragmentation_score,0.0792,,
+component_ratio,0.23960000000000004,,
+bridge_node_count,1.216,,
+graph_diameter,1.808,,
+avg_shortest_path,1.0844,,

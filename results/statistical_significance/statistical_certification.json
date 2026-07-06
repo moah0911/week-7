@@ -1,0 +1,603 @@
+{
+  "metadata": {
+    "timestamp": "2026-07-02T22:38:41.065074",
+    "n_samples": 1000,
+    "n_features": 113,
+    "n_module_pairs": 10,
+    "n_reproducibility_models": 5,
+    "n_seeds": 5,
+    "n_folds": 5,
+    "n_bootstrap": 1000,
+    "elapsed_seconds": 3.23
+  },
+  "significance_tests": [
+    {
+      "model_a": "Baseline",
+      "model_b": "Entropy",
+      "mean_auc_a": 0.9932,
+      "mean_auc_b": 1.0,
+      "mean_diff": -0.0068,
+      "paired_t_pvalue": 0.004971,
+      "paired_t_statistic": -5.6066,
+      "wilcoxon_pvalue": 0.0625,
+      "cohens_d": -3.5495,
+      "effect_size": "large",
+      "bootstrap_ci_lower": -0.0086,
+      "bootstrap_ci_upper": -0.0046,
+      "significant_paired_t": true,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": true
+    },
+    {
+      "model_a": "Baseline",
+      "model_b": "Graph",
+      "mean_auc_a": 0.9932,
+      "mean_auc_b": 0.9894,
+      "mean_diff": 0.0038,
+      "paired_t_pvalue": 0.374526,
+      "paired_t_statistic": 0.9985,
+      "wilcoxon_pvalue": 0.4375,
+      "cohens_d": 0.8014,
+      "effect_size": "large",
+      "bootstrap_ci_lower": -0.0012,
+      "bootstrap_ci_upper": 0.0114,
+      "significant_paired_t": false,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": false
+    },
+    {
+      "model_a": "Baseline",
+      "model_b": "Quantum",
+      "mean_auc_a": 0.9932,
+      "mean_auc_b": 0.9901,
+      "mean_diff": 0.0031,
+      "paired_t_pvalue": 0.364473,
+      "paired_t_statistic": 1.0222,
+      "wilcoxon_pvalue": 0.8125,
+      "cohens_d": 0.8595,
+      "effect_size": "large",
+      "bootstrap_ci_lower": -0.0008,
+      "bootstrap_ci_upper": 0.0092,
+      "significant_paired_t": false,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": false
+    },
+    {
+      "model_a": "Baseline",
+      "model_b": "Full Integrated",
+      "mean_auc_a": 0.9932,
+      "mean_auc_b": 0.9999,
+      "mean_diff": -0.0067,
+      "paired_t_pvalue": 0.006684,
+      "paired_t_statistic": -5.163,
+      "wilcoxon_pvalue": 0.0625,
+      "cohens_d": -3.4962,
+      "effect_size": "large",
+      "bootstrap_ci_lower": -0.0086,
+      "bootstrap_ci_upper": -0.0043,
+      "significant_paired_t": true,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": true
+    },
+    {
+      "model_a": "Entropy",
+      "model_b": "Graph",
+      "mean_auc_a": 1.0,
+      "mean_auc_b": 0.9894,
+      "mean_diff": 0.0106,
+      "paired_t_pvalue": 0.018816,
+      "paired_t_statistic": 3.8177,
+      "wilcoxon_pvalue": 0.0625,
+      "cohens_d": 2.4166,
+      "effect_size": "large",
+      "bootstrap_ci_lower": 0.0064,
+      "bootstrap_ci_upper": 0.0157,
+      "significant_paired_t": true,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": true
+    },
+    {
+      "model_a": "Entropy",
+      "model_b": "Quantum",
+      "mean_auc_a": 1.0,
+      "mean_auc_b": 0.9901,
+      "mean_diff": 0.0099,
+      "paired_t_pvalue": 0.006977,
+      "paired_t_statistic": 5.1011,
+      "wilcoxon_pvalue": 0.0625,
+      "cohens_d": 3.2292,
+      "effect_size": "large",
+      "bootstrap_ci_lower": 0.0074,
+      "bootstrap_ci_upper": 0.0137,
+      "significant_paired_t": true,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": true
+    },
+    {
+      "model_a": "Entropy",
+      "model_b": "Full Integrated",
+      "mean_auc_a": 1.0,
+      "mean_auc_b": 0.9999,
+      "mean_diff": 0.0001,
+      "paired_t_pvalue": 0.495354,
+      "paired_t_statistic": 0.7493,
+      "wilcoxon_pvalue": 1.0,
+      "cohens_d": 0.4961,
+      "effect_size": "negligible",
+      "bootstrap_ci_lower": -0.0001,
+      "bootstrap_ci_upper": 0.0003,
+      "significant_paired_t": false,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": false
+    },
+    {
+      "model_a": "Graph",
+      "model_b": "Quantum",
+      "mean_auc_a": 0.9894,
+      "mean_auc_b": 0.9901,
+      "mean_diff": -0.0007,
+      "paired_t_pvalue": 0.730032,
+      "paired_t_statistic": -0.3702,
+      "wilcoxon_pvalue": 0.625,
+      "cohens_d": -0.1382,
+      "effect_size": "negligible",
+      "bootstrap_ci_lower": -0.0036,
+      "bootstrap_ci_upper": 0.0028,
+      "significant_paired_t": false,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": false
+    },
+    {
+      "model_a": "Graph",
+      "model_b": "Full Integrated",
+      "mean_auc_a": 0.9894,
+      "mean_auc_b": 0.9999,
+      "mean_diff": -0.0105,
+      "paired_t_pvalue": 0.017473,
+      "paired_t_statistic": -3.9046,
+      "wilcoxon_pvalue": 0.0625,
+      "cohens_d": -2.3969,
+      "effect_size": "large",
+      "bootstrap_ci_lower": -0.0154,
+      "bootstrap_ci_upper": -0.0065,
+      "significant_paired_t": true,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": true
+    },
+    {
+      "model_a": "Quantum",
+      "model_b": "Full Integrated",
+      "mean_auc_a": 0.9901,
+      "mean_auc_b": 0.9999,
+      "mean_diff": -0.0098,
+      "paired_t_pvalue": 0.00596,
+      "paired_t_statistic": -5.3313,
+      "wilcoxon_pvalue": 0.0625,
+      "cohens_d": -3.199,
+      "effect_size": "large",
+      "bootstrap_ci_lower": -0.0135,
+      "bootstrap_ci_upper": -0.0074,
+      "significant_paired_t": true,
+      "significant_wilcoxon": false,
+      "ci_excludes_zero": true
+    }
+  ],
+  "reproducibility": [
+    {
+      "model": "Baseline",
+      "n_seeds": 5,
+      "n_folds": 5,
+      "per_seed": {
+        "seed_0": {
+          "mean_auc": 0.9932,
+          "std_auc": 0.0025
+        },
+        "seed_1": {
+          "mean_auc": 0.9931,
+          "std_auc": 0.0024
+        },
+        "seed_2": {
+          "mean_auc": 0.9938,
+          "std_auc": 0.0032
+        },
+        "seed_3": {
+          "mean_auc": 0.9935,
+          "std_auc": 0.0028
+        },
+        "seed_4": {
+          "mean_auc": 0.9933,
+          "std_auc": 0.0031
+        }
+      },
+      "overall_mean_auc": 0.9934,
+      "overall_std_auc": 0.0002,
+      "cv_percent": 0.02,
+      "stability": "HIGHLY STABLE"
+    },
+    {
+      "model": "Entropy",
+      "n_seeds": 5,
+      "n_folds": 5,
+      "per_seed": {
+        "seed_0": {
+          "mean_auc": 1.0,
+          "std_auc": 0.0
+        },
+        "seed_1": {
+          "mean_auc": 1.0,
+          "std_auc": 0.0001
+        },
+        "seed_2": {
+          "mean_auc": 1.0,
+          "std_auc": 0.0001
+        },
+        "seed_3": {
+          "mean_auc": 1.0,
+          "std_auc": 0.0
+        },
+        "seed_4": {
+          "mean_auc": 0.9999,
+          "std_auc": 0.0001
+        }
+      },
+      "overall_mean_auc": 1.0,
+      "overall_std_auc": 0.0,
+      "cv_percent": 0.0,
+      "stability": "HIGHLY STABLE"
+    },
+    {
+      "model": "Graph",
+      "n_seeds": 5,
+      "n_folds": 5,
+      "per_seed": {
+        "seed_0": {
+          "mean_auc": 0.9893,
+          "std_auc": 0.0063
+        },
+        "seed_1": {
+          "mean_auc": 0.9891,
+          "std_auc": 0.0036
+        },
+        "seed_2": {
+          "mean_auc": 0.989,
+          "std_auc": 0.0073
+        },
+        "seed_3": {
+          "mean_auc": 0.9885,
+          "std_auc": 0.003
+        },
+        "seed_4": {
+          "mean_auc": 0.9894,
+          "std_auc": 0.0036
+        }
+      },
+      "overall_mean_auc": 0.989,
+      "overall_std_auc": 0.0003,
+      "cv_percent": 0.03,
+      "stability": "HIGHLY STABLE"
+    },
+    {
+      "model": "Quantum",
+      "n_seeds": 5,
+      "n_folds": 5,
+      "per_seed": {
+        "seed_0": {
+          "mean_auc": 0.9883,
+          "std_auc": 0.0069
+        },
+        "seed_1": {
+          "mean_auc": 0.9899,
+          "std_auc": 0.0038
+        },
+        "seed_2": {
+          "mean_auc": 0.9893,
+          "std_auc": 0.0039
+        },
+        "seed_3": {
+          "mean_auc": 0.9893,
+          "std_auc": 0.0022
+        },
+        "seed_4": {
+          "mean_auc": 0.9901,
+          "std_auc": 0.0035
+        }
+      },
+      "overall_mean_auc": 0.9894,
+      "overall_std_auc": 0.0006,
+      "cv_percent": 0.06,
+      "stability": "HIGHLY STABLE"
+    },
+    {
+      "model": "Full Integrated",
+      "n_seeds": 5,
+      "n_folds": 5,
+      "per_seed": {
+        "seed_0": {
+          "mean_auc": 0.9999,
+          "std_auc": 0.0003
+        },
+        "seed_1": {
+          "mean_auc": 0.9999,
+          "std_auc": 0.0001
+        },
+        "seed_2": {
+          "mean_auc": 0.9998,
+          "std_auc": 0.0003
+        },
+        "seed_3": {
+          "mean_auc": 0.9999,
+          "std_auc": 0.0003
+        },
+        "seed_4": {
+          "mean_auc": 1.0,
+          "std_auc": 0.0001
+        }
+      },
+      "overall_mean_auc": 0.9999,
+      "overall_std_auc": 0.0,
+      "cv_percent": 0.0,
+      "stability": "HIGHLY STABLE"
+    }
+  ],
+  "full_integrated_reproducibility": {
+    "model": "Full Integrated",
+    "n_seeds": 5,
+    "n_folds": 5,
+    "per_seed": {
+      "seed_0": {
+        "mean_auc": 0.9999,
+        "std_auc": 0.0003
+      },
+      "seed_1": {
+        "mean_auc": 0.9999,
+        "std_auc": 0.0001
+      },
+      "seed_2": {
+        "mean_auc": 0.9998,
+        "std_auc": 0.0003
+      },
+      "seed_3": {
+        "mean_auc": 0.9999,
+        "std_auc": 0.0003
+      },
+      "seed_4": {
+        "mean_auc": 1.0,
+        "std_auc": 0.0001
+      }
+    },
+    "overall_mean_auc": 0.9999,
+    "overall_std_auc": 0.0,
+    "cv_percent": 0.0,
+    "stability": "HIGHLY STABLE",
+    "label": "full_integrated"
+  },
+  "explainability_attributions": {
+    "n_samples": 1000,
+    "n_contrib_features": 7,
+    "per_feature_attributions": {
+      "contrib_interaction_entropy": {
+        "mean": 0.0,
+        "std": 4.394001,
+        "min": -20.734658,
+        "max": 4.229067,
+        "median": 1.933436,
+        "nonzero_pct": 100.0
+      },
+      "contrib_structural_entropy": {
+        "mean": 0.0,
+        "std": 2.927784,
+        "min": -18.035162,
+        "max": 2.526945,
+        "median": 1.115022,
+        "nonzero_pct": 100.0
+      },
+      "contrib_von_neumann_entropy": {
+        "mean": -0.0,
+        "std": 3.859407,
+        "min": -5.584566,
+        "max": 11.773061,
+        "median": -0.816958,
+        "nonzero_pct": 100.0
+      },
+      "contrib_embedding_13": {
+        "mean": 0.0,
+        "std": 0.364122,
+        "min": -0.710789,
+        "max": 0.831285,
+        "median": 0.045119,
+        "nonzero_pct": 100.0
+      },
+      "contrib_embedding_14": {
+        "mean": -0.0,
+        "std": 0.269013,
+        "min": -0.751917,
+        "max": 0.586099,
+        "median": -0.007802,
+        "nonzero_pct": 100.0
+      },
+      "contrib_embedding_15": {
+        "mean": -0.0,
+        "std": 1.21171,
+        "min": -4.258358,
+        "max": 3.598069,
+        "median": 0.035971,
+        "nonzero_pct": 100.0
+      },
+      "contrib_embedding_16": {
+        "mean": -0.0,
+        "std": 0.44699,
+        "min": -1.642062,
+        "max": 1.010442,
+        "median": 0.076185,
+        "nonzero_pct": 100.0
+      }
+    },
+    "module_contributions": {
+      "entropy_mean_total": 0.0,
+      "graph_mean_total": -0.0
+    },
+    "dominant_feature_distribution": {
+      "interaction_entropy": 494,
+      "von_neumann_entropy": 424,
+      "structural_entropy": 74,
+      "embedding_15": 8
+    }
+  },
+  "feature_statistics": {
+    "n_features": 44,
+    "high_separability_features": [
+      {
+        "feature": "topic_velocity",
+        "effect_size": 1.8127
+      },
+      {
+        "feature": "graph_density",
+        "effect_size": 1.7423
+      },
+      {
+        "feature": "neighbor_score",
+        "effect_size": 1.7388
+      },
+      {
+        "feature": "graph_coherence_score",
+        "effect_size": 1.6832
+      },
+      {
+        "feature": "b_graph_coherence_score",
+        "effect_size": 1.6832
+      },
+      {
+        "feature": "quantum_density",
+        "effect_size": 1.6765
+      },
+      {
+        "feature": "degree_centrality_max",
+        "effect_size": 1.6705
+      },
+      {
+        "feature": "component_ratio",
+        "effect_size": 1.6595
+      },
+      {
+        "feature": "component_count",
+        "effect_size": 1.6595
+      },
+      {
+        "feature": "coherence_score",
+        "effect_size": 1.6427
+      }
+    ],
+    "n_highly_separable": 33
+  },
+  "graph_validation": {
+    "n_features": 14,
+    "top_discriminating_features": [
+      {
+        "feature": "component_count",
+        "effect_size": 2.9752
+      },
+      {
+        "feature": "component_ratio",
+        "effect_size": 2.9752
+      },
+      {
+        "feature": "fragmentation_score",
+        "effect_size": 2.5782
+      },
+      {
+        "feature": "community_count",
+        "effect_size": 2.5578
+      },
+      {
+        "feature": "avg_shortest_path",
+        "effect_size": 2.3623
+      }
+    ],
+    "all_features": {
+      "component_count": {
+        "coherent_mean": 1.198,
+        "incoherent_mean": 3.566,
+        "difference": 2.368,
+        "effect_size": 2.9752
+      },
+      "component_ratio": {
+        "coherent_mean": 0.2396,
+        "incoherent_mean": 0.7132,
+        "difference": 0.4736,
+        "effect_size": 2.9752
+      },
+      "fragmentation_score": {
+        "coherent_mean": 0.0792,
+        "incoherent_mean": 1.0456,
+        "difference": 0.9664,
+        "effect_size": 2.5782
+      },
+      "community_count": {
+        "coherent_mean": 1.746,
+        "incoherent_mean": 3.652,
+        "difference": 1.906,
+        "effect_size": 2.5578
+      },
+      "avg_shortest_path": {
+        "coherent_mean": 1.0844,
+        "incoherent_mean": 0.0412,
+        "difference": 1.0432,
+        "effect_size": 2.3623
+      },
+      "disconnected_nodes": {
+        "coherent_mean": 0.198,
+        "incoherent_mean": 2.662,
+        "difference": 2.464,
+        "effect_size": 2.2459
+      },
+      "avg_eccentricity": {
+        "coherent_mean": 1.5224,
+        "incoherent_mean": 0.06,
+        "difference": 1.4624,
+        "effect_size": 2.2447
+      },
+      "graph_diameter": {
+        "coherent_mean": 1.808,
+        "incoherent_mean": 0.072,
+        "difference": 1.736,
+        "effect_size": 2.2151
+      },
+      "graph_radius": {
+        "coherent_mean": 1.006,
+        "incoherent_mean": 0.042,
+        "difference": 0.964,
+        "effect_size": 1.9695
+      },
+      "largest_community": {
+        "coherent_mean": 3.706,
+        "incoherent_mean": 2.144,
+        "difference": 1.562,
+        "effect_size": 1.8221
+      },
+      "community_ratio": {
+        "coherent_mean": 0.7412,
+        "incoherent_mean": 0.4288,
+        "difference": 0.3124,
+        "effect_size": 1.8221
+      },
+      "bridge_node_count": {
+        "coherent_mean": 1.216,
+        "incoherent_mean": 2.0,
+        "difference": 0.784,
+        "effect_size": 0.5331
+      },
+      "bridge_edge_count": {
+        "coherent_mean": 0.72,
+        "incoherent_mean": 1.162,
+        "difference": 0.442,
+        "effect_size": 0.4491
+      },
+      "modularity": {
+        "coherent_mean": 0.0519,
+        "incoherent_mean": 0.0668,
+        "difference": 0.0149,
+        "effect_size": 0.122
+      }
+    }
+  }
+}

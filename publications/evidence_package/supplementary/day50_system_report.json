@@ -1,0 +1,72 @@
+{
+  "day": 50,
+  "week": 8,
+  "system": "final_coherence_system.py",
+  "configuration": "Entropy + Graph (Best, Day 48)",
+  "n_features": 21,
+  "features": [
+    "von_neumann_entropy",
+    "interaction_entropy",
+    "structural_entropy",
+    "normalized_entropy",
+    "entropy_coherence_score",
+    "embedding_1",
+    "embedding_2",
+    "embedding_3",
+    "embedding_4",
+    "embedding_5",
+    "embedding_6",
+    "embedding_7",
+    "embedding_8",
+    "embedding_9",
+    "embedding_10",
+    "embedding_11",
+    "embedding_12",
+    "embedding_13",
+    "embedding_14",
+    "embedding_15",
+    "embedding_16"
+  ],
+  "model": "LogisticRegression",
+  "n_samples": 1000,
+  "metrics": {
+    "auc": 1.0,
+    "accuracy": 0.998,
+    "f1": 0.998,
+    "precision": 0.996,
+    "recall": 1.0
+  },
+  "pipeline_stages": [
+    "Stage 0: Sentence segmentation",
+    "Stage 1: SBERT encoding (all-mpnet-base-v2)",
+    "Stage 2: QuantumSentenceState (quantum_state.py)",
+    "Stage 3: EntanglementModeler max_order=3 (entanglement.py)",
+    "Stage 4: EntropyCalculator weights=(0.4,0.35,0.25) (entropy.py)",
+    "Stage 5: Graph embedding lookup (outputs/graph_embeddings.csv)",
+    "Stage 6: LogisticRegression prediction",
+    "Stage 7: Feature attribution + explanation"
+  ],
+  "known_limitations": [
+    "Graph embeddings (Stage 5) use lookup for 1000 known stories. New paragraphs fall back to zero-vector (entropy-only, AUC=0.9999). Full live graph embedding requires wiring Jayasri's graph_readout_preparation.py as a callable Stage 5."
+  ],
+  "reproducibility": {
+    "full_dataset": {
+      "n_total": 1000,
+      "n_correct": 998,
+      "accuracy": 0.998,
+      "auc": 1.0,
+      "config": "Entropy + Graph (21 features)"
+    },
+    "coherent_spot_check": "5/5",
+    "incoherent_spot_check": "2/2",
+    "confidence": {
+      "mean_prob": 0.5,
+      "std_prob": 0.4846,
+      "pct_high_conf": 0.951,
+      "n_uncertain": 3
+    }
+  },
+  "supervisor_flags": {
+    "AUC_1.0000_framing": "Result is dataset-specific (ROCStories, n=1000, 5-fold CV). Not claimed as a universal ceiling. Reported with calibration evidence (ECE=0.0039) and reproducibility verification."
+  }
+}

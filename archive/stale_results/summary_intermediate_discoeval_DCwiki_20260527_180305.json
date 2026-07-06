@@ -1,0 +1,206 @@
+{
+  "cosine_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5454545454545454,
+      "kendall_tau": 0.08944271909999157,
+      "spearman": 0.10444659357341869,
+      "roc_auc": 0.56,
+      "pairwise_ranking_accuracy": 0.56,
+      "threshold_used": 0.3746395980794819,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.37213716097176075,
+      "score_std": 0.05445863556508051,
+      "score_min": 0.2780240438878536,
+      "score_max": 0.44134701788425446,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3746395980794819,
+        "val_f1_at_threshold": 0.7272727272727273,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3746395980794819,
+      "val_f1_at_threshold": 0.7272727272727273,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "entity_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.0,
+      "spearman": 0.0,
+      "roc_auc": 0.5,
+      "pairwise_ranking_accuracy": 0.5,
+      "threshold_used": 0.0,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.13357142857142856,
+      "score_std": 0.056564502492083064,
+      "score_min": 0.0625,
+      "score_max": 0.225,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.0,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.0,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "bge_m3_rocstories_default": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1_score": 0.5454545454545454,
+      "kendall_tau": 0.08944271909999157,
+      "spearman": 0.10444659357341869,
+      "roc_auc": 0.56,
+      "pairwise_ranking_accuracy": 0.56,
+      "threshold_used": 0.3746395980794819,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.37213716097176075,
+      "score_std": 0.05445863556508051,
+      "score_min": 0.2780240438878536,
+      "score_max": 0.44134701788425446,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3746395980794819,
+        "val_f1_at_threshold": 0.7272727272727273,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3746395980794819,
+      "val_f1_at_threshold": 0.7272727272727273,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "cosine_discoeval_DCwiki": {
+    "metrics": {
+      "accuracy": 0.6,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1_score": 0.3333333333333333,
+      "kendall_tau": 0.4472135954999579,
+      "spearman": 0.5222329678670935,
+      "roc_auc": 0.8,
+      "pairwise_ranking_accuracy": 0.8,
+      "threshold_used": 0.3670278573781252,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.29141276564449065,
+      "score_std": 0.06740858689020789,
+      "score_min": 0.15824563056230545,
+      "score_max": 0.4131552934646606,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3670278573781252,
+        "val_f1_at_threshold": 0.75,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3670278573781252,
+      "val_f1_at_threshold": 0.75,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  },
+  "entity_discoeval_DCwiki": {
+    "metrics": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1_score": 0.6666666666666666,
+      "kendall_tau": 0.09370425713316363,
+      "spearman": 0.10606601717798211,
+      "roc_auc": 0.56,
+      "pairwise_ranking_accuracy": 0.56,
+      "threshold_used": 0.0,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.016140281630993705,
+      "score_std": 0.016529208077184516,
+      "score_min": 0.0,
+      "score_max": 0.05219298245614035,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.0,
+        "val_f1_at_threshold": 0.6666666666666666,
+        "hit_boundary": "True",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.0,
+      "val_f1_at_threshold": 0.6666666666666666,
+      "hit_boundary": "True",
+      "val_examples": 10
+    }
+  },
+  "bge_m3_discoeval_DCwiki": {
+    "metrics": {
+      "accuracy": 0.6,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1_score": 0.3333333333333333,
+      "kendall_tau": 0.4472135954999579,
+      "spearman": 0.5222329678670935,
+      "roc_auc": 0.8,
+      "pairwise_ranking_accuracy": 0.8,
+      "threshold_used": 0.3670278573781252,
+      "num_examples": 10,
+      "num_coherent": 5,
+      "num_incoherent": 5,
+      "score_mean": 0.29141276564449065,
+      "score_std": 0.06740858689020789,
+      "score_min": 0.15824563056230545,
+      "score_max": 0.4131552934646606,
+      "threshold_info": {
+        "method": "optimized_on_validation",
+        "value": 0.3670278573781252,
+        "val_f1_at_threshold": 0.75,
+        "hit_boundary": "False",
+        "val_examples": 10
+      }
+    },
+    "threshold_info": {
+      "method": "optimized_on_validation",
+      "value": 0.3670278573781252,
+      "val_f1_at_threshold": 0.75,
+      "hit_boundary": "False",
+      "val_examples": 10
+    }
+  }
+}

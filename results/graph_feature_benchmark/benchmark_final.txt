@@ -1,0 +1,43 @@
+======================================================================
+GRAPH FEATURE BENCHMARK REPORT
+======================================================================
+
+Total samples: 1000
+Coherent: 500
+Incoherent: 500
+Features evaluated: 11
+
+--------------------------------------------------------------------------------
+SINGLE FEATURE RANKING (by ROC-AUC)
+--------------------------------------------------------------------------------
+Rank   Feature                             AUC    Cohen d   Spearman
+--------------------------------------------------------------------
+1      topic_velocity                   0.9990    -4.2974    -0.8644
+2      graph_density                    0.9866     3.5525     0.8510
+3      fragmentation                    0.9687    -2.9752    -0.8531
+4      graph_coherence_score            0.9774     3.1188     0.8285
+5      communities                      0.9500    -2.5624    -0.8232
+6      contradiction_score              0.9227    -2.1858    -0.7548
+7      avg_shortest_path                0.7549     1.0556     0.4510
+8      pagerank_max                     0.5773    -0.0199    -0.2701
+9      spectral_entropy                 0.5745     0.1422     0.1570
+10     fiedler_value                    0.5000    -0.1415    -0.0667
+11     modularity                       0.3918    -0.1222     0.1395
+
+----------------------------------------------------------------------
+CATEGORY ANALYSIS
+----------------------------------------------------------------------
+Category               Features   Mean AUC Best Feature             
+--------------------------------------------------------------------
+coherence                     1     0.9774 graph_coherence_score    
+spectral                      2     0.5373 spectral_entropy         
+semantic                      2     0.9608 topic_velocity           
+density                       1     0.9866 graph_density            
+centrality                    1     0.5773 pagerank_max             
+community                     2     0.6709 communities              
+structural                    1     0.7549 avg_shortest_path        
+fragmentation                 1     0.9687 fragmentation            
+
+======================================================================
+END OF REPORT
+======================================================================

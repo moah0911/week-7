@@ -1,0 +1,1202 @@
+[
+  {
+    "density": 0.2,
+    "centrality": 0.2,
+    "average_edge_weight": 0.011663,
+    "coherence_score": 0.2399999999999999
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.06787,
+    "coherence_score": 0.8436275585061093
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.033266,
+    "coherence_score": 0.4592920259743013
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.08533,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.091853,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.068201,
+    "coherence_score": 0.8009344421123277
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.041237,
+    "coherence_score": 0.6449999999999999
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.026359,
+    "coherence_score": 0.54
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.108503,
+    "coherence_score": 0.8465646440816955
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.016388,
+    "coherence_score": 0.3299999999999999
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.061109,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.034018,
+    "coherence_score": 0.615
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.025298,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.056059,
+    "coherence_score": 0.7969902109197035
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.04965,
+    "coherence_score": 0.69
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.031247,
+    "coherence_score": 0.4539251428544086
+  },
+  {
+    "density": 0.2,
+    "centrality": 0.2,
+    "average_edge_weight": 0.012433,
+    "coherence_score": 0.2399999999999999
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.038229,
+    "coherence_score": 0.6343052089542678
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.078889,
+    "coherence_score": 0.8419197769081723
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.096682,
+    "coherence_score": 0.8508992434175819
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.089546,
+    "coherence_score": 0.735
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.079165,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.077109,
+    "coherence_score": 0.8098613843431852
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.104829,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.033944,
+    "coherence_score": 0.615
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.036152,
+    "coherence_score": 0.3831450884336745
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.104829,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.039254,
+    "coherence_score": 0.5753254918487402
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.033199,
+    "coherence_score": 0.6173107952400815
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.044847,
+    "coherence_score": 0.6445110753151417
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.072003,
+    "coherence_score": 0.8079403603343761
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.078975,
+    "coherence_score": 0.8044773929349135
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.024103,
+    "coherence_score": 0.3313223965778921
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.06592,
+    "coherence_score": 0.8325085296179897
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.088393,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.049321,
+    "coherence_score": 0.6
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.02329,
+    "coherence_score": 0.405
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.063956,
+    "coherence_score": 0.735
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.091853,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.073274,
+    "coherence_score": 0.8077825949831966
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.019313,
+    "coherence_score": 0.3299999999999999
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.026327,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.068201,
+    "coherence_score": 0.8009344421123277
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.072003,
+    "coherence_score": 0.8079403603343761
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.037192,
+    "coherence_score": 0.6
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.036557,
+    "coherence_score": 0.6137521572907536
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.050941,
+    "coherence_score": 0.69
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.033985,
+    "coherence_score": 0.57
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.049321,
+    "coherence_score": 0.6
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.039126,
+    "coherence_score": 0.5249999999999999
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.015494,
+    "coherence_score": 0.3299999999999999
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.074508,
+    "coherence_score": 0.8049955308149889
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.025535,
+    "coherence_score": 0.3830267971853142
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.02615,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.029631,
+    "coherence_score": 0.5249999999999999
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.041617,
+    "coherence_score": 0.6449999999999999
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.023363,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.022899,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.059111,
+    "coherence_score": 0.8435070234723756
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.053957,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.01762,
+    "coherence_score": 0.36
+  },
+  {
+    "density": 0.1,
+    "centrality": 0.1,
+    "average_edge_weight": 0.009702,
+    "coherence_score": 0.195
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.033749,
+    "coherence_score": 0.553919849943585
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.033266,
+    "coherence_score": 0.4592920259743013
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.028091,
+    "coherence_score": 0.5249999999999999
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.026431,
+    "coherence_score": 0.36
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.115445,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.015913,
+    "coherence_score": 0.285
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.050967,
+    "coherence_score": 0.69
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.017227,
+    "coherence_score": 0.3299999999999999
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.058444,
+    "coherence_score": 0.6873907089828919
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.039046,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.024253,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.068201,
+    "coherence_score": 0.8009344421123277
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.024177,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.065532,
+    "coherence_score": 0.8090389613613244
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.032253,
+    "coherence_score": 0.6303903660372951
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.03211,
+    "coherence_score": 0.5446206459442614
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.045149,
+    "coherence_score": 0.7124649323977768
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.032057,
+    "coherence_score": 0.435
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.030527,
+    "coherence_score": 0.3780733586930879
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.050693,
+    "coherence_score": 0.7207924307375638
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.044286,
+    "coherence_score": 0.615
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.078975,
+    "coherence_score": 0.8044773929349135
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.070279,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.021538,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.021972,
+    "coherence_score": 0.48
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.108503,
+    "coherence_score": 0.8465646440816955
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.049805,
+    "coherence_score": 0.6900000000000001
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.03344,
+    "coherence_score": 0.555
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.025548,
+    "coherence_score": 0.57
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.02596,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.015112,
+    "coherence_score": 0.285
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.086832,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.018584,
+    "coherence_score": 0.375
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.02601,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.070279,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.034778,
+    "coherence_score": 0.4373539242022302
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.049805,
+    "coherence_score": 0.6900000000000001
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.029224,
+    "coherence_score": 0.5249999999999999
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.058073,
+    "coherence_score": 0.768434530039963
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.029329,
+    "coherence_score": 0.405
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.072524,
+    "coherence_score": 0.8308799898609727
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.077109,
+    "coherence_score": 0.8098613843431852
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.073274,
+    "coherence_score": 0.8077825949831966
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.047239,
+    "coherence_score": 0.6334927589719302
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.038599,
+    "coherence_score": 0.4296990421905753
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.034404,
+    "coherence_score": 0.615
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.065532,
+    "coherence_score": 0.8090389613613244
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.025082,
+    "coherence_score": 0.48
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.089546,
+    "coherence_score": 0.735
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.078975,
+    "coherence_score": 0.8044773929349135
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.06787,
+    "coherence_score": 0.8436275585061093
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.089546,
+    "coherence_score": 0.735
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.065532,
+    "coherence_score": 0.8090389613613244
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.020712,
+    "coherence_score": 0.36
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.018137,
+    "coherence_score": 0.285
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.021538,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.072003,
+    "coherence_score": 0.8079403603343761
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.086832,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.027076,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.058073,
+    "coherence_score": 0.768434530039963
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.089173,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.104829,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.025271,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.089985,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.041761,
+    "coherence_score": 0.5953327167694592
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.053957,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.029903,
+    "coherence_score": 0.3750464106829783
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.06787,
+    "coherence_score": 0.8436275585061093
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.018697,
+    "coherence_score": 0.405
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.036557,
+    "coherence_score": 0.6137521572907536
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.018251,
+    "coherence_score": 0.375
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.091853,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.096682,
+    "coherence_score": 0.8508992434175819
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.024504,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.089985,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.038708,
+    "coherence_score": 0.4538034483907891
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.031634,
+    "coherence_score": 0.57
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.074508,
+    "coherence_score": 0.8049955308149889
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.06592,
+    "coherence_score": 0.8325085296179897
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.031394,
+    "coherence_score": 0.57
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.039858,
+    "coherence_score": 0.5133225732254044
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.041179,
+    "coherence_score": 0.66
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.079165,
+    "coherence_score": 0.855
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.022267,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.08533,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.029968,
+    "coherence_score": 0.5600527181664564
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.070279,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.023212,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.2,
+    "centrality": 0.2,
+    "average_edge_weight": 0.015899,
+    "coherence_score": 0.315
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.065532,
+    "coherence_score": 0.8090389613613244
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.033452,
+    "coherence_score": 0.4258187227047805
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.08533,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.1,
+    "centrality": 0.1,
+    "average_edge_weight": 0.014165,
+    "coherence_score": 0.27
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.028003,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.020865,
+    "coherence_score": 0.3299999999999999
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.0406,
+    "coherence_score": 0.6756367931062545
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.040287,
+    "coherence_score": 0.7323209164121781
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.0224,
+    "coherence_score": 0.48
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.019538,
+    "coherence_score": 0.375
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.01735,
+    "coherence_score": 0.3299999999999999
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.02151,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.050967,
+    "coherence_score": 0.69
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.038182,
+    "coherence_score": 0.6900000000000001
+  },
+  {
+    "density": 0.2,
+    "centrality": 0.2,
+    "average_edge_weight": 0.015544,
+    "coherence_score": 0.2399999999999999
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.096682,
+    "coherence_score": 0.8508992434175819
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.021174,
+    "coherence_score": 0.285
+  },
+  {
+    "density": 0.1,
+    "centrality": 0.1,
+    "average_edge_weight": 0.010298,
+    "coherence_score": 0.27
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.03868,
+    "coherence_score": 0.3984271586886707
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.034022,
+    "coherence_score": 0.6517560099046661
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.018148,
+    "coherence_score": 0.36
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.071168,
+    "coherence_score": 0.8099999999999999
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.023457,
+    "coherence_score": 0.45
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.032652,
+    "coherence_score": 0.57
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.03091,
+    "coherence_score": 0.5249999999999999
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.029374,
+    "coherence_score": 0.5999999999999999
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.01821,
+    "coherence_score": 0.3299999999999999
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.044166,
+    "coherence_score": 0.7475310878281982
+  },
+  {
+    "density": 0.2,
+    "centrality": 0.2,
+    "average_edge_weight": 0.013372,
+    "coherence_score": 0.2399999999999999
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.050941,
+    "coherence_score": 0.69
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.072524,
+    "coherence_score": 0.8308799898609727
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.022164,
+    "coherence_score": 0.48
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.04365,
+    "coherence_score": 0.5249999999999999
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.030994,
+    "coherence_score": 0.4205826973357269
+  },
+  {
+    "density": 0.3,
+    "centrality": 0.3,
+    "average_edge_weight": 0.019579,
+    "coherence_score": 0.2853400006968105
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.022319,
+    "coherence_score": 0.42
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.018289,
+    "coherence_score": 0.375
+  },
+  {
+    "density": 0.9,
+    "centrality": 0.9,
+    "average_edge_weight": 0.059111,
+    "coherence_score": 0.8435070234723756
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.056059,
+    "coherence_score": 0.7969902109197035
+  },
+  {
+    "density": 0.8,
+    "centrality": 0.8,
+    "average_edge_weight": 0.089546,
+    "coherence_score": 0.735
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.023065,
+    "coherence_score": 0.405
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.025894,
+    "coherence_score": 0.48
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.029281,
+    "coherence_score": 0.48
+  },
+  {
+    "density": 0.5,
+    "centrality": 0.5,
+    "average_edge_weight": 0.026989,
+    "coherence_score": 0.5249999999999999
+  },
+  {
+    "density": 0.4,
+    "centrality": 0.4,
+    "average_edge_weight": 0.01726,
+    "coherence_score": 0.405
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.030492,
+    "coherence_score": 0.495
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.086891,
+    "coherence_score": 0.69
+  },
+  {
+    "density": 0.7,
+    "centrality": 0.7,
+    "average_edge_weight": 0.036674,
+    "coherence_score": 0.54
+  },
+  {
+    "density": 0.6,
+    "centrality": 0.6,
+    "average_edge_weight": 0.025022,
+    "coherence_score": 0.42
+  }
+]

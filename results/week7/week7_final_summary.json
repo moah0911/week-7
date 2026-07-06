@@ -1,0 +1,79 @@
+{
+  "week": 7,
+  "title": "Publication Evidence Consolidation and Final Benchmark Suite Preparation",
+  "generated_at": "2026-06-25T13:09:53.206849",
+  "days": {
+    "day43": {
+      "title": "External Benchmark Evaluation",
+      "status": "COMPLETED",
+      "datasets_evaluated": [
+        "BSOwiki",
+        "BSOrocstory",
+        "DCchat",
+        "GCDC",
+        "DCwiki",
+        "BSOarxiv"
+      ],
+      "overall": {
+        "LR_mean_auc": 0.6000287956058131,
+        "RF_mean_auc": 0.35315783110401294
+      }
+    },
+    "day44": {
+      "title": "Statistical Significance Analysis",
+      "status": "COMPLETED",
+      "key_findings": [
+        "BSOwiki: LR is significantly better than RF (AUC 0.4799 vs 0.0238, p=0.000000, effect=large)",
+        "BSOrocstory: LR is significantly better than RF (AUC 0.4874 vs 0.0253, p=0.000000, effect=large)",
+        "DCchat: LR is significantly better than RF (AUC 0.6617 vs 0.6121, p=0.002391, effect=large)",
+        "DCwiki: Highly reproducible (CV=0.30%, stability=STABLE)",
+        "DCchat: Highly reproducible (CV=0.91%, stability=STABLE)",
+        "MLP Fusion achieves AUC=1.0 on internal benchmark (34 features)",
+        "Entropy features alone achieve AUC=0.9999 (5 features) - nearly as good as full MLP",
+        "Quantum Graph features alone achieve AUC=0.9855 (5 features)",
+        "Entity Grid baseline achieves AUC=0.8068 - significantly below all feature groups",
+        "Calibration: Temperature scaling T=1.7345 reduces overconfidence (ECE improvement)",
+        "Quantum features (Bhaskar) evaluated on all 6 external benchmarks - minimal LR improvement, moderate RF improvement on BSO tasks"
+      ]
+    },
+    "day45": {
+      "title": "Reviewer Objections Report",
+      "status": "COMPLETED",
+      "n_objections_addressed": 15,
+      "report_path": "results/week7/reviewer_objections_report.md"
+    },
+    "day46": {
+      "title": "Literature Comparison",
+      "status": "COMPLETED",
+      "datasets_compared": [
+        "BSOwiki",
+        "BSOrocstory",
+        "DCchat",
+        "internal_with_fusion"
+      ]
+    },
+    "day47": {
+      "title": "Benchmark Protocol v2",
+      "status": "COMPLETED",
+      "protocol_path": "docs/benchmark_protocol_v2.md",
+      "key_changes": [
+        "External benchmark results added",
+        "Dataset sizes updated",
+        "XGBoost/LightGBM removed (not installed)",
+        "Statistical significance mandatory",
+        "Literature comparison required"
+      ]
+    },
+    "day48": {
+      "title": "Publication Evidence Package",
+      "status": "COMPLETED",
+      "package_path": "publication_evidence_package/",
+      "contents": {
+        "tables": 7,
+        "docs": 3,
+        "results": 7,
+        "supplementary": 7
+      }
+    }
+  }
+}

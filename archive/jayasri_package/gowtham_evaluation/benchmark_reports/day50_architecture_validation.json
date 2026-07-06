@@ -1,0 +1,1711 @@
+{
+  "metadata": {
+    "timestamp": "2026-07-02T15:00:36.059670",
+    "unified_csv": "data/features/unified_coherence_features.csv",
+    "modules_validated": 13,
+    "total_checks": 33,
+    "passed_checks": 33,
+    "failed_checks": 0,
+    "elapsed_seconds": 1.47,
+    "timestamp_end": "2026-07-02T15:00:37.527392",
+    "pass_rate": "33/33"
+  },
+  "module_validation": {
+    "modules": {
+      "baseline": {
+        "expected": 3,
+        "present": 3,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Baseline interaction features (sentence encoding + interaction)"
+      },
+      "entropy": {
+        "expected": 5,
+        "present": 5,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Entropy framework (5 features)"
+      },
+      "quantum_graph": {
+        "expected": 5,
+        "present": 5,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Quantum graph features (5 features)"
+      },
+      "quantum_state": {
+        "expected": 19,
+        "present": 19,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Quantum state representation (19 features)"
+      },
+      "quantum_attention": {
+        "expected": 7,
+        "present": 7,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Quantum attention mechanism (7 features)"
+      },
+      "propagation": {
+        "expected": 3,
+        "present": 3,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Quantum propagation (3 features)"
+      },
+      "graph_structural": {
+        "expected": 16,
+        "present": 16,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Graph structural features (16 features)"
+      },
+      "graph_embeddings": {
+        "expected": 16,
+        "present": 16,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Graph embedding features (16 features)"
+      },
+      "interaction": {
+        "expected": 5,
+        "present": 5,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Learned entanglement features (5 features)"
+      },
+      "mlp_fusion": {
+        "expected": 11,
+        "present": 11,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "MLP entropy-quantum fusion layer (11 features)"
+      },
+      "attention_fusion": {
+        "expected": 10,
+        "present": 10,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Fusion attention framework (10 features)"
+      },
+      "reliability": {
+        "expected": 3,
+        "present": 3,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Reliability-aware prediction (3 features)"
+      },
+      "unified_output": {
+        "expected": 4,
+        "present": 4,
+        "missing": [],
+        "missing_count": 0,
+        "status": "PASS",
+        "description": "Unified output predictions (4 features)"
+      }
+    },
+    "summary": {
+      "total_expected": 107,
+      "total_present": 107,
+      "extra_columns": [
+        "b_graph_coherence_score",
+        "contradiction_score",
+        "fiedler_value",
+        "n_sentences",
+        "spectral_entropy",
+        "topic_velocity"
+      ],
+      "extra_count": 6,
+      "modules_with_missing": []
+    }
+  },
+  "interface_validation": {
+    "column_stats": {
+      "von_neumann_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.3774,
+        "std": 0.1435,
+        "min": 0.9396,
+        "max": 1.585,
+        "unique": 544
+      },
+      "interaction_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 2.1806,
+        "std": 0.1219,
+        "min": 1.6054,
+        "max": 2.298,
+        "unique": 545
+      },
+      "structural_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.3738,
+        "std": 0.0142,
+        "min": 1.2862,
+        "max": 1.386,
+        "unique": 541
+      },
+      "normalized_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.7928,
+        "std": 0.0319,
+        "min": 0.6637,
+        "max": 0.8439,
+        "unique": 543
+      },
+      "entropy_coherence_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.2072,
+        "std": 0.0319,
+        "min": 0.1561,
+        "max": 0.3363,
+        "unique": 543
+      },
+      "quantum_density": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0492,
+        "std": 0.0267,
+        "min": 0.0084,
+        "max": 0.1154,
+        "unique": 545
+      },
+      "quantum_connectivity": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.1003,
+        "std": 0.0652,
+        "min": 0.0072,
+        "max": 0.2879,
+        "unique": 545
+      },
+      "quantum_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.2615,
+        "std": 0.0661,
+        "min": 0.8739,
+        "max": 1.3619,
+        "unique": 545
+      },
+      "quantum_centrality": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.579,
+        "std": 0.0422,
+        "min": 0.4771,
+        "max": 0.6986,
+        "unique": 713
+      },
+      "quantum_spectral_gap": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.196,
+        "std": 0.1155,
+        "min": 0.0213,
+        "max": 0.4931,
+        "unique": 545
+      },
+      "interaction_strength_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.1465,
+        "std": 0.0567,
+        "min": 0.0473,
+        "max": 0.2832,
+        "unique": 565
+      },
+      "entanglement_separation_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.0347,
+        "std": 0.0381,
+        "min": 0.8582,
+        "max": 1.1005,
+        "unique": 553
+      },
+      "quantum_entropy_alignment": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.1092,
+        "std": 0.0624,
+        "min": 0.0184,
+        "max": 0.2609,
+        "unique": 545
+      },
+      "entanglement_coherence_ratio": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0216,
+        "std": 0.0115,
+        "min": 0.0037,
+        "max": 0.0501,
+        "unique": 545
+      },
+      "spectral_entanglement_index": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0257,
+        "std": 0.0274,
+        "min": 0.0005,
+        "max": 0.1254,
+        "unique": 545
+      },
+      "amplitude_0": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.9899,
+        "std": 0.0106,
+        "min": 0.9383,
+        "max": 1.0,
+        "unique": 522
+      },
+      "amplitude_1": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0526,
+        "std": 0.0451,
+        "min": 0.0,
+        "max": 0.1774,
+        "unique": 486
+      },
+      "amplitude_2": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.051,
+        "std": 0.0483,
+        "min": 0.0,
+        "max": 0.2342,
+        "unique": 496
+      },
+      "amplitude_3": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0496,
+        "std": 0.0478,
+        "min": 0.0,
+        "max": 0.2018,
+        "unique": 477
+      },
+      "amplitude_4": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0559,
+        "std": 0.0496,
+        "min": 0.0,
+        "max": 0.2512,
+        "unique": 493
+      },
+      "amplitude_5": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 1
+      },
+      "amplitude_6": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 1
+      },
+      "amplitude_7": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 1
+      },
+      "phase_0": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 1
+      },
+      "phase_1": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 1
+      },
+      "phase_2": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0815,
+        "std": 0.0778,
+        "min": -0.392,
+        "max": 0.0,
+        "unique": 496
+      },
+      "phase_3": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0815,
+        "std": 0.0778,
+        "min": 0.0,
+        "max": 0.392,
+        "unique": 496
+      },
+      "phase_4": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.1635,
+        "std": 0.1279,
+        "min": -0.5305,
+        "max": -0.0002,
+        "unique": 545
+      },
+      "phase_5": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0047,
+        "std": 0.0785,
+        "min": -0.2605,
+        "max": 0.2881,
+        "unique": 544
+      },
+      "phase_6": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0767,
+        "std": 0.1048,
+        "min": -0.4121,
+        "max": 0.2605,
+        "unique": 545
+      },
+      "phase_7": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.245,
+        "std": 0.1779,
+        "min": 0.0103,
+        "max": 0.7072,
+        "unique": 545
+      },
+      "amplitude_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.6053,
+        "std": 0.2771,
+        "min": 0.0634,
+        "max": 1.1511,
+        "unique": 544
+      },
+      "phase_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.3823,
+        "std": 0.1118,
+        "min": 0.1264,
+        "max": 0.6158,
+        "unique": 544
+      },
+      "amplitude_std": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.3197,
+        "std": 0.0079,
+        "min": 0.2992,
+        "max": 0.3302,
+        "unique": 529
+      },
+      "mlp_coherence_prob": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.505,
+        "std": 0.4996,
+        "min": 0.0,
+        "max": 1.0,
+        "unique": 630
+      },
+      "mlp_coherence_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.5044,
+        "std": 0.4973,
+        "min": 0.0,
+        "max": 1.0,
+        "unique": 707
+      },
+      "mlp_attention_weighted_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.3319,
+        "std": 0.0308,
+        "min": 0.2712,
+        "max": 0.4065,
+        "unique": 553
+      },
+      "fusion_top1_phase_7": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.245,
+        "std": 0.1779,
+        "min": 0.0103,
+        "max": 0.7072,
+        "unique": 545
+      },
+      "fusion_top2_amplitude_3": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0496,
+        "std": 0.0478,
+        "min": 0.0,
+        "max": 0.2018,
+        "unique": 477
+      },
+      "fusion_top3_amplitude_std": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.3197,
+        "std": 0.0079,
+        "min": 0.2992,
+        "max": 0.3302,
+        "unique": 529
+      },
+      "fusion_top4_amplitude_0": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.9899,
+        "std": 0.0106,
+        "min": 0.9383,
+        "max": 1.0,
+        "unique": 522
+      },
+      "fusion_top5_phase_4": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.1635,
+        "std": 0.1279,
+        "min": -0.5305,
+        "max": -0.0002,
+        "unique": 545
+      },
+      "fusion_top6_amplitude_5": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 1
+      },
+      "fusion_top7_amplitude_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.6053,
+        "std": 0.2771,
+        "min": 0.0634,
+        "max": 1.1511,
+        "unique": 544
+      },
+      "fusion_top8_quantum_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.2615,
+        "std": 0.0661,
+        "min": 0.8739,
+        "max": 1.3619,
+        "unique": 545
+      },
+      "n_sentences": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 5.0,
+        "std": 0.0,
+        "min": 5.0,
+        "max": 5.0,
+        "unique": 1
+      },
+      "coherence_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0823,
+        "std": 0.0423,
+        "min": 0.0153,
+        "max": 0.1852,
+        "unique": 373
+      },
+      "neighbor_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.1336,
+        "std": 0.0844,
+        "min": 0.0073,
+        "max": 0.3177,
+        "unique": 435
+      },
+      "n_shifts": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 4.0,
+        "std": 0.0,
+        "min": 4.0,
+        "max": 4.0,
+        "unique": 1
+      },
+      "graph_density": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.4008,
+        "std": 0.2787,
+        "min": 0.0,
+        "max": 0.9,
+        "unique": 10
+      },
+      "graph_coherence_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.6191,
+        "std": 0.197,
+        "min": 0.15,
+        "max": 0.855,
+        "unique": 169
+      },
+      "community_count": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 2.699,
+        "std": 1.2099,
+        "min": 1.0,
+        "max": 5.0,
+        "unique": 5
+      },
+      "degree_centrality_max": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.6005,
+        "std": 0.3448,
+        "min": 0.0,
+        "max": 1.0,
+        "unique": 5
+      },
+      "fragmentation_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.5624,
+        "std": 0.6116,
+        "min": 0.0,
+        "max": 1.8,
+        "unique": 7
+      },
+      "component_ratio": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.4764,
+        "std": 0.2854,
+        "min": 0.2,
+        "max": 1.0,
+        "unique": 5
+      },
+      "component_count": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 2.382,
+        "std": 1.4269,
+        "min": 1.0,
+        "max": 5.0,
+        "unique": 5
+      },
+      "graph_radius": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 0.524,
+        "std": 0.6869,
+        "min": 0.0,
+        "max": 2.0,
+        "unique": 3
+      },
+      "disconnected_nodes": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 1.43,
+        "std": 1.6498,
+        "min": 0.0,
+        "max": 5.0,
+        "unique": 5
+      },
+      "graph_diameter": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 0.94,
+        "std": 1.1695,
+        "min": 0.0,
+        "max": 4.0,
+        "unique": 4
+      },
+      "largest_community": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 2.925,
+        "std": 1.1596,
+        "min": 1.0,
+        "max": 5.0,
+        "unique": 5
+      },
+      "community_ratio": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.585,
+        "std": 0.2319,
+        "min": 0.2,
+        "max": 1.0,
+        "unique": 5
+      },
+      "avg_shortest_path": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.1198,
+        "std": 0.4425,
+        "min": 0.0,
+        "max": 2.0,
+        "unique": 14
+      },
+      "pagerank_max": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.2935,
+        "std": 0.1192,
+        "min": 0.0,
+        "max": 0.4757,
+        "unique": 153
+      },
+      "modularity": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0593,
+        "std": 0.1223,
+        "min": -0.0,
+        "max": 0.5,
+        "unique": 134
+      },
+      "bridge_edge_count": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 0.941,
+        "std": 1.0082,
+        "min": 0.0,
+        "max": 4.0,
+        "unique": 5
+      },
+      "b_graph_coherence_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.6191,
+        "std": 0.197,
+        "min": 0.15,
+        "max": 0.855,
+        "unique": 160
+      },
+      "spectral_entropy": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.0415,
+        "std": 0.3658,
+        "min": -0.0,
+        "max": 1.5027,
+        "unique": 410
+      },
+      "fiedler_value": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.8685,
+        "std": 0.033,
+        "min": 0.3327,
+        "max": 1.0048,
+        "unique": 12
+      },
+      "contradiction_score": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 2.615,
+        "std": 2.547,
+        "min": 0.0,
+        "max": 9.0,
+        "unique": 10
+      },
+      "topic_velocity": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.4919,
+        "std": 0.0938,
+        "min": 0.3022,
+        "max": 0.6658,
+        "unique": 545
+      },
+      "embedding_1": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": -0.0,
+        "unique": 3
+      },
+      "embedding_2": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": 0.0,
+        "unique": 164
+      },
+      "embedding_3": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": 0.0,
+        "unique": 220
+      },
+      "embedding_4": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": 0.0,
+        "unique": 19
+      },
+      "embedding_5": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.8165,
+        "std": 0.0,
+        "min": 0.8165,
+        "max": 0.8165,
+        "unique": 1
+      },
+      "embedding_6": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.3319,
+        "std": 0.2626,
+        "min": 0.7207,
+        "max": 1.9936,
+        "unique": 545
+      },
+      "embedding_7": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.6374,
+        "std": 0.2573,
+        "min": 0.6636,
+        "max": 1.9915,
+        "unique": 545
+      },
+      "embedding_8": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.6306,
+        "std": 0.2882,
+        "min": 0.0,
+        "max": 2.0,
+        "unique": 24
+      },
+      "embedding_9": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": -0.0,
+        "unique": 3
+      },
+      "embedding_10": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": 0.0,
+        "unique": 164
+      },
+      "embedding_11": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": 0.0,
+        "unique": 220
+      },
+      "embedding_12": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0,
+        "std": 0.0,
+        "min": -0.0,
+        "max": 0.0,
+        "unique": 19
+      },
+      "embedding_13": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.1687,
+        "std": 0.1431,
+        "min": -0.448,
+        "max": 0.1579,
+        "unique": 545
+      },
+      "embedding_14": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.1328,
+        "std": 0.1275,
+        "min": -0.4106,
+        "max": 0.2236,
+        "unique": 545
+      },
+      "embedding_15": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0022,
+        "std": 0.1065,
+        "min": -0.3722,
+        "max": 0.3185,
+        "unique": 545
+      },
+      "embedding_16": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.1017,
+        "std": 0.1294,
+        "min": -0.3737,
+        "max": 0.3942,
+        "unique": 545
+      },
+      "Fidelity": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 545
+      },
+      "Trace Similarity": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 1
+      },
+      "Quantum Overlap": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0,
+        "std": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "unique": 545
+      },
+      "State Correlation": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0004,
+        "std": 0.0006,
+        "min": -0.0015,
+        "max": 0.0027,
+        "unique": 545
+      },
+      "Coherence Attention Maps": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 511.5193,
+        "std": 0.0061,
+        "min": 511.5133,
+        "max": 511.5395,
+        "unique": 545
+      },
+      "Quantum Attention Weights": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0024,
+        "std": 0.0002,
+        "min": 0.0019,
+        "max": 0.0026,
+        "unique": 545
+      },
+      "State-Aware Attention": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 6.9307,
+        "std": 0.0002,
+        "min": 6.9305,
+        "max": 6.9311,
+        "unique": 545
+      },
+      "Coherence Flow": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.053,
+        "std": 0.0493,
+        "min": 0.0,
+        "max": 0.2275,
+        "unique": 495
+      },
+      "Information Transport": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.1559,
+        "std": 0.0183,
+        "min": 0.1151,
+        "max": 0.1965,
+        "unique": 545
+      },
+      "State Diffusion": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0164,
+        "std": 0.0011,
+        "min": 0.0153,
+        "max": 0.0197,
+        "unique": 486
+      },
+      "attn_entropy_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.1862,
+        "std": 0.0294,
+        "min": 1.0435,
+        "max": 1.2334,
+        "unique": 545
+      },
+      "attn_quantum_graph_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.4309,
+        "std": 0.0417,
+        "min": 0.3393,
+        "max": 0.5341,
+        "unique": 575
+      },
+      "attn_quantum_state_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.13,
+        "std": 0.0256,
+        "min": 0.0804,
+        "max": 0.1809,
+        "unique": 545
+      },
+      "attn_quantum_attention_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 165.7838,
+        "std": 0.002,
+        "min": 165.7819,
+        "max": 165.7903,
+        "unique": 545
+      },
+      "attn_quantum_similarity_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": -0.0001,
+        "std": 0.0002,
+        "min": -0.0003,
+        "max": 0.0006,
+        "unique": 545
+      },
+      "attn_propagation_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.0627,
+        "std": 0.0092,
+        "min": 0.0529,
+        "max": 0.1023,
+        "unique": 545
+      },
+      "attn_learned_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.2672,
+        "std": 0.0373,
+        "min": 0.1895,
+        "max": 0.3582,
+        "unique": 553
+      },
+      "entropy_attention_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 1.2662,
+        "std": 0.0322,
+        "min": 1.1094,
+        "max": 1.3178,
+        "unique": 545
+      },
+      "quantum_attention_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 6.9307,
+        "std": 0.0002,
+        "min": 6.9305,
+        "max": 6.9311,
+        "unique": 545
+      },
+      "cross_group_attention_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 23.9801,
+        "std": 0.016,
+        "min": 23.9333,
+        "max": 24.02,
+        "unique": 545
+      },
+      "ts_coherence_prob": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.5043,
+        "std": 0.4977,
+        "min": 0.0001,
+        "max": 0.9999,
+        "unique": 611
+      },
+      "reliability_weight": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.9817,
+        "std": 0.0591,
+        "min": 0.0,
+        "max": 1.0,
+        "unique": 611
+      },
+      "reliability_score": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.4927,
+        "std": 0.4894,
+        "min": 0.0,
+        "max": 0.9999,
+        "unique": 611
+      },
+      "raw_coherence_prob": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.505,
+        "std": 0.4996,
+        "min": 0.0,
+        "max": 1.0,
+        "unique": 630
+      },
+      "confidence": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.997,
+        "std": 0.0223,
+        "min": 0.5076,
+        "max": 0.9999,
+        "unique": 611
+      },
+      "unified_mlp_prob": {
+        "dtype": "float64",
+        "nan_rate": 0.0,
+        "mean": 0.5018,
+        "std": 0.4998,
+        "min": 0.0,
+        "max": 1.0,
+        "unique": 620
+      },
+      "unified_prediction": {
+        "dtype": "int64",
+        "nan_rate": 0.0,
+        "mean": 0.501,
+        "std": 0.5002,
+        "min": 0.0,
+        "max": 1.0,
+        "unique": 2
+      }
+    },
+    "issues": [
+      "OUTLIERS: modularity (IQR range exceeded)",
+      "OUTLIERS: embedding_2 (IQR range exceeded)",
+      "OUTLIERS: embedding_3 (IQR range exceeded)",
+      "OUTLIERS: embedding_8 (IQR range exceeded)",
+      "OUTLIERS: embedding_10 (IQR range exceeded)",
+      "OUTLIERS: embedding_11 (IQR range exceeded)",
+      "OUTLIERS: reliability_weight (IQR range exceeded)",
+      "OUTLIERS: confidence (IQR range exceeded)"
+    ],
+    "summary": {
+      "total_columns": 113,
+      "numeric_columns": 113,
+      "high_nan_columns": 0,
+      "outlier_columns": 8,
+      "issues": [
+        "OUTLIERS: modularity (IQR range exceeded)",
+        "OUTLIERS: embedding_2 (IQR range exceeded)",
+        "OUTLIERS: embedding_3 (IQR range exceeded)",
+        "OUTLIERS: embedding_8 (IQR range exceeded)",
+        "OUTLIERS: embedding_10 (IQR range exceeded)",
+        "OUTLIERS: embedding_11 (IQR range exceeded)",
+        "OUTLIERS: reliability_weight (IQR range exceeded)",
+        "OUTLIERS: confidence (IQR range exceeded)"
+      ]
+    }
+  },
+  "pipeline_validation": {
+    "samples": [
+      {
+        "index": 0,
+        "story_id": "incoh_cross_0123",
+        "label": 0,
+        "feature_count": 113,
+        "feature_mean": 6.8318,
+        "feature_std": 50.1927,
+        "has_nan": false
+      },
+      {
+        "index": 100,
+        "story_id": "coherent_0496",
+        "label": 1,
+        "feature_count": 113,
+        "feature_mean": 6.9052,
+        "feature_std": 50.1798,
+        "has_nan": false
+      },
+      {
+        "index": 500,
+        "story_id": "coherent_0154",
+        "label": 1,
+        "feature_count": 113,
+        "feature_mean": 6.8999,
+        "feature_std": 50.1805,
+        "has_nan": false
+      },
+      {
+        "index": 999,
+        "story_id": "coherent_0054",
+        "label": 1,
+        "feature_count": 113,
+        "feature_mean": 6.9128,
+        "feature_std": 50.1796,
+        "has_nan": false
+      }
+    ],
+    "model_performance": {
+      "cv_folds": 5,
+      "mean_auc": 0.9999,
+      "std_auc": 0.0002,
+      "mean_f1": 0.999,
+      "std_f1": 0.002,
+      "mean_accuracy": 0.999,
+      "std_accuracy": 0.002,
+      "n_samples": 1000,
+      "n_features": 113,
+      "label_distribution": {
+        "coherent": 500,
+        "incoherent": 500
+      }
+    },
+    "pipeline_trace": {
+      "stage_1_input": {
+        "samples": 1000,
+        "features": 113
+      },
+      "stage_2_scaling": {
+        "method": "StandardScaler",
+        "output_shape": [
+          1000,
+          113
+        ]
+      },
+      "stage_3_model": {
+        "algorithm": "LogisticRegression",
+        "max_iter": 1000
+      },
+      "stage_4_output": {
+        "predictions_shape": [
+          200
+        ],
+        "probabilities_shape": [
+          200
+        ]
+      },
+      "pipeline_status": "COMPLETE"
+    }
+  },
+  "runtime_benchmarks": {
+    "benchmarks": {
+      "fit_predict_full_data": {
+        "runs": 3,
+        "mean_seconds": 0.0159,
+        "std_seconds": 0.0007,
+        "min_seconds": 0.0149,
+        "max_seconds": 0.0165,
+        "n_samples": 1000,
+        "n_features": 113
+      },
+      "per_sample_us": 15.85,
+      "stability": "STABLE"
+    }
+  },
+  "compatibility_matrix": {
+    "matrix": {
+      "modules_compared": 13,
+      "high_correlation_pairs": 48,
+      "high_correlation_details": {
+        "attention_fusion_vs_interaction": 0.9064,
+        "attention_fusion_vs_mlp_fusion": 0.8205,
+        "attention_fusion_vs_quantum_graph": 0.8725,
+        "baseline_vs_interaction": 0.8288,
+        "baseline_vs_mlp_fusion": 0.8706,
+        "baseline_vs_quantum_graph": 0.8009,
+        "baseline_vs_reliability": 0.8668,
+        "baseline_vs_unified_output": 0.8589,
+        "interaction_vs_attention_fusion": 0.9064,
+        "interaction_vs_baseline": 0.8288,
+        "interaction_vs_mlp_fusion": 0.9051,
+        "interaction_vs_quantum_graph": 0.9823,
+        "interaction_vs_quantum_state": 0.8774,
+        "interaction_vs_reliability": 0.8606,
+        "interaction_vs_unified_output": 0.8564,
+        "mlp_fusion_vs_attention_fusion": 0.8205,
+        "mlp_fusion_vs_baseline": 0.8706,
+        "mlp_fusion_vs_interaction": 0.9051,
+        "mlp_fusion_vs_quantum_graph": 0.866,
+        "mlp_fusion_vs_quantum_state": 0.8991,
+        "mlp_fusion_vs_reliability": 0.9768,
+        "mlp_fusion_vs_unified_output": 0.978,
+        "quantum_attention_vs_quantum_state": 0.8512,
+        "quantum_graph_vs_attention_fusion": 0.8725,
+        "quantum_graph_vs_baseline": 0.8009,
+        "quantum_graph_vs_interaction": 0.9823,
+        "quantum_graph_vs_mlp_fusion": 0.866,
+        "quantum_graph_vs_quantum_state": 0.8525,
+        "quantum_graph_vs_reliability": 0.8191,
+        "quantum_graph_vs_unified_output": 0.8134,
+        "quantum_state_vs_interaction": 0.8774,
+        "quantum_state_vs_mlp_fusion": 0.8991,
+        "quantum_state_vs_quantum_attention": 0.8512,
+        "quantum_state_vs_quantum_graph": 0.8525,
+        "quantum_state_vs_reliability": 0.8067,
+        "quantum_state_vs_unified_output": 0.806,
+        "reliability_vs_baseline": 0.8668,
+        "reliability_vs_interaction": 0.8606,
+        "reliability_vs_mlp_fusion": 0.9768,
+        "reliability_vs_quantum_graph": 0.8191,
+        "reliability_vs_quantum_state": 0.8067,
+        "reliability_vs_unified_output": 0.999,
+        "unified_output_vs_baseline": 0.8589,
+        "unified_output_vs_interaction": 0.8564,
+        "unified_output_vs_mlp_fusion": 0.978,
+        "unified_output_vs_quantum_graph": 0.8134,
+        "unified_output_vs_quantum_state": 0.806,
+        "unified_output_vs_reliability": 0.999
+      },
+      "modules_used": [
+        "attention_fusion",
+        "baseline",
+        "entropy",
+        "graph_embeddings",
+        "graph_structural",
+        "interaction",
+        "mlp_fusion",
+        "propagation",
+        "quantum_attention",
+        "quantum_graph",
+        "quantum_state",
+        "reliability",
+        "unified_output"
+      ]
+    },
+    "cross_module_correlations": {
+      "attention_fusion_vs_baseline": 0.6531,
+      "attention_fusion_vs_entropy": 0.4904,
+      "attention_fusion_vs_graph_embeddings": 0.0443,
+      "attention_fusion_vs_graph_structural": -0.5095,
+      "attention_fusion_vs_interaction": 0.9064,
+      "attention_fusion_vs_mlp_fusion": 0.8205,
+      "attention_fusion_vs_propagation": 0.4692,
+      "attention_fusion_vs_quantum_attention": 0.5967,
+      "attention_fusion_vs_quantum_graph": 0.8725,
+      "attention_fusion_vs_quantum_state": 0.7631,
+      "attention_fusion_vs_reliability": 0.7701,
+      "attention_fusion_vs_unified_output": 0.7703,
+      "baseline_vs_attention_fusion": 0.6531,
+      "baseline_vs_entropy": -0.1441,
+      "baseline_vs_graph_embeddings": -0.1049,
+      "baseline_vs_graph_structural": -0.62,
+      "baseline_vs_interaction": 0.8288,
+      "baseline_vs_mlp_fusion": 0.8706,
+      "baseline_vs_propagation": 0.2498,
+      "baseline_vs_quantum_attention": 0.7008,
+      "baseline_vs_quantum_graph": 0.8009,
+      "baseline_vs_quantum_state": 0.7872,
+      "baseline_vs_reliability": 0.8668,
+      "baseline_vs_unified_output": 0.8589,
+      "entropy_vs_attention_fusion": 0.4904,
+      "entropy_vs_baseline": -0.1441,
+      "entropy_vs_graph_embeddings": 0.1293,
+      "entropy_vs_graph_structural": 0.1316,
+      "entropy_vs_interaction": 0.0966,
+      "entropy_vs_mlp_fusion": 0.0521,
+      "entropy_vs_propagation": 0.1145,
+      "entropy_vs_quantum_attention": -0.1472,
+      "entropy_vs_quantum_graph": 0.0372,
+      "entropy_vs_quantum_state": -0.0886,
+      "entropy_vs_reliability": 0.049,
+      "entropy_vs_unified_output": 0.0566,
+      "graph_embeddings_vs_attention_fusion": 0.0443,
+      "graph_embeddings_vs_baseline": -0.1049,
+      "graph_embeddings_vs_entropy": 0.1293,
+      "graph_embeddings_vs_graph_structural": 0.0721,
+      "graph_embeddings_vs_interaction": -0.0183,
+      "graph_embeddings_vs_mlp_fusion": -0.0179,
+      "graph_embeddings_vs_propagation": -0.075,
+      "graph_embeddings_vs_quantum_attention": -0.139,
+      "graph_embeddings_vs_quantum_graph": 0.0576,
+      "graph_embeddings_vs_quantum_state": -0.1016,
+      "graph_embeddings_vs_reliability": -0.0051,
+      "graph_embeddings_vs_unified_output": -0.003,
+      "graph_structural_vs_attention_fusion": -0.5095,
+      "graph_structural_vs_baseline": -0.62,
+      "graph_structural_vs_entropy": 0.1316,
+      "graph_structural_vs_graph_embeddings": 0.0721,
+      "graph_structural_vs_interaction": -0.639,
+      "graph_structural_vs_mlp_fusion": -0.604,
+      "graph_structural_vs_propagation": -0.2965,
+      "graph_structural_vs_quantum_attention": -0.4741,
+      "graph_structural_vs_quantum_graph": -0.626,
+      "graph_structural_vs_quantum_state": -0.647,
+      "graph_structural_vs_reliability": -0.5675,
+      "graph_structural_vs_unified_output": -0.5628,
+      "interaction_vs_attention_fusion": 0.9064,
+      "interaction_vs_baseline": 0.8288,
+      "interaction_vs_entropy": 0.0966,
+      "interaction_vs_graph_embeddings": -0.0183,
+      "interaction_vs_graph_structural": -0.639,
+      "interaction_vs_mlp_fusion": 0.9051,
+      "interaction_vs_propagation": 0.4194,
+      "interaction_vs_quantum_attention": 0.7204,
+      "interaction_vs_quantum_graph": 0.9823,
+      "interaction_vs_quantum_state": 0.8774,
+      "interaction_vs_reliability": 0.8606,
+      "interaction_vs_unified_output": 0.8564,
+      "mlp_fusion_vs_attention_fusion": 0.8205,
+      "mlp_fusion_vs_baseline": 0.8706,
+      "mlp_fusion_vs_entropy": 0.0521,
+      "mlp_fusion_vs_graph_embeddings": -0.0179,
+      "mlp_fusion_vs_graph_structural": -0.604,
+      "mlp_fusion_vs_interaction": 0.9051,
+      "mlp_fusion_vs_propagation": 0.3754,
+      "mlp_fusion_vs_quantum_attention": 0.7071,
+      "mlp_fusion_vs_quantum_graph": 0.866,
+      "mlp_fusion_vs_quantum_state": 0.8991,
+      "mlp_fusion_vs_reliability": 0.9768,
+      "mlp_fusion_vs_unified_output": 0.978,
+      "propagation_vs_attention_fusion": 0.4692,
+      "propagation_vs_baseline": 0.2498,
+      "propagation_vs_entropy": 0.1145,
+      "propagation_vs_graph_embeddings": -0.075,
+      "propagation_vs_graph_structural": -0.2965,
+      "propagation_vs_interaction": 0.4194,
+      "propagation_vs_mlp_fusion": 0.3754,
+      "propagation_vs_quantum_attention": 0.2294,
+      "propagation_vs_quantum_graph": 0.4036,
+      "propagation_vs_quantum_state": 0.3599,
+      "propagation_vs_reliability": 0.3848,
+      "propagation_vs_unified_output": 0.3867,
+      "quantum_attention_vs_attention_fusion": 0.5967,
+      "quantum_attention_vs_baseline": 0.7008,
+      "quantum_attention_vs_entropy": -0.1472,
+      "quantum_attention_vs_graph_embeddings": -0.139,
+      "quantum_attention_vs_graph_structural": -0.4741,
+      "quantum_attention_vs_interaction": 0.7204,
+      "quantum_attention_vs_mlp_fusion": 0.7071,
+      "quantum_attention_vs_propagation": 0.2294,
+      "quantum_attention_vs_quantum_graph": 0.6957,
+      "quantum_attention_vs_quantum_state": 0.8512,
+      "quantum_attention_vs_reliability": 0.6048,
+      "quantum_attention_vs_unified_output": 0.602,
+      "quantum_graph_vs_attention_fusion": 0.8725,
+      "quantum_graph_vs_baseline": 0.8009,
+      "quantum_graph_vs_entropy": 0.0372,
+      "quantum_graph_vs_graph_embeddings": 0.0576,
+      "quantum_graph_vs_graph_structural": -0.626,
+      "quantum_graph_vs_interaction": 0.9823,
+      "quantum_graph_vs_mlp_fusion": 0.866,
+      "quantum_graph_vs_propagation": 0.4036,
+      "quantum_graph_vs_quantum_attention": 0.6957,
+      "quantum_graph_vs_quantum_state": 0.8525,
+      "quantum_graph_vs_reliability": 0.8191,
+      "quantum_graph_vs_unified_output": 0.8134,
+      "quantum_state_vs_attention_fusion": 0.7631,
+      "quantum_state_vs_baseline": 0.7872,
+      "quantum_state_vs_entropy": -0.0886,
+      "quantum_state_vs_graph_embeddings": -0.1016,
+      "quantum_state_vs_graph_structural": -0.647,
+      "quantum_state_vs_interaction": 0.8774,
+      "quantum_state_vs_mlp_fusion": 0.8991,
+      "quantum_state_vs_propagation": 0.3599,
+      "quantum_state_vs_quantum_attention": 0.8512,
+      "quantum_state_vs_quantum_graph": 0.8525,
+      "quantum_state_vs_reliability": 0.8067,
+      "quantum_state_vs_unified_output": 0.806,
+      "reliability_vs_attention_fusion": 0.7701,
+      "reliability_vs_baseline": 0.8668,
+      "reliability_vs_entropy": 0.049,
+      "reliability_vs_graph_embeddings": -0.0051,
+      "reliability_vs_graph_structural": -0.5675,
+      "reliability_vs_interaction": 0.8606,
+      "reliability_vs_mlp_fusion": 0.9768,
+      "reliability_vs_propagation": 0.3848,
+      "reliability_vs_quantum_attention": 0.6048,
+      "reliability_vs_quantum_graph": 0.8191,
+      "reliability_vs_quantum_state": 0.8067,
+      "reliability_vs_unified_output": 0.999,
+      "unified_output_vs_attention_fusion": 0.7703,
+      "unified_output_vs_baseline": 0.8589,
+      "unified_output_vs_entropy": 0.0566,
+      "unified_output_vs_graph_embeddings": -0.003,
+      "unified_output_vs_graph_structural": -0.5628,
+      "unified_output_vs_interaction": 0.8564,
+      "unified_output_vs_mlp_fusion": 0.978,
+      "unified_output_vs_propagation": 0.3867,
+      "unified_output_vs_quantum_attention": 0.602,
+      "unified_output_vs_quantum_graph": 0.8134,
+      "unified_output_vs_quantum_state": 0.806,
+      "unified_output_vs_reliability": 0.999
+    }
+  },
+  "external_system_report": {
+    "status": "PASS",
+    "checks": {
+      "system_name": {
+        "value": "final_coherence_system.py",
+        "expected": "final_coherence_system.py",
+        "status": "PASS"
+      },
+      "configuration": {
+        "value": "Entropy + Graph (Best, Day 48)",
+        "expected": "Entropy + Graph (Best, Day 48)",
+        "status": "PASS"
+      },
+      "n_features": {
+        "value": 21,
+        "expected": 21,
+        "status": "PASS"
+      },
+      "model": {
+        "value": "LogisticRegression",
+        "expected": "LogisticRegression",
+        "status": "PASS"
+      },
+      "n_samples": {
+        "value": 1000,
+        "expected": 1000,
+        "status": "PASS"
+      },
+      "auc": {
+        "value": 1.0,
+        "threshold": 0.99,
+        "status": "PASS"
+      },
+      "accuracy": {
+        "value": 0.998,
+        "threshold": 0.99,
+        "status": "PASS"
+      },
+      "pipeline_stages_count": {
+        "value": 8,
+        "expected": 8,
+        "status": "PASS"
+      }
+    },
+    "passed": 8,
+    "total": 8,
+    "known_limitations": [
+      "Graph embeddings (Stage 5) use lookup for 1000 known stories. New paragraphs fall back to zero-vector (entropy-only, AUC=0.9999). Full live graph embedding requires wiring Jayasri's graph_readout_preparation.py as a callable Stage 5."
+    ],
+    "features": [
+      "von_neumann_entropy",
+      "interaction_entropy",
+      "structural_entropy",
+      "normalized_entropy",
+      "entropy_coherence_score",
+      "embedding_1",
+      "embedding_2",
+      "embedding_3",
+      "embedding_4",
+      "embedding_5",
+      "embedding_6",
+      "embedding_7",
+      "embedding_8",
+      "embedding_9",
+      "embedding_10",
+      "embedding_11",
+      "embedding_12",
+      "embedding_13",
+      "embedding_14",
+      "embedding_15",
+      "embedding_16"
+    ]
+  },
+  "external_predictions": {
+    "status": "PASS",
+    "checks": {
+      "row_count": {
+        "value": 1000,
+        "expected": 1000,
+        "status": "PASS"
+      },
+      "columns": {
+        "value": [
+          "story_id",
+          "true_label",
+          "predicted_label",
+          "coherence_prob",
+          "confidence",
+          "correct"
+        ],
+        "expected": [
+          "story_id",
+          "true_label",
+          "predicted_label",
+          "coherence_prob",
+          "confidence",
+          "correct"
+        ],
+        "status": "PASS"
+      },
+      "story_id_overlap": {
+        "value": 1000,
+        "expected": 1000,
+        "status": "PASS"
+      },
+      "label_consistency": {
+        "value": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      "auc": {
+        "value": 1.0,
+        "threshold": 0.99,
+        "status": "PASS"
+      },
+      "accuracy": {
+        "value": 0.998,
+        "threshold": 0.99,
+        "status": "PASS"
+      }
+    },
+    "passed": 6,
+    "total": 6
+  },
+  "quantum_features_validation": {
+    "status": "PASS",
+    "checks": {
+      "row_count": {
+        "value": 1000,
+        "expected": 1000,
+        "status": "PASS"
+      },
+      "has_label": {
+        "value": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      "has_story_id": {
+        "value": true,
+        "expected": true,
+        "status": "PASS"
+      },
+      "feature_overlap": {
+        "value": 44,
+        "total_bq": 44,
+        "total_unified": 113,
+        "status": "PASS"
+      },
+      "nan_rate": {
+        "value": 0.0,
+        "threshold": 0.05,
+        "status": "PASS"
+      }
+    },
+    "passed": 5,
+    "total": 5,
+    "n_features": 44,
+    "overlapping_features": [
+      "Coherence Attention Maps",
+      "Coherence Flow",
+      "Fidelity",
+      "Information Transport",
+      "Quantum Attention Weights",
+      "Quantum Overlap",
+      "State Correlation",
+      "State Diffusion",
+      "State-Aware Attention",
+      "Trace Similarity",
+      "avg_shortest_path",
+      "b_graph_coherence_score",
+      "bridge_edge_count",
+      "coherence_score",
+      "community_count",
+      "community_ratio",
+      "component_count",
+      "component_ratio",
+      "contradiction_score",
+      "degree_centrality_max",
+      "disconnected_nodes",
+      "entropy_coherence_score",
+      "fiedler_value",
+      "fragmentation_score",
+      "graph_coherence_score",
+      "graph_density",
+      "graph_diameter",
+      "graph_radius",
+      "interaction_entropy",
+      "largest_community",
+      "modularity",
+      "n_shifts",
+      "neighbor_score",
+      "normalized_entropy",
+      "pagerank_max",
+      "quantum_centrality",
+      "quantum_connectivity",
+      "quantum_density",
+      "quantum_entropy",
+      "quantum_spectral_gap",
+      "spectral_entropy",
+      "structural_entropy",
+      "topic_velocity",
+      "von_neumann_entropy"
+    ]
+  }
+}

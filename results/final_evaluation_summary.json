@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-07-02T22:38:42.887550",
+  "data_loaded": {
+    "architecture_validation": true,
+    "final_benchmark": true,
+    "statistical_certification": true,
+    "external_benchmark": true,
+    "robustness_certification": true,
+    "literature_comparison": true,
+    "reproducibility": true,
+    "verification": true,
+    "optimization_report": true,
+    "system_report": true,
+    "optimized_predictions": true,
+    "full_predictions": true,
+    "explainability_results": true,
+    "final_ablation": true,
+    "final_model_comparison": true
+  }
+}

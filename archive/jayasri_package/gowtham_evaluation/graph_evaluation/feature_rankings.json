@@ -1,0 +1,442 @@
+{
+  "auc_ranking": [
+    [
+      "label_1",
+      1.0
+    ],
+    [
+      "sparsity",
+      0.9855959999999999
+    ],
+    [
+      "graph_density",
+      0.9855959999999999
+    ],
+    [
+      "graph_density_3",
+      0.9855959999999999
+    ],
+    [
+      "score_v2",
+      0.97743
+    ],
+    [
+      "graph_coherence_score",
+      0.97743
+    ],
+    [
+      "largest_component",
+      0.967328
+    ],
+    [
+      "degree_centrality_max",
+      0.964986
+    ],
+    [
+      "degree_centrality_max_3",
+      0.964986
+    ],
+    [
+      "score_v1",
+      0.9644039999999999
+    ],
+    [
+      "components_topology",
+      0.9636180000000001
+    ],
+    [
+      "component_count",
+      0.9636180000000001
+    ],
+    [
+      "component_ratio",
+      0.9636180000000001
+    ],
+    [
+      "fragmentation_score",
+      0.960936
+    ],
+    [
+      "communities",
+      0.9457579999999999
+    ],
+    [
+      "communities_1",
+      0.9457579999999999
+    ],
+    [
+      "disconnected_nodes",
+      0.935304
+    ],
+    [
+      "edges",
+      0.931168
+    ],
+    [
+      "density_graph",
+      0.931168
+    ],
+    [
+      "avg_degree",
+      0.931168
+    ],
+    [
+      "largest_community",
+      0.8797039999999999
+    ],
+    [
+      "largest_community_1",
+      0.8797039999999999
+    ],
+    [
+      "diameter",
+      0.801662
+    ],
+    [
+      "avg_shortest_path",
+      0.7626379999999999
+    ],
+    [
+      "components_graph",
+      0.668596
+    ],
+    [
+      "bridge_node_count",
+      0.6343219999999999
+    ],
+    [
+      "nodes",
+      0.5
+    ],
+    [
+      "pagerank_max",
+      0.433468
+    ],
+    [
+      "pagerank_max_3",
+      0.433468
+    ],
+    [
+      "modularity",
+      0.395686
+    ],
+    [
+      "modularity_1",
+      0.395686
+    ]
+  ],
+  "spearman_ranking": [
+    [
+      "label_1",
+      0.9999999999999999
+    ],
+    [
+      "largest_component",
+      0.8600202846962138
+    ],
+    [
+      "components_topology",
+      0.8531161424775903
+    ],
+    [
+      "component_count",
+      0.8531161424775903
+    ],
+    [
+      "component_ratio",
+      0.8531161424775903
+    ],
+    [
+      "sparsity",
+      0.8509789565095652
+    ],
+    [
+      "graph_density",
+      0.8509789565095652
+    ],
+    [
+      "graph_density_3",
+      0.8509789565095652
+    ],
+    [
+      "fragmentation_score",
+      0.8455511071524043
+    ],
+    [
+      "degree_centrality_max",
+      0.8393297431502812
+    ],
+    [
+      "degree_centrality_max_3",
+      0.8393297431502812
+    ],
+    [
+      "score_v2",
+      0.8283551609679065
+    ],
+    [
+      "graph_coherence_score",
+      0.8283551609679065
+    ],
+    [
+      "communities",
+      0.8232213009765862
+    ],
+    [
+      "communities_1",
+      0.8232213009765862
+    ],
+    [
+      "disconnected_nodes",
+      0.8115918229609372
+    ],
+    [
+      "score_v1",
+      0.8054083445919668
+    ],
+    [
+      "edges",
+      0.7615344717340554
+    ],
+    [
+      "density_graph",
+      0.7615344717340554
+    ],
+    [
+      "avg_degree",
+      0.7615344717340554
+    ],
+    [
+      "largest_community",
+      0.7057766827578023
+    ],
+    [
+      "largest_community_1",
+      0.7057766827578023
+    ],
+    [
+      "diameter",
+      0.6008948777533781
+    ],
+    [
+      "components_graph",
+      0.45418743814441037
+    ],
+    [
+      "avg_shortest_path",
+      0.451005929267522
+    ],
+    [
+      "bridge_node_count",
+      0.2753112754486728
+    ],
+    [
+      "pagerank_max",
+      0.269809836695184
+    ],
+    [
+      "pagerank_max_3",
+      0.269809836695184
+    ],
+    [
+      "modularity",
+      0.13945068487309395
+    ],
+    [
+      "modularity_1",
+      0.13945068487309395
+    ],
+    [
+      "nodes",
+      0.0
+    ]
+  ],
+  "final_ranking": [
+    {
+      "feature_name": "label_1",
+      "auc_rank": 1,
+      "corr_rank": 1,
+      "combined_score": 1.0
+    },
+    {
+      "feature_name": "sparsity",
+      "auc_rank": 2,
+      "corr_rank": 6,
+      "combined_score": 4.0
+    },
+    {
+      "feature_name": "largest_component",
+      "auc_rank": 7,
+      "corr_rank": 2,
+      "combined_score": 4.5
+    },
+    {
+      "feature_name": "graph_density",
+      "auc_rank": 3,
+      "corr_rank": 7,
+      "combined_score": 5.0
+    },
+    {
+      "feature_name": "graph_density_3",
+      "auc_rank": 4,
+      "corr_rank": 8,
+      "combined_score": 6.0
+    },
+    {
+      "feature_name": "components_topology",
+      "auc_rank": 11,
+      "corr_rank": 3,
+      "combined_score": 7.0
+    },
+    {
+      "feature_name": "component_count",
+      "auc_rank": 12,
+      "corr_rank": 4,
+      "combined_score": 8.0
+    },
+    {
+      "feature_name": "score_v2",
+      "auc_rank": 5,
+      "corr_rank": 12,
+      "combined_score": 8.5
+    },
+    {
+      "feature_name": "component_ratio",
+      "auc_rank": 13,
+      "corr_rank": 5,
+      "combined_score": 9.0
+    },
+    {
+      "feature_name": "degree_centrality_max",
+      "auc_rank": 8,
+      "corr_rank": 10,
+      "combined_score": 9.0
+    },
+    {
+      "feature_name": "graph_coherence_score",
+      "auc_rank": 6,
+      "corr_rank": 13,
+      "combined_score": 9.5
+    },
+    {
+      "feature_name": "degree_centrality_max_3",
+      "auc_rank": 9,
+      "corr_rank": 11,
+      "combined_score": 10.0
+    },
+    {
+      "feature_name": "fragmentation_score",
+      "auc_rank": 14,
+      "corr_rank": 9,
+      "combined_score": 11.5
+    },
+    {
+      "feature_name": "score_v1",
+      "auc_rank": 10,
+      "corr_rank": 17,
+      "combined_score": 13.5
+    },
+    {
+      "feature_name": "communities",
+      "auc_rank": 15,
+      "corr_rank": 14,
+      "combined_score": 14.5
+    },
+    {
+      "feature_name": "communities_1",
+      "auc_rank": 16,
+      "corr_rank": 15,
+      "combined_score": 15.5
+    },
+    {
+      "feature_name": "disconnected_nodes",
+      "auc_rank": 17,
+      "corr_rank": 16,
+      "combined_score": 16.5
+    },
+    {
+      "feature_name": "edges",
+      "auc_rank": 18,
+      "corr_rank": 18,
+      "combined_score": 18.0
+    },
+    {
+      "feature_name": "density_graph",
+      "auc_rank": 19,
+      "corr_rank": 19,
+      "combined_score": 19.0
+    },
+    {
+      "feature_name": "avg_degree",
+      "auc_rank": 20,
+      "corr_rank": 20,
+      "combined_score": 20.0
+    },
+    {
+      "feature_name": "largest_community",
+      "auc_rank": 21,
+      "corr_rank": 21,
+      "combined_score": 21.0
+    },
+    {
+      "feature_name": "largest_community_1",
+      "auc_rank": 22,
+      "corr_rank": 22,
+      "combined_score": 22.0
+    },
+    {
+      "feature_name": "diameter",
+      "auc_rank": 23,
+      "corr_rank": 23,
+      "combined_score": 23.0
+    },
+    {
+      "feature_name": "components_graph",
+      "auc_rank": 25,
+      "corr_rank": 24,
+      "combined_score": 24.5
+    },
+    {
+      "feature_name": "avg_shortest_path",
+      "auc_rank": 24,
+      "corr_rank": 25,
+      "combined_score": 24.5
+    },
+    {
+      "feature_name": "bridge_node_count",
+      "auc_rank": 26,
+      "corr_rank": 26,
+      "combined_score": 26.0
+    },
+    {
+      "feature_name": "pagerank_max",
+      "auc_rank": 28,
+      "corr_rank": 27,
+      "combined_score": 27.5
+    },
+    {
+      "feature_name": "pagerank_max_3",
+      "auc_rank": 29,
+      "corr_rank": 28,
+      "combined_score": 28.5
+    },
+    {
+      "feature_name": "nodes",
+      "auc_rank": 27,
+      "corr_rank": 31,
+      "combined_score": 29.0
+    },
+    {
+      "feature_name": "modularity",
+      "auc_rank": 30,
+      "corr_rank": 29,
+      "combined_score": 29.5
+    },
+    {
+      "feature_name": "modularity_1",
+      "auc_rank": 31,
+      "corr_rank": 30,
+      "combined_score": 30.5
+    }
+  ]
+}

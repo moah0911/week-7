@@ -1,0 +1,90 @@
+[
+  {
+    "feature": "topic_velocity",
+    "roc_auc": 0.998976,
+    "cohens_d": -4.297375416158496,
+    "spearman_r": -0.8643618820637988,
+    "f1_score": 0.9900990099009901,
+    "accuracy": 0.99
+  },
+  {
+    "feature": "graph_density",
+    "roc_auc": 0.9865900000000001,
+    "cohens_d": 3.5524944483049343,
+    "spearman_r": 0.8509789565095652,
+    "f1_score": 0.9449275362318841,
+    "accuracy": 0.943
+  },
+  {
+    "feature": "graph_coherence_score",
+    "roc_auc": 0.97736,
+    "cohens_d": 3.118771251088004,
+    "spearman_r": 0.8285105029922277,
+    "f1_score": 0.9247524752475248,
+    "accuracy": 0.924
+  },
+  {
+    "feature": "fragmentation",
+    "roc_auc": 0.96867,
+    "cohens_d": -2.9751773115951767,
+    "spearman_r": -0.8531161424775903,
+    "f1_score": 0.922509225092251,
+    "accuracy": 0.916
+  },
+  {
+    "feature": "communities",
+    "roc_auc": 0.950002,
+    "cohens_d": -2.5624374967795993,
+    "spearman_r": -0.8232213009765862,
+    "f1_score": 0.9403846153846154,
+    "accuracy": 0.938
+  },
+  {
+    "feature": "contradiction_score",
+    "roc_auc": 0.9226679999999999,
+    "cohens_d": -2.1857534623457475,
+    "spearman_r": -0.754838872757153,
+    "f1_score": 0.8571428571428571,
+    "accuracy": 0.848
+  },
+  {
+    "feature": "avg_shortest_path",
+    "roc_auc": 0.754892,
+    "cohens_d": 1.0556010493033985,
+    "spearman_r": 0.451005929267522,
+    "f1_score": 0.7869767441860465,
+    "accuracy": 0.771
+  },
+  {
+    "feature": "pagerank_max",
+    "roc_auc": 0.5772960000000001,
+    "cohens_d": -0.0199303673910145,
+    "spearman_r": -0.27012098809954627,
+    "f1_score": 0.5552178318135765,
+    "accuracy": 0.561
+  },
+  {
+    "feature": "spectral_entropy",
+    "roc_auc": 0.574514,
+    "cohens_d": 0.14220578151684887,
+    "spearman_r": 0.15697614887121858,
+    "f1_score": 0.6099173553719008,
+    "accuracy": 0.528
+  },
+  {
+    "feature": "fiedler_value",
+    "roc_auc": 0.5,
+    "cohens_d": -0.14147805878589848,
+    "spearman_r": -0.06665097283529783,
+    "f1_score": 0.2857142857142857,
+    "accuracy": 0.5
+  },
+  {
+    "feature": "modularity",
+    "roc_auc": 0.391778,
+    "cohens_d": -0.12215146913505677,
+    "spearman_r": 0.13945068487309395,
+    "f1_score": 0.564873417721519,
+    "accuracy": 0.45
+  }
+]
